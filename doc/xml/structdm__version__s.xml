@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structdm__version__s" kind="struct" language="C++" prot="public">
+    <compoundname>dm_version_s</compoundname>
+    <includes refid="CDataModel_8h" local="yes">CDataModel.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structdm__version__s_1ac8947941479c38403a09c14a60b03f01" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int major</definition>
+        <argsstring></argsstring>
+        <name>major</name>
+        <qualifiedname>dm_version_s::major</qualifiedname>
+        <briefdescription>
+<para>major release; no backwards compatibility </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="66" column="9" bodyfile="src/CDataModel.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdm__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int minor</definition>
+        <argsstring></argsstring>
+        <name>minor</name>
+        <qualifiedname>dm_version_s::minor</qualifiedname>
+        <briefdescription>
+<para>minor release; backward compatibility guaranteed </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="68" column="9" bodyfile="src/CDataModel.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdm__version__s_1a48843924eb2b9ecec5a10291d3588966" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int patch</definition>
+        <argsstring></argsstring>
+        <name>patch</name>
+        <qualifiedname>dm_version_s::patch</qualifiedname>
+        <briefdescription>
+<para>fix of functionality; no functionality changed beside the fix </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="70" column="9" bodyfile="src/CDataModel.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdm__version__s_1a6b42544b6b9bc54463c81e7290141ab4" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int revision</definition>
+        <argsstring></argsstring>
+        <name>revision</name>
+        <qualifiedname>dm_version_s::revision</qualifiedname>
+        <briefdescription>
+<para>no changes in core functionality </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="72" column="9" bodyfile="src/CDataModel.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>canonical version description </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>dm_version_s</label>
+        <link refid="structdm__version__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/CDataModel.h" line="63" column="1" bodyfile="src/CDataModel.h" bodystart="64" bodyend="73"/>
+    <listofallmembers>
+      <member refid="structdm__version__s_1ac8947941479c38403a09c14a60b03f01" prot="public" virt="non-virtual"><scope>dm_version_s</scope><name>major</name></member>
+      <member refid="structdm__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" prot="public" virt="non-virtual"><scope>dm_version_s</scope><name>minor</name></member>
+      <member refid="structdm__version__s_1a48843924eb2b9ecec5a10291d3588966" prot="public" virt="non-virtual"><scope>dm_version_s</scope><name>patch</name></member>
+      <member refid="structdm__version__s_1a6b42544b6b9bc54463c81e7290141ab4" prot="public" virt="non-virtual"><scope>dm_version_s</scope><name>revision</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

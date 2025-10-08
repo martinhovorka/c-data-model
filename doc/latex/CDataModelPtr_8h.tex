@@ -1,0 +1,185 @@
+\doxysection{src/\+CData\+Model\+Ptr.h File Reference}
+\hypertarget{CDataModelPtr_8h}{}\label{CDataModelPtr_8h}\index{src/CDataModelPtr.h@{src/CDataModelPtr.h}}
+{\ttfamily \#include "{}CData\+Model\+Id.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model64bit.\+h"{}}\newline
+Include dependency graph for CData\+Model\+Ptr.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=304pt]{CDataModelPtr_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=344pt]{CDataModelPtr_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da}{DM\+\_\+\+LIT\+\_\+\+SPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define pointer-\/size signed int literal (64-\/bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055}{DM\+\_\+\+LIT\+\_\+\+UPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define pointer-\/size unsigned int literal (64-\/bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf}{DM\+\_\+\+SPTR\+\_\+\+MAX\+\_\+cm}}~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_aedd6bfe40ba0b209d7e0b9f8cf119efa}{DM\+\_\+\+S64\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em signed pointer-\/size int maximum (64-\/bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43}{DM\+\_\+\+SPTR\+\_\+\+MIN\+\_\+cm}}~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_ac59938ae62e8cc2fdc03b0eb050fd7b6}{DM\+\_\+\+S64\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em signed pointer-\/size int minimum (64-\/bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_a051139a3e0edc8d1cbf5c74391c14ef0}{DM\+\_\+\+TO\+\_\+\+SPTR\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to pointer-\/size unsigned int \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_affaa03319668291eae12ec4a32255c11}{DM\+\_\+\+TO\+\_\+\+UPTR\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to pointer-\/size signed int \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e}{DM\+\_\+\+UPTR\+\_\+\+MAX\+\_\+cm}}~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_aae1efdc6716f726ba6c8faa884fa3781}{DM\+\_\+\+U64\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em unsigned pointer-\/size int maximum (64-\/bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee}{DM\+\_\+\+UPTR\+\_\+\+MIN\+\_\+cm}}~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_a9b06b1cf0a60d9329aee15091fc31c4a}{DM\+\_\+\+U64\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em unsigned pointer-\/size int minimum (64-\/bit) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef \mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}} \mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em signed pointer size int type (64-\/bit) \end{DoxyCompactList}\item 
+typedef \mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}} \mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em unsigned pointer size int type (64-\/bit) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model\+Ptr.\+h}}.
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da}\label{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_LIT\_SPTR\_fm@{DM\_LIT\_SPTR\_fm}}
+\index{DM\_LIT\_SPTR\_fm@{DM\_LIT\_SPTR\_fm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_SPTR\_fm}{DM\_LIT\_SPTR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+SPTR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define pointer-\/size signed int literal (64-\/bit) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055}\label{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_LIT\_UPTR\_fm@{DM\_LIT\_UPTR\_fm}}
+\index{DM\_LIT\_UPTR\_fm@{DM\_LIT\_UPTR\_fm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_UPTR\_fm}{DM\_LIT\_UPTR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+UPTR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define pointer-\/size unsigned int literal (64-\/bit) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf}\label{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_SPTR\_MAX\_cm@{DM\_SPTR\_MAX\_cm}}
+\index{DM\_SPTR\_MAX\_cm@{DM\_SPTR\_MAX\_cm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SPTR\_MAX\_cm}{DM\_SPTR\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SPTR\+\_\+\+MAX\+\_\+cm~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_aedd6bfe40ba0b209d7e0b9f8cf119efa}{DM\+\_\+\+S64\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+signed pointer-\/size int maximum (64-\/bit) 
+
+\Hypertarget{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43}\label{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_SPTR\_MIN\_cm@{DM\_SPTR\_MIN\_cm}}
+\index{DM\_SPTR\_MIN\_cm@{DM\_SPTR\_MIN\_cm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SPTR\_MIN\_cm}{DM\_SPTR\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SPTR\+\_\+\+MIN\+\_\+cm~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_ac59938ae62e8cc2fdc03b0eb050fd7b6}{DM\+\_\+\+S64\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+signed pointer-\/size int minimum (64-\/bit) 
+
+\Hypertarget{CDataModelPtr_8h_a051139a3e0edc8d1cbf5c74391c14ef0}\label{CDataModelPtr_8h_a051139a3e0edc8d1cbf5c74391c14ef0} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_TO\_SPTR\_fm@{DM\_TO\_SPTR\_fm}}
+\index{DM\_TO\_SPTR\_fm@{DM\_TO\_SPTR\_fm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_SPTR\_fm}{DM\_TO\_SPTR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+SPTR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to pointer-\/size unsigned int 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelPtr_8h_affaa03319668291eae12ec4a32255c11}\label{CDataModelPtr_8h_affaa03319668291eae12ec4a32255c11} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_TO\_UPTR\_fm@{DM\_TO\_UPTR\_fm}}
+\index{DM\_TO\_UPTR\_fm@{DM\_TO\_UPTR\_fm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_UPTR\_fm}{DM\_TO\_UPTR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+UPTR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to pointer-\/size signed int 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e}\label{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_UPTR\_MAX\_cm@{DM\_UPTR\_MAX\_cm}}
+\index{DM\_UPTR\_MAX\_cm@{DM\_UPTR\_MAX\_cm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_UPTR\_MAX\_cm}{DM\_UPTR\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+UPTR\+\_\+\+MAX\+\_\+cm~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_aae1efdc6716f726ba6c8faa884fa3781}{DM\+\_\+\+U64\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+unsigned pointer-\/size int maximum (64-\/bit) 
+
+\Hypertarget{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee}\label{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!DM\_UPTR\_MIN\_cm@{DM\_UPTR\_MIN\_cm}}
+\index{DM\_UPTR\_MIN\_cm@{DM\_UPTR\_MIN\_cm}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_UPTR\_MIN\_cm}{DM\_UPTR\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+UPTR\+\_\+\+MIN\+\_\+cm~((\mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}) \mbox{\hyperlink{CDataModel64bit_8h_a9b06b1cf0a60d9329aee15091fc31c4a}{DM\+\_\+\+U64\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+unsigned pointer-\/size int minimum (64-\/bit) 
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}\label{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!dm\_sptr\_t@{dm\_sptr\_t}}
+\index{dm\_sptr\_t@{dm\_sptr\_t}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{dm\_sptr\_t}{dm\_sptr\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}} \mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}}}
+
+
+
+signed pointer size int type (64-\/bit) 
+
+\Hypertarget{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}\label{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2} 
+\index{CDataModelPtr.h@{CDataModelPtr.h}!dm\_uptr\_t@{dm\_uptr\_t}}
+\index{dm\_uptr\_t@{dm\_uptr\_t}!CDataModelPtr.h@{CDataModelPtr.h}}
+\doxysubsubsection{\texorpdfstring{dm\_uptr\_t}{dm\_uptr\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}} \mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}}}
+
+
+
+unsigned pointer size int type (64-\/bit) 
+

@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModel16bit_8h" kind="file" language="C++">
+    <compoundname>CDataModel16bit.h</compoundname>
+    <includedby refid="CDataModel_8h" local="yes">src/CDataModel.h</includedby>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="2">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModel16bit.h</label>
+        <link refid="CDataModel16bit_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193" prot="public" static="no">
+        <name>DM_LIT_S16_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954" kindref="member">dm_s16_t</ref>)(_VAL_))</initializer>
+        <briefdescription>
+<para>define 16-bit signed int literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="47" column="9" bodyfile="src/CDataModel16bit.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679" prot="public" static="no">
+        <name>DM_LIT_U16_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0" kindref="member">dm_u16_t</ref>)(_VAL_##U))</initializer>
+        <briefdescription>
+<para>define 16-bit unsigned int literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="54" column="9" bodyfile="src/CDataModel16bit.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1af725abe3026243bb21b55a8b0c6a06b9" prot="public" static="no">
+        <name>DM_S16_MAX_cm</name>
+        <initializer><ref refid="CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193" kindref="member">DM_LIT_S16_fm</ref>(32767)</initializer>
+        <briefdescription>
+<para>16-bit signed int maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="80" column="9" bodyfile="src/CDataModel16bit.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1a96d0930bebb8d785fc8407129981bd13" prot="public" static="no">
+        <name>DM_S16_MIN_cm</name>
+        <initializer><ref refid="CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193" kindref="member">DM_LIT_S16_fm</ref>(-32768)</initializer>
+        <briefdescription>
+<para>16-bit signed int minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="74" column="9" bodyfile="src/CDataModel16bit.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1aa9351c0e95611a1d3a2c6b35bbacb086" prot="public" static="no">
+        <name>DM_TO_S16_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954" kindref="member">dm_s16_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to 16-bit signed int </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="61" column="9" bodyfile="src/CDataModel16bit.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1a16f7c99fb9f9b0a75f6161582b2146b5" prot="public" static="no">
+        <name>DM_TO_U16_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0" kindref="member">dm_u16_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to 16-bit unsigned int </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="68" column="9" bodyfile="src/CDataModel16bit.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1ab8eb2d1b5e41352487cb622feea3b8a4" prot="public" static="no">
+        <name>DM_U16_MAX_cm</name>
+        <initializer><ref refid="CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679" kindref="member">DM_LIT_U16_fm</ref>(65535)</initializer>
+        <briefdescription>
+<para>16-bit unsigned int maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="92" column="9" bodyfile="src/CDataModel16bit.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel16bit_8h_1afa355616bbe115a4364faf69c1ab9989" prot="public" static="no">
+        <name>DM_U16_MIN_cm</name>
+        <initializer><ref refid="CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679" kindref="member">DM_LIT_U16_fm</ref>(0)</initializer>
+        <briefdescription>
+<para>16-bit unsigned int minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="86" column="9" bodyfile="src/CDataModel16bit.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954" prot="public" static="no">
+        <type>signed short int</type>
+        <definition>typedef signed short int dm_s16_t</definition>
+        <argsstring></argsstring>
+        <name>dm_s16_t</name>
+        <briefdescription>
+<para>signed 16-bit int </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="34" column="26" bodyfile="src/CDataModel16bit.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0" prot="public" static="no">
+        <type>unsigned short int</type>
+        <definition>typedef unsigned short int dm_u16_t</definition>
+        <argsstring></argsstring>
+        <name>dm_u16_t</name>
+        <briefdescription>
+<para>unsigned 16-bit int </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel16bit.h" line="40" column="28" bodyfile="src/CDataModel16bit.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_16BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_16BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">signed</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">short</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954" kindref="member">dm_s16_t</ref>;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">short</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0" kindref="member">dm_u16_t</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_S16_fm(_VAL_)<sp/>((dm_s16_t)(_VAL_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_U16_fm(_VAL_)<sp/>((dm_u16_t)(_VAL_##U))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="CDataModel16bit_8h_1aa9351c0e95611a1d3a2c6b35bbacb086" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_S16_fm(_VAR_)<sp/>((dm_s16_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="CDataModel16bit_8h_1a16f7c99fb9f9b0a75f6161582b2146b5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_U16_fm(_VAR_)<sp/>((dm_u16_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="CDataModel16bit_8h_1a96d0930bebb8d785fc8407129981bd13" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_S16_MIN_cm<sp/>DM_LIT_S16_fm(-32768)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="CDataModel16bit_8h_1af725abe3026243bb21b55a8b0c6a06b9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_S16_MAX_cm<sp/>DM_LIT_S16_fm(32767)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="CDataModel16bit_8h_1afa355616bbe115a4364faf69c1ab9989" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_U16_MIN_cm<sp/>DM_LIT_U16_fm(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="CDataModel16bit_8h_1ab8eb2d1b5e41352487cb622feea3b8a4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_U16_MAX_cm<sp/>DM_LIT_U16_fm(65535)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_16BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModel16bit.h"/>
+  </compounddef>
+</doxygen>

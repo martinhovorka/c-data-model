@@ -1,0 +1,184 @@
+\doxysection{src/\+CData\+Model\+Nat.h File Reference}
+\hypertarget{CDataModelNat_8h}{}\label{CDataModelNat_8h}\index{src/CDataModelNat.h@{src/CDataModelNat.h}}
+{\ttfamily \#include "{}CData\+Model\+Ptr.\+h"{}}\newline
+Include dependency graph for CData\+Model\+Nat.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=304pt]{CDataModelNat_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=200pt]{CDataModelNat_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_ad0d723188cfd05a09a66410332fb3ced}{DM\+\_\+\+LIT\+\_\+\+SNAT\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da}{DM\+\_\+\+LIT\+\_\+\+SPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define platform-\/natural signed int (32/64 bit) literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_a8acef9fd7e10c3fc40d8c5ea42fb5235}{DM\+\_\+\+LIT\+\_\+\+UNAT\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055}{DM\+\_\+\+LIT\+\_\+\+UPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define platform-\/natural unsigned int (32/64 bit) literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_a6b54bf9051ac5d66ec814ac93d1c2f73}{DM\+\_\+\+SNAT\+\_\+\+MAX\+\_\+cm}}~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf}{DM\+\_\+\+SPTR\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em platform-\/natural signed int (32/64 bit) maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_aa2939f2489f7a7442bdf1fcdbc3932f1}{DM\+\_\+\+SNAT\+\_\+\+MIN\+\_\+cm}}~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43}{DM\+\_\+\+SPTR\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em platform-\/natural signed int (32/64 bit) minimum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_ad88d67203c7d41a6c4f388e91a4dac7c}{DM\+\_\+\+TO\+\_\+\+SNAT\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to platform-\/natural signed int (32/64 bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_ab4df0f0e0a926e2c10be0ce33f7c943a}{DM\+\_\+\+TO\+\_\+\+UNAT\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to platform-\/natural unsigned int (32/64 bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_ab3f4496537805884a268593d28b32b81}{DM\+\_\+\+UNAT\+\_\+\+MAX\+\_\+cm}}~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e}{DM\+\_\+\+UPTR\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em platform-\/natural unsigned int (32/64 bit) maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelNat_8h_a4fffa3daab72a8a39543056f83d46dfb}{DM\+\_\+\+UNAT\+\_\+\+MIN\+\_\+cm}}~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee}{DM\+\_\+\+UPTR\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em platform-\/natural unsigned int (32/64 bit) minimum \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef \mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}} \mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em platform-\/natural signed int (32/64 bit) \end{DoxyCompactList}\item 
+typedef \mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}} \mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em platform-\/natural unsigned int (32/64 bit) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model\+Nat.\+h}}.
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModelNat_8h_ad0d723188cfd05a09a66410332fb3ced}\label{CDataModelNat_8h_ad0d723188cfd05a09a66410332fb3ced} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_LIT\_SNAT\_fm@{DM\_LIT\_SNAT\_fm}}
+\index{DM\_LIT\_SNAT\_fm@{DM\_LIT\_SNAT\_fm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_SNAT\_fm}{DM\_LIT\_SNAT\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+SNAT\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da}{DM\+\_\+\+LIT\+\_\+\+SPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define platform-\/natural signed int (32/64 bit) literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelNat_8h_a8acef9fd7e10c3fc40d8c5ea42fb5235}\label{CDataModelNat_8h_a8acef9fd7e10c3fc40d8c5ea42fb5235} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_LIT\_UNAT\_fm@{DM\_LIT\_UNAT\_fm}}
+\index{DM\_LIT\_UNAT\_fm@{DM\_LIT\_UNAT\_fm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_UNAT\_fm}{DM\_LIT\_UNAT\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+UNAT\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055}{DM\+\_\+\+LIT\+\_\+\+UPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define platform-\/natural unsigned int (32/64 bit) literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelNat_8h_a6b54bf9051ac5d66ec814ac93d1c2f73}\label{CDataModelNat_8h_a6b54bf9051ac5d66ec814ac93d1c2f73} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_SNAT\_MAX\_cm@{DM\_SNAT\_MAX\_cm}}
+\index{DM\_SNAT\_MAX\_cm@{DM\_SNAT\_MAX\_cm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SNAT\_MAX\_cm}{DM\_SNAT\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SNAT\+\_\+\+MAX\+\_\+cm~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf}{DM\+\_\+\+SPTR\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+platform-\/natural signed int (32/64 bit) maximum 
+
+\Hypertarget{CDataModelNat_8h_aa2939f2489f7a7442bdf1fcdbc3932f1}\label{CDataModelNat_8h_aa2939f2489f7a7442bdf1fcdbc3932f1} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_SNAT\_MIN\_cm@{DM\_SNAT\_MIN\_cm}}
+\index{DM\_SNAT\_MIN\_cm@{DM\_SNAT\_MIN\_cm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SNAT\_MIN\_cm}{DM\_SNAT\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SNAT\+\_\+\+MIN\+\_\+cm~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43}{DM\+\_\+\+SPTR\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+platform-\/natural signed int (32/64 bit) minimum 
+
+\Hypertarget{CDataModelNat_8h_ad88d67203c7d41a6c4f388e91a4dac7c}\label{CDataModelNat_8h_ad88d67203c7d41a6c4f388e91a4dac7c} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_TO\_SNAT\_fm@{DM\_TO\_SNAT\_fm}}
+\index{DM\_TO\_SNAT\_fm@{DM\_TO\_SNAT\_fm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_SNAT\_fm}{DM\_TO\_SNAT\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+SNAT\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to platform-\/natural signed int (32/64 bit) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelNat_8h_ab4df0f0e0a926e2c10be0ce33f7c943a}\label{CDataModelNat_8h_ab4df0f0e0a926e2c10be0ce33f7c943a} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_TO\_UNAT\_fm@{DM\_TO\_UNAT\_fm}}
+\index{DM\_TO\_UNAT\_fm@{DM\_TO\_UNAT\_fm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_UNAT\_fm}{DM\_TO\_UNAT\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+UNAT\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to platform-\/natural unsigned int (32/64 bit) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelNat_8h_ab3f4496537805884a268593d28b32b81}\label{CDataModelNat_8h_ab3f4496537805884a268593d28b32b81} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_UNAT\_MAX\_cm@{DM\_UNAT\_MAX\_cm}}
+\index{DM\_UNAT\_MAX\_cm@{DM\_UNAT\_MAX\_cm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_UNAT\_MAX\_cm}{DM\_UNAT\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+UNAT\+\_\+\+MAX\+\_\+cm~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e}{DM\+\_\+\+UPTR\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+platform-\/natural unsigned int (32/64 bit) maximum 
+
+\Hypertarget{CDataModelNat_8h_a4fffa3daab72a8a39543056f83d46dfb}\label{CDataModelNat_8h_a4fffa3daab72a8a39543056f83d46dfb} 
+\index{CDataModelNat.h@{CDataModelNat.h}!DM\_UNAT\_MIN\_cm@{DM\_UNAT\_MIN\_cm}}
+\index{DM\_UNAT\_MIN\_cm@{DM\_UNAT\_MIN\_cm}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{DM\_UNAT\_MIN\_cm}{DM\_UNAT\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+UNAT\+\_\+\+MIN\+\_\+cm~((\mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee}{DM\+\_\+\+UPTR\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+platform-\/natural unsigned int (32/64 bit) minimum 
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}\label{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1} 
+\index{CDataModelNat.h@{CDataModelNat.h}!dm\_snat\_t@{dm\_snat\_t}}
+\index{dm\_snat\_t@{dm\_snat\_t}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{dm\_snat\_t}{dm\_snat\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}} \mbox{\hyperlink{CDataModelNat_8h_aa221f4cffcb57ac42718ba2efa60d0f1}{dm\+\_\+snat\+\_\+t}}}
+
+
+
+platform-\/natural signed int (32/64 bit) 
+
+\Hypertarget{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}\label{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b} 
+\index{CDataModelNat.h@{CDataModelNat.h}!dm\_unat\_t@{dm\_unat\_t}}
+\index{dm\_unat\_t@{dm\_unat\_t}!CDataModelNat.h@{CDataModelNat.h}}
+\doxysubsubsection{\texorpdfstring{dm\_unat\_t}{dm\_unat\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}} \mbox{\hyperlink{CDataModelNat_8h_af3d55a54dcff02d95532986e29fd008b}{dm\+\_\+unat\+\_\+t}}}
+
+
+
+platform-\/natural unsigned int (32/64 bit) 
+

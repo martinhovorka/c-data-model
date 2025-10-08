@@ -1,0 +1,175 @@
+\doxysection{src/\+CData\+Model64bit.h File Reference}
+\hypertarget{CDataModel64bit_8h}{}\label{CDataModel64bit_8h}\index{src/CDataModel64bit.h@{src/CDataModel64bit.h}}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{CDataModel64bit_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}})(\+\_\+\+VAL\+\_\+\#\#LL))
+\begin{DoxyCompactList}\small\item\em define 64-\/bit signed int literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}})(\+\_\+\+VAL\+\_\+\#\#ULL))
+\begin{DoxyCompactList}\small\item\em define 64-\/bit unsigned int literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_aedd6bfe40ba0b209d7e0b9f8cf119efa}{DM\+\_\+\+S64\+\_\+\+MAX\+\_\+cm}}~\mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(9223372036854775807)
+\begin{DoxyCompactList}\small\item\em 64-\/bit signed int maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_ac59938ae62e8cc2fdc03b0eb050fd7b6}{DM\+\_\+\+S64\+\_\+\+MIN\+\_\+cm}}~(\mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(-\/9223372036854775807) -\/ \mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(1))
+\begin{DoxyCompactList}\small\item\em 64-\/bit signed int minimum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_a4ec8fdf8642bb681918739b579a5a331}{DM\+\_\+\+TO\+\_\+\+S64\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to 64-\/bit signed int \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_a8a1b93a2f8c766ca3fd0f28be18b46e3}{DM\+\_\+\+TO\+\_\+\+U64\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to 64-\/bit unsigned int \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_aae1efdc6716f726ba6c8faa884fa3781}{DM\+\_\+\+U64\+\_\+\+MAX\+\_\+cm}}~\mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(18446744073709551615)
+\begin{DoxyCompactList}\small\item\em 64-\/bit unsigned int maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel64bit_8h_a9b06b1cf0a60d9329aee15091fc31c4a}{DM\+\_\+\+U64\+\_\+\+MIN\+\_\+cm}}~\mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(0)
+\begin{DoxyCompactList}\small\item\em 64-\/bit unsigned int minimum \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef signed long long int \mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em signed 64-\/bit int type \end{DoxyCompactList}\item 
+typedef unsigned long long int \mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em unsigned 64-\/bit itn type \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model64bit.\+h}}.
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}\label{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_LIT\_S64\_fm@{DM\_LIT\_S64\_fm}}
+\index{DM\_LIT\_S64\_fm@{DM\_LIT\_S64\_fm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_S64\_fm}{DM\_LIT\_S64\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}})(\+\_\+\+VAL\+\_\+\#\#LL))}
+
+
+
+define 64-\/bit signed int literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}\label{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_LIT\_U64\_fm@{DM\_LIT\_U64\_fm}}
+\index{DM\_LIT\_U64\_fm@{DM\_LIT\_U64\_fm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_U64\_fm}{DM\_LIT\_U64\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}})(\+\_\+\+VAL\+\_\+\#\#ULL))}
+
+
+
+define 64-\/bit unsigned int literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModel64bit_8h_aedd6bfe40ba0b209d7e0b9f8cf119efa}\label{CDataModel64bit_8h_aedd6bfe40ba0b209d7e0b9f8cf119efa} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_S64\_MAX\_cm@{DM\_S64\_MAX\_cm}}
+\index{DM\_S64\_MAX\_cm@{DM\_S64\_MAX\_cm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_S64\_MAX\_cm}{DM\_S64\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+S64\+\_\+\+MAX\+\_\+cm~\mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(9223372036854775807)}
+
+
+
+64-\/bit signed int maximum 
+
+\Hypertarget{CDataModel64bit_8h_ac59938ae62e8cc2fdc03b0eb050fd7b6}\label{CDataModel64bit_8h_ac59938ae62e8cc2fdc03b0eb050fd7b6} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_S64\_MIN\_cm@{DM\_S64\_MIN\_cm}}
+\index{DM\_S64\_MIN\_cm@{DM\_S64\_MIN\_cm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_S64\_MIN\_cm}{DM\_S64\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+S64\+\_\+\+MIN\+\_\+cm~(\mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(-\/9223372036854775807) -\/ \mbox{\hyperlink{CDataModel64bit_8h_ab52ddfd29c7d545d193a5930e40e9954}{DM\+\_\+\+LIT\+\_\+\+S64\+\_\+fm}}(1))}
+
+
+
+64-\/bit signed int minimum 
+
+\Hypertarget{CDataModel64bit_8h_a4ec8fdf8642bb681918739b579a5a331}\label{CDataModel64bit_8h_a4ec8fdf8642bb681918739b579a5a331} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_TO\_S64\_fm@{DM\_TO\_S64\_fm}}
+\index{DM\_TO\_S64\_fm@{DM\_TO\_S64\_fm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_S64\_fm}{DM\_TO\_S64\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+S64\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to 64-\/bit signed int 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModel64bit_8h_a8a1b93a2f8c766ca3fd0f28be18b46e3}\label{CDataModel64bit_8h_a8a1b93a2f8c766ca3fd0f28be18b46e3} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_TO\_U64\_fm@{DM\_TO\_U64\_fm}}
+\index{DM\_TO\_U64\_fm@{DM\_TO\_U64\_fm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_U64\_fm}{DM\_TO\_U64\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+U64\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to 64-\/bit unsigned int 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModel64bit_8h_aae1efdc6716f726ba6c8faa884fa3781}\label{CDataModel64bit_8h_aae1efdc6716f726ba6c8faa884fa3781} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_U64\_MAX\_cm@{DM\_U64\_MAX\_cm}}
+\index{DM\_U64\_MAX\_cm@{DM\_U64\_MAX\_cm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_U64\_MAX\_cm}{DM\_U64\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+U64\+\_\+\+MAX\+\_\+cm~\mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(18446744073709551615)}
+
+
+
+64-\/bit unsigned int maximum 
+
+\Hypertarget{CDataModel64bit_8h_a9b06b1cf0a60d9329aee15091fc31c4a}\label{CDataModel64bit_8h_a9b06b1cf0a60d9329aee15091fc31c4a} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!DM\_U64\_MIN\_cm@{DM\_U64\_MIN\_cm}}
+\index{DM\_U64\_MIN\_cm@{DM\_U64\_MIN\_cm}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{DM\_U64\_MIN\_cm}{DM\_U64\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+U64\+\_\+\+MIN\+\_\+cm~\mbox{\hyperlink{CDataModel64bit_8h_ab23e0aca52887c4eb4f212a48cc175f6}{DM\+\_\+\+LIT\+\_\+\+U64\+\_\+fm}}(0)}
+
+
+
+64-\/bit unsigned int minimum 
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}\label{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!dm\_s64\_t@{dm\_s64\_t}}
+\index{dm\_s64\_t@{dm\_s64\_t}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{dm\_s64\_t}{dm\_s64\_t}}
+{\footnotesize\ttfamily typedef signed long long int \mbox{\hyperlink{CDataModel64bit_8h_a72ef2852784c90491f8b73c270a3299f}{dm\+\_\+s64\+\_\+t}}}
+
+
+
+signed 64-\/bit int type 
+
+\Hypertarget{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}\label{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41} 
+\index{CDataModel64bit.h@{CDataModel64bit.h}!dm\_u64\_t@{dm\_u64\_t}}
+\index{dm\_u64\_t@{dm\_u64\_t}!CDataModel64bit.h@{CDataModel64bit.h}}
+\doxysubsubsection{\texorpdfstring{dm\_u64\_t}{dm\_u64\_t}}
+{\footnotesize\ttfamily typedef unsigned long long int \mbox{\hyperlink{CDataModel64bit_8h_ad2bd47a5c53916802209f9d033c0ce41}{dm\+\_\+u64\+\_\+t}}}
+
+
+
+unsigned 64-\/bit itn type 
+

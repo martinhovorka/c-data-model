@@ -1,0 +1,151 @@
+.TH "src/CDataModelErr.h" 3 "Version 1.1.1.0" "CDataModel" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/CDataModelErr.h
+.SH SYNOPSIS
+.br
+.PP
+\fC#include 'CDataModel32bit\&.h'\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDM_LIT_SERR_fm\fP(_VAL_)   ((\fBdm_serr_t\fP) \fBDM_LIT_S32_fm\fP(_VAL_))"
+.br
+.RI "define generic error signed type literal "
+.ti -1c
+.RI "#define \fBDM_LIT_UERR_fm\fP(_VAL_)   ((\fBdm_uerr_t\fP) \fBDM_LIT_U32_fm\fP(_VAL_))"
+.br
+.RI "define generic error unsigned type literal "
+.ti -1c
+.RI "#define \fBDM_SERR_MAX_cm\fP   \fBDM_LIT_SERR_fm\fP(\fBDM_S32_MAX_cm\fP)"
+.br
+.RI "generic error signed type maximum "
+.ti -1c
+.RI "#define \fBDM_SERR_MIN_cm\fP   \fBDM_LIT_SERR_fm\fP(\fBDM_S32_MIN_cm\fP)"
+.br
+.RI "generic error signed type minimum "
+.ti -1c
+.RI "#define \fBDM_TO_SERR_fm\fP(_VAR_)   ((\fBdm_serr_t\fP)(_VAR_))"
+.br
+.RI "cast to generic error signed type "
+.ti -1c
+.RI "#define \fBDM_TO_UERR_fm\fP(_VAR_)   ((\fBdm_uerr_t\fP)(_VAR_))"
+.br
+.RI "cast to generic error unsigned type "
+.ti -1c
+.RI "#define \fBDM_UERR_MAX_cm\fP   \fBDM_LIT_UERR_fm\fP(\fBDM_U32_MAX_cm\fP)"
+.br
+.RI "generic error unsigned type maximum "
+.ti -1c
+.RI "#define \fBDM_UERR_MIN_cm\fP   \fBDM_LIT_UERR_fm\fP(\fBDM_U32_MIN_cm\fP)"
+.br
+.RI "generic error unsigned type minimum "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef \fBdm_s32_t\fP \fBdm_serr_t\fP"
+.br
+.RI "generic error signed type "
+.ti -1c
+.RI "typedef \fBdm_u32_t\fP \fBdm_uerr_t\fP"
+.br
+.RI "generic error unsigned type "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.PP
+\fBAuthor\fP
+.RS 4
+Martin Hovorka hovorka.martin@protonmail.com 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.1\&.1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBCDataModelErr\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DM_LIT_SERR_fm(_VAL_)   ((\fBdm_serr_t\fP) \fBDM_LIT_S32_fm\fP(_VAL_))"
+
+.PP
+define generic error signed type literal 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_LIT_UERR_fm(_VAL_)   ((\fBdm_uerr_t\fP) \fBDM_LIT_U32_fm\fP(_VAL_))"
+
+.PP
+define generic error unsigned type literal 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_SERR_MAX_cm   \fBDM_LIT_SERR_fm\fP(\fBDM_S32_MAX_cm\fP)"
+
+.PP
+generic error signed type maximum 
+.SS "#define DM_SERR_MIN_cm   \fBDM_LIT_SERR_fm\fP(\fBDM_S32_MIN_cm\fP)"
+
+.PP
+generic error signed type minimum 
+.SS "#define DM_TO_SERR_fm(_VAR_)   ((\fBdm_serr_t\fP)(_VAR_))"
+
+.PP
+cast to generic error signed type 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_TO_UERR_fm(_VAR_)   ((\fBdm_uerr_t\fP)(_VAR_))"
+
+.PP
+cast to generic error unsigned type 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_UERR_MAX_cm   \fBDM_LIT_UERR_fm\fP(\fBDM_U32_MAX_cm\fP)"
+
+.PP
+generic error unsigned type maximum 
+.SS "#define DM_UERR_MIN_cm   \fBDM_LIT_UERR_fm\fP(\fBDM_U32_MIN_cm\fP)"
+
+.PP
+generic error unsigned type minimum 
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef \fBdm_s32_t\fP \fBdm_serr_t\fP"
+
+.PP
+generic error signed type 
+.SS "typedef \fBdm_u32_t\fP \fBdm_uerr_t\fP"
+
+.PP
+generic error unsigned type 
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for CDataModel from the source code\&.

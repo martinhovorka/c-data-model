@@ -1,0 +1,153 @@
+.TH "src/CDataModelPtr.h" 3 "Version 1.1.1.0" "CDataModel" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/CDataModelPtr.h
+.SH SYNOPSIS
+.br
+.PP
+\fC#include 'CDataModelId\&.h'\fP
+.br
+\fC#include 'CDataModel64bit\&.h'\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDM_LIT_SPTR_fm\fP(_VAL_)   ((\fBdm_sptr_t\fP) \fBDM_LIT_S64_fm\fP(_VAL_))"
+.br
+.RI "define pointer-size signed int literal (64-bit) "
+.ti -1c
+.RI "#define \fBDM_LIT_UPTR_fm\fP(_VAL_)   ((\fBdm_uptr_t\fP) \fBDM_LIT_U64_fm\fP(_VAL_))"
+.br
+.RI "define pointer-size unsigned int literal (64-bit) "
+.ti -1c
+.RI "#define \fBDM_SPTR_MAX_cm\fP   ((\fBdm_sptr_t\fP) \fBDM_S64_MAX_cm\fP)"
+.br
+.RI "signed pointer-size int maximum (64-bit) "
+.ti -1c
+.RI "#define \fBDM_SPTR_MIN_cm\fP   ((\fBdm_sptr_t\fP) \fBDM_S64_MIN_cm\fP)"
+.br
+.RI "signed pointer-size int minimum (64-bit) "
+.ti -1c
+.RI "#define \fBDM_TO_SPTR_fm\fP(_VAR_)   ((\fBdm_sptr_t\fP)(_VAR_))"
+.br
+.RI "cast to pointer-size unsigned int "
+.ti -1c
+.RI "#define \fBDM_TO_UPTR_fm\fP(_VAR_)   ((\fBdm_uptr_t\fP)(_VAR_))"
+.br
+.RI "cast to pointer-size signed int "
+.ti -1c
+.RI "#define \fBDM_UPTR_MAX_cm\fP   ((\fBdm_uptr_t\fP) \fBDM_U64_MAX_cm\fP)"
+.br
+.RI "unsigned pointer-size int maximum (64-bit) "
+.ti -1c
+.RI "#define \fBDM_UPTR_MIN_cm\fP   ((\fBdm_uptr_t\fP) \fBDM_U64_MIN_cm\fP)"
+.br
+.RI "unsigned pointer-size int minimum (64-bit) "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef \fBdm_s64_t\fP \fBdm_sptr_t\fP"
+.br
+.RI "signed pointer size int type (64-bit) "
+.ti -1c
+.RI "typedef \fBdm_u64_t\fP \fBdm_uptr_t\fP"
+.br
+.RI "unsigned pointer size int type (64-bit) "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.PP
+\fBAuthor\fP
+.RS 4
+Martin Hovorka hovorka.martin@protonmail.com 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.1\&.1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBCDataModelPtr\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DM_LIT_SPTR_fm(_VAL_)   ((\fBdm_sptr_t\fP) \fBDM_LIT_S64_fm\fP(_VAL_))"
+
+.PP
+define pointer-size signed int literal (64-bit) 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_LIT_UPTR_fm(_VAL_)   ((\fBdm_uptr_t\fP) \fBDM_LIT_U64_fm\fP(_VAL_))"
+
+.PP
+define pointer-size unsigned int literal (64-bit) 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_SPTR_MAX_cm   ((\fBdm_sptr_t\fP) \fBDM_S64_MAX_cm\fP)"
+
+.PP
+signed pointer-size int maximum (64-bit) 
+.SS "#define DM_SPTR_MIN_cm   ((\fBdm_sptr_t\fP) \fBDM_S64_MIN_cm\fP)"
+
+.PP
+signed pointer-size int minimum (64-bit) 
+.SS "#define DM_TO_SPTR_fm(_VAR_)   ((\fBdm_sptr_t\fP)(_VAR_))"
+
+.PP
+cast to pointer-size unsigned int 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_TO_UPTR_fm(_VAR_)   ((\fBdm_uptr_t\fP)(_VAR_))"
+
+.PP
+cast to pointer-size signed int 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_UPTR_MAX_cm   ((\fBdm_uptr_t\fP) \fBDM_U64_MAX_cm\fP)"
+
+.PP
+unsigned pointer-size int maximum (64-bit) 
+.SS "#define DM_UPTR_MIN_cm   ((\fBdm_uptr_t\fP) \fBDM_U64_MIN_cm\fP)"
+
+.PP
+unsigned pointer-size int minimum (64-bit) 
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef \fBdm_s64_t\fP \fBdm_sptr_t\fP"
+
+.PP
+signed pointer size int type (64-bit) 
+.SS "typedef \fBdm_u64_t\fP \fBdm_uptr_t\fP"
+
+.PP
+unsigned pointer size int type (64-bit) 
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for CDataModel from the source code\&.

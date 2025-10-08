@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModelId_8h" kind="file" language="C++">
+    <compoundname>CDataModelId.h</compoundname>
+    <includedby refid="CDataModel32bit_8h" local="yes">src/CDataModel32bit.h</includedby>
+    <includedby refid="CDataModelPtr_8h" local="yes">src/CDataModelPtr.h</includedby>
+    <invincdepgraph>
+      <node id="4">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="3">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>src/CDataModel32bit.h</label>
+        <link refid="CDataModel32bit_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/CDataModelErr.h</label>
+        <link refid="CDataModelErr_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModelId.h</label>
+        <link refid="CDataModelId_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>src/CDataModelNat.h</label>
+        <link refid="CDataModelNat_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>src/CDataModelPtr.h</label>
+        <link refid="CDataModelPtr_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>src/CDataModelSz.h</label>
+        <link refid="CDataModelSz_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModelId_8h_1a5ad03d8821ff407a4a7ab647859266bf" prot="public" static="no">
+        <name>DM_ILP32_cm</name>
+        <initializer>444U</initializer>
+        <briefdescription>
+<para>ILP32 data model. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 32b / 4B sizeof(long) = 32b / 4B sizeof(long long) = 64b / 8B sizeof(void*) = 32b / 4B </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelId.h" line="52" column="9" bodyfile="src/CDataModelId.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelId_8h_1a8d720cd2eeb595d8bebd5c6978e6a0b8" prot="public" static="no">
+        <name>DM_LLP64_cm</name>
+        <initializer>448U</initializer>
+        <briefdescription>
+<para>LLP64 data model. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 32b / 4B sizeof(long) = 32b / 4B sizeof(long long) = 64b / 8B sizeof(void*) = 64b / 8B </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelId.h" line="64" column="9" bodyfile="src/CDataModelId.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelId_8h_1ae9f97f3c2bcdb799cc29cb71add9d288" prot="public" static="no">
+        <name>DM_LP32_cm</name>
+        <initializer>244U</initializer>
+        <briefdescription>
+<para>LP32 data model. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 16b / 2B sizeof(long) = 32b / 4B sizeof(long long) = 64b / 8B sizeof(void*) = 32b / 4B </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelId.h" line="40" column="9" bodyfile="src/CDataModelId.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelId_8h_1a4f031fab05677d6c13f4e4aad3c375ed" prot="public" static="no">
+        <name>DM_LP64_cm</name>
+        <initializer>488U</initializer>
+        <briefdescription>
+<para>LP64 data model. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 32b / 4B sizeof(long) = 64b / 8B sizeof(long long) = 64b / 8B sizeof(void*) = 64b / 8B </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelId.h" line="75" column="9" bodyfile="src/CDataModelId.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_ID_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_ID_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="CDataModelId_8h_1ae9f97f3c2bcdb799cc29cb71add9d288" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LP32_cm<sp/>244U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="CDataModelId_8h_1a5ad03d8821ff407a4a7ab647859266bf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_ILP32_cm<sp/>444U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="CDataModelId_8h_1a8d720cd2eeb595d8bebd5c6978e6a0b8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LLP64_cm<sp/>448U</highlight></codeline>
+<codeline lineno="75" refid="CDataModelId_8h_1a4f031fab05677d6c13f4e4aad3c375ed" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LP64_cm<sp/>488U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_ID_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModelId.h"/>
+  </compounddef>
+</doxygen>

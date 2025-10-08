@@ -1,0 +1,158 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}File Index}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}File List}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}File Documentation}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model.c File Reference}{3}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Detailed Description}{4}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Macro Definition Documentation}{4}{subsection.2.1.2}%
+\contentsline {subsubsection}{\numberline {2.1.2.1}DM\_ACTUAL\_SIZES\_cm}{4}{subsubsection.2.1.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.2.2}DM\_ILP32\_SIZES\_cm}{5}{subsubsection.2.1.2.2}%
+\contentsline {subsubsection}{\numberline {2.1.2.3}DM\_LLP64\_SIZES\_cm}{5}{subsubsection.2.1.2.3}%
+\contentsline {subsubsection}{\numberline {2.1.2.4}DM\_LP32\_SIZES\_cm}{5}{subsubsection.2.1.2.4}%
+\contentsline {subsubsection}{\numberline {2.1.2.5}DM\_LP64\_SIZES\_cm}{5}{subsubsection.2.1.2.5}%
+\contentsline {subsubsection}{\numberline {2.1.2.6}DM\_PLATFORM\_SIZES\_cm}{5}{subsubsection.2.1.2.6}%
+\contentsline {subsubsection}{\numberline {2.1.2.7}DM\_TYPE\_IDX\_CHAR\_cm}{5}{subsubsection.2.1.2.7}%
+\contentsline {subsubsection}{\numberline {2.1.2.8}DM\_TYPE\_IDX\_INT\_cm}{5}{subsubsection.2.1.2.8}%
+\contentsline {subsubsection}{\numberline {2.1.2.9}DM\_TYPE\_IDX\_LLONG\_cm}{5}{subsubsection.2.1.2.9}%
+\contentsline {subsubsection}{\numberline {2.1.2.10}DM\_TYPE\_IDX\_LONG\_cm}{6}{subsubsection.2.1.2.10}%
+\contentsline {subsubsection}{\numberline {2.1.2.11}DM\_TYPE\_IDX\_PTR\_cm}{6}{subsubsection.2.1.2.11}%
+\contentsline {subsubsection}{\numberline {2.1.2.12}DM\_TYPE\_IDX\_SHORT\_cm}{6}{subsubsection.2.1.2.12}%
+\contentsline {subsubsection}{\numberline {2.1.2.13}DM\_TYPE\_LENGTHS\_cm}{6}{subsubsection.2.1.2.13}%
+\contentsline {subsection}{\numberline {2.1.3}Typedef Documentation}{6}{subsection.2.1.3}%
+\contentsline {subsubsection}{\numberline {2.1.3.1}dm\_typeLengths\_a}{6}{subsubsection.2.1.3.1}%
+\contentsline {subsection}{\numberline {2.1.4}Function Documentation}{6}{subsection.2.1.4}%
+\contentsline {subsubsection}{\numberline {2.1.4.1}dm\_assertDataModel\_f()}{6}{subsubsection.2.1.4.1}%
+\contentsline {subsubsection}{\numberline {2.1.4.2}dm\_getVersion\_f()}{7}{subsubsection.2.1.4.2}%
+\contentsline {subsubsection}{\numberline {2.1.4.3}dm\_getVersionStr\_f()}{7}{subsubsection.2.1.4.3}%
+\contentsline {section}{\numberline {2.2}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model.h File Reference}{7}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Detailed Description}{8}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Data Structure Documentation}{9}{subsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.2.1}struct dm\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}version\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}s}{9}{subsubsection.2.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.3}Macro Definition Documentation}{9}{subsection.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.3.1}\_C\_DATA\_MODEL\_H\_}{9}{subsubsection.2.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.2.3.2}DM\_VERSION\_INITIALIZER\_cm}{9}{subsubsection.2.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.2.3.3}DM\_VERSION\_STRING\_cm}{9}{subsubsection.2.2.3.3}%
+\contentsline {subsection}{\numberline {2.2.4}Function Documentation}{10}{subsection.2.2.4}%
+\contentsline {subsubsection}{\numberline {2.2.4.1}dm\_assertDataModel\_f()}{10}{subsubsection.2.2.4.1}%
+\contentsline {subsubsection}{\numberline {2.2.4.2}dm\_getVersion\_f()}{10}{subsubsection.2.2.4.2}%
+\contentsline {subsubsection}{\numberline {2.2.4.3}dm\_getVersionStr\_f()}{10}{subsubsection.2.2.4.3}%
+\contentsline {section}{\numberline {2.3}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model16bit.h File Reference}{11}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Detailed Description}{12}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Macro Definition Documentation}{12}{subsection.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.3.2.1}DM\_LIT\_S16\_fm}{12}{subsubsection.2.3.2.1}%
+\contentsline {subsubsection}{\numberline {2.3.2.2}DM\_LIT\_U16\_fm}{12}{subsubsection.2.3.2.2}%
+\contentsline {subsubsection}{\numberline {2.3.2.3}DM\_S16\_MAX\_cm}{12}{subsubsection.2.3.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.2.4}DM\_S16\_MIN\_cm}{13}{subsubsection.2.3.2.4}%
+\contentsline {subsubsection}{\numberline {2.3.2.5}DM\_TO\_S16\_fm}{13}{subsubsection.2.3.2.5}%
+\contentsline {subsubsection}{\numberline {2.3.2.6}DM\_TO\_U16\_fm}{13}{subsubsection.2.3.2.6}%
+\contentsline {subsubsection}{\numberline {2.3.2.7}DM\_U16\_MAX\_cm}{13}{subsubsection.2.3.2.7}%
+\contentsline {subsubsection}{\numberline {2.3.2.8}DM\_U16\_MIN\_cm}{13}{subsubsection.2.3.2.8}%
+\contentsline {subsection}{\numberline {2.3.3}Typedef Documentation}{14}{subsection.2.3.3}%
+\contentsline {subsubsection}{\numberline {2.3.3.1}dm\_s16\_t}{14}{subsubsection.2.3.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.3.2}dm\_u16\_t}{14}{subsubsection.2.3.3.2}%
+\contentsline {section}{\numberline {2.4}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model32bit.h File Reference}{14}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Detailed Description}{16}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Macro Definition Documentation}{16}{subsection.2.4.2}%
+\contentsline {subsubsection}{\numberline {2.4.2.1}DM\_LIT\_S32\_fm}{16}{subsubsection.2.4.2.1}%
+\contentsline {subsubsection}{\numberline {2.4.2.2}DM\_LIT\_U32\_fm}{16}{subsubsection.2.4.2.2}%
+\contentsline {subsubsection}{\numberline {2.4.2.3}DM\_S32\_MAX\_cm}{16}{subsubsection.2.4.2.3}%
+\contentsline {subsubsection}{\numberline {2.4.2.4}DM\_S32\_MIN\_cm}{17}{subsubsection.2.4.2.4}%
+\contentsline {subsubsection}{\numberline {2.4.2.5}DM\_TO\_S32\_fm}{17}{subsubsection.2.4.2.5}%
+\contentsline {subsubsection}{\numberline {2.4.2.6}DM\_TO\_U32\_fm}{17}{subsubsection.2.4.2.6}%
+\contentsline {subsubsection}{\numberline {2.4.2.7}DM\_U32\_MAX\_cm}{17}{subsubsection.2.4.2.7}%
+\contentsline {subsubsection}{\numberline {2.4.2.8}DM\_U32\_MIN\_cm}{17}{subsubsection.2.4.2.8}%
+\contentsline {subsection}{\numberline {2.4.3}Typedef Documentation}{18}{subsection.2.4.3}%
+\contentsline {subsubsection}{\numberline {2.4.3.1}dm\_s32\_t}{18}{subsubsection.2.4.3.1}%
+\contentsline {subsubsection}{\numberline {2.4.3.2}dm\_u32\_t}{18}{subsubsection.2.4.3.2}%
+\contentsline {section}{\numberline {2.5}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model64bit.h File Reference}{18}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Detailed Description}{19}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Macro Definition Documentation}{19}{subsection.2.5.2}%
+\contentsline {subsubsection}{\numberline {2.5.2.1}DM\_LIT\_S64\_fm}{19}{subsubsection.2.5.2.1}%
+\contentsline {subsubsection}{\numberline {2.5.2.2}DM\_LIT\_U64\_fm}{20}{subsubsection.2.5.2.2}%
+\contentsline {subsubsection}{\numberline {2.5.2.3}DM\_S64\_MAX\_cm}{20}{subsubsection.2.5.2.3}%
+\contentsline {subsubsection}{\numberline {2.5.2.4}DM\_S64\_MIN\_cm}{20}{subsubsection.2.5.2.4}%
+\contentsline {subsubsection}{\numberline {2.5.2.5}DM\_TO\_S64\_fm}{20}{subsubsection.2.5.2.5}%
+\contentsline {subsubsection}{\numberline {2.5.2.6}DM\_TO\_U64\_fm}{20}{subsubsection.2.5.2.6}%
+\contentsline {subsubsection}{\numberline {2.5.2.7}DM\_U64\_MAX\_cm}{21}{subsubsection.2.5.2.7}%
+\contentsline {subsubsection}{\numberline {2.5.2.8}DM\_U64\_MIN\_cm}{21}{subsubsection.2.5.2.8}%
+\contentsline {subsection}{\numberline {2.5.3}Typedef Documentation}{21}{subsection.2.5.3}%
+\contentsline {subsubsection}{\numberline {2.5.3.1}dm\_s64\_t}{21}{subsubsection.2.5.3.1}%
+\contentsline {subsubsection}{\numberline {2.5.3.2}dm\_u64\_t}{21}{subsubsection.2.5.3.2}%
+\contentsline {section}{\numberline {2.6}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model8bit.h File Reference}{21}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Detailed Description}{22}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Macro Definition Documentation}{22}{subsection.2.6.2}%
+\contentsline {subsubsection}{\numberline {2.6.2.1}DM\_LIT\_S8\_fm}{22}{subsubsection.2.6.2.1}%
+\contentsline {subsubsection}{\numberline {2.6.2.2}DM\_LIT\_U8\_fm}{23}{subsubsection.2.6.2.2}%
+\contentsline {subsubsection}{\numberline {2.6.2.3}DM\_S8\_MAX\_cm}{23}{subsubsection.2.6.2.3}%
+\contentsline {subsubsection}{\numberline {2.6.2.4}DM\_S8\_MIN\_cm}{23}{subsubsection.2.6.2.4}%
+\contentsline {subsubsection}{\numberline {2.6.2.5}DM\_TO\_S8\_fm}{23}{subsubsection.2.6.2.5}%
+\contentsline {subsubsection}{\numberline {2.6.2.6}DM\_TO\_U8\_fm}{24}{subsubsection.2.6.2.6}%
+\contentsline {subsubsection}{\numberline {2.6.2.7}DM\_U8\_MAX\_cm}{24}{subsubsection.2.6.2.7}%
+\contentsline {subsubsection}{\numberline {2.6.2.8}DM\_U8\_MIN\_cm}{24}{subsubsection.2.6.2.8}%
+\contentsline {subsection}{\numberline {2.6.3}Typedef Documentation}{24}{subsection.2.6.3}%
+\contentsline {subsubsection}{\numberline {2.6.3.1}dm\_s8\_t}{24}{subsubsection.2.6.3.1}%
+\contentsline {subsubsection}{\numberline {2.6.3.2}dm\_u8\_t}{24}{subsubsection.2.6.3.2}%
+\contentsline {section}{\numberline {2.7}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Err.h File Reference}{25}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}Detailed Description}{26}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Macro Definition Documentation}{26}{subsection.2.7.2}%
+\contentsline {subsubsection}{\numberline {2.7.2.1}DM\_LIT\_SERR\_fm}{26}{subsubsection.2.7.2.1}%
+\contentsline {subsubsection}{\numberline {2.7.2.2}DM\_LIT\_UERR\_fm}{27}{subsubsection.2.7.2.2}%
+\contentsline {subsubsection}{\numberline {2.7.2.3}DM\_SERR\_MAX\_cm}{27}{subsubsection.2.7.2.3}%
+\contentsline {subsubsection}{\numberline {2.7.2.4}DM\_SERR\_MIN\_cm}{27}{subsubsection.2.7.2.4}%
+\contentsline {subsubsection}{\numberline {2.7.2.5}DM\_TO\_SERR\_fm}{27}{subsubsection.2.7.2.5}%
+\contentsline {subsubsection}{\numberline {2.7.2.6}DM\_TO\_UERR\_fm}{27}{subsubsection.2.7.2.6}%
+\contentsline {subsubsection}{\numberline {2.7.2.7}DM\_UERR\_MAX\_cm}{28}{subsubsection.2.7.2.7}%
+\contentsline {subsubsection}{\numberline {2.7.2.8}DM\_UERR\_MIN\_cm}{28}{subsubsection.2.7.2.8}%
+\contentsline {subsection}{\numberline {2.7.3}Typedef Documentation}{28}{subsection.2.7.3}%
+\contentsline {subsubsection}{\numberline {2.7.3.1}dm\_serr\_t}{28}{subsubsection.2.7.3.1}%
+\contentsline {subsubsection}{\numberline {2.7.3.2}dm\_uerr\_t}{28}{subsubsection.2.7.3.2}%
+\contentsline {section}{\numberline {2.8}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Id.h File Reference}{28}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}Detailed Description}{29}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {2.8.2}Macro Definition Documentation}{29}{subsection.2.8.2}%
+\contentsline {subsubsection}{\numberline {2.8.2.1}DM\_ILP32\_cm}{29}{subsubsection.2.8.2.1}%
+\contentsline {subsubsection}{\numberline {2.8.2.2}DM\_LLP64\_cm}{29}{subsubsection.2.8.2.2}%
+\contentsline {subsubsection}{\numberline {2.8.2.3}DM\_LP32\_cm}{29}{subsubsection.2.8.2.3}%
+\contentsline {subsubsection}{\numberline {2.8.2.4}DM\_LP64\_cm}{30}{subsubsection.2.8.2.4}%
+\contentsline {section}{\numberline {2.9}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Nat.h File Reference}{30}{section.2.9}%
+\contentsline {subsection}{\numberline {2.9.1}Detailed Description}{31}{subsection.2.9.1}%
+\contentsline {subsection}{\numberline {2.9.2}Macro Definition Documentation}{31}{subsection.2.9.2}%
+\contentsline {subsubsection}{\numberline {2.9.2.1}DM\_LIT\_SNAT\_fm}{31}{subsubsection.2.9.2.1}%
+\contentsline {subsubsection}{\numberline {2.9.2.2}DM\_LIT\_UNAT\_fm}{32}{subsubsection.2.9.2.2}%
+\contentsline {subsubsection}{\numberline {2.9.2.3}DM\_SNAT\_MAX\_cm}{32}{subsubsection.2.9.2.3}%
+\contentsline {subsubsection}{\numberline {2.9.2.4}DM\_SNAT\_MIN\_cm}{32}{subsubsection.2.9.2.4}%
+\contentsline {subsubsection}{\numberline {2.9.2.5}DM\_TO\_SNAT\_fm}{32}{subsubsection.2.9.2.5}%
+\contentsline {subsubsection}{\numberline {2.9.2.6}DM\_TO\_UNAT\_fm}{33}{subsubsection.2.9.2.6}%
+\contentsline {subsubsection}{\numberline {2.9.2.7}DM\_UNAT\_MAX\_cm}{33}{subsubsection.2.9.2.7}%
+\contentsline {subsubsection}{\numberline {2.9.2.8}DM\_UNAT\_MIN\_cm}{33}{subsubsection.2.9.2.8}%
+\contentsline {subsection}{\numberline {2.9.3}Typedef Documentation}{33}{subsection.2.9.3}%
+\contentsline {subsubsection}{\numberline {2.9.3.1}dm\_snat\_t}{33}{subsubsection.2.9.3.1}%
+\contentsline {subsubsection}{\numberline {2.9.3.2}dm\_unat\_t}{33}{subsubsection.2.9.3.2}%
+\contentsline {section}{\numberline {2.10}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Ptr.h File Reference}{34}{section.2.10}%
+\contentsline {subsection}{\numberline {2.10.1}Detailed Description}{35}{subsection.2.10.1}%
+\contentsline {subsection}{\numberline {2.10.2}Macro Definition Documentation}{35}{subsection.2.10.2}%
+\contentsline {subsubsection}{\numberline {2.10.2.1}DM\_LIT\_SPTR\_fm}{35}{subsubsection.2.10.2.1}%
+\contentsline {subsubsection}{\numberline {2.10.2.2}DM\_LIT\_UPTR\_fm}{36}{subsubsection.2.10.2.2}%
+\contentsline {subsubsection}{\numberline {2.10.2.3}DM\_SPTR\_MAX\_cm}{36}{subsubsection.2.10.2.3}%
+\contentsline {subsubsection}{\numberline {2.10.2.4}DM\_SPTR\_MIN\_cm}{36}{subsubsection.2.10.2.4}%
+\contentsline {subsubsection}{\numberline {2.10.2.5}DM\_TO\_SPTR\_fm}{36}{subsubsection.2.10.2.5}%
+\contentsline {subsubsection}{\numberline {2.10.2.6}DM\_TO\_UPTR\_fm}{36}{subsubsection.2.10.2.6}%
+\contentsline {subsubsection}{\numberline {2.10.2.7}DM\_UPTR\_MAX\_cm}{37}{subsubsection.2.10.2.7}%
+\contentsline {subsubsection}{\numberline {2.10.2.8}DM\_UPTR\_MIN\_cm}{37}{subsubsection.2.10.2.8}%
+\contentsline {subsection}{\numberline {2.10.3}Typedef Documentation}{37}{subsection.2.10.3}%
+\contentsline {subsubsection}{\numberline {2.10.3.1}dm\_sptr\_t}{37}{subsubsection.2.10.3.1}%
+\contentsline {subsubsection}{\numberline {2.10.3.2}dm\_uptr\_t}{37}{subsubsection.2.10.3.2}%
+\contentsline {section}{\numberline {2.11}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}CData\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Model\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Sz.h File Reference}{38}{section.2.11}%
+\contentsline {subsection}{\numberline {2.11.1}Detailed Description}{39}{subsection.2.11.1}%
+\contentsline {subsection}{\numberline {2.11.2}Macro Definition Documentation}{39}{subsection.2.11.2}%
+\contentsline {subsubsection}{\numberline {2.11.2.1}DM\_LIT\_SSIZE\_fm}{39}{subsubsection.2.11.2.1}%
+\contentsline {subsubsection}{\numberline {2.11.2.2}DM\_LIT\_USIZE\_fm}{40}{subsubsection.2.11.2.2}%
+\contentsline {subsubsection}{\numberline {2.11.2.3}DM\_SSIZE\_MAX\_cm}{40}{subsubsection.2.11.2.3}%
+\contentsline {subsubsection}{\numberline {2.11.2.4}DM\_SSIZE\_MIN\_cm}{40}{subsubsection.2.11.2.4}%
+\contentsline {subsubsection}{\numberline {2.11.2.5}DM\_TO\_SSIZE\_fm}{40}{subsubsection.2.11.2.5}%
+\contentsline {subsubsection}{\numberline {2.11.2.6}DM\_TO\_USIZE\_fm}{40}{subsubsection.2.11.2.6}%
+\contentsline {subsubsection}{\numberline {2.11.2.7}DM\_USIZE\_MAX\_cm}{41}{subsubsection.2.11.2.7}%
+\contentsline {subsubsection}{\numberline {2.11.2.8}DM\_USIZE\_MIN\_cm}{41}{subsubsection.2.11.2.8}%
+\contentsline {subsection}{\numberline {2.11.3}Typedef Documentation}{41}{subsection.2.11.3}%
+\contentsline {subsubsection}{\numberline {2.11.3.1}dm\_ssize\_t}{41}{subsubsection.2.11.3.1}%
+\contentsline {subsubsection}{\numberline {2.11.3.2}dm\_usize\_t}{41}{subsubsection.2.11.3.2}%
+\contentsline {chapter}{Index}{43}{section*.42}%

@@ -1,0 +1,151 @@
+.TH "src/CDataModelSz.h" 3 "Version 1.1.1.0" "CDataModel" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/CDataModelSz.h
+.SH SYNOPSIS
+.br
+.PP
+\fC#include 'CDataModelPtr\&.h'\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDM_LIT_SSIZE_fm\fP(_VAL_)   ((\fBdm_ssize_t\fP) \fBDM_LIT_SPTR_fm\fP(_VAL_))"
+.br
+.RI "define size-type signed int (32/64 bit) literal "
+.ti -1c
+.RI "#define \fBDM_LIT_USIZE_fm\fP(_VAL_)   ((\fBdm_usize_t\fP) \fBDM_LIT_UPTR_fm\fP(_VAL_))"
+.br
+.RI "define size-type unsigned int (32/64 bit) literal "
+.ti -1c
+.RI "#define \fBDM_SSIZE_MAX_cm\fP   ((\fBdm_ssize_t\fP) \fBDM_SPTR_MAX_cm\fP)"
+.br
+.RI "size-type signed int (32/64 bit) maximum "
+.ti -1c
+.RI "#define \fBDM_SSIZE_MIN_cm\fP   ((\fBdm_ssize_t\fP) \fBDM_SPTR_MIN_cm\fP)"
+.br
+.RI "size-type signed int (32/64 bit) minimum "
+.ti -1c
+.RI "#define \fBDM_TO_SSIZE_fm\fP(_VAR_)   ((\fBdm_ssize_t\fP)(_VAR_))"
+.br
+.RI "cast to size-type signed int (32/64 bit) "
+.ti -1c
+.RI "#define \fBDM_TO_USIZE_fm\fP(_VAR_)   ((\fBdm_usize_t\fP)(_VAR_))"
+.br
+.RI "cast to size-type unsigned int (32/64 bit) "
+.ti -1c
+.RI "#define \fBDM_USIZE_MAX_cm\fP   ((\fBdm_usize_t\fP) \fBDM_UPTR_MAX_cm\fP)"
+.br
+.RI "size-type unsigned int (32/64 bit) maximum "
+.ti -1c
+.RI "#define \fBDM_USIZE_MIN_cm\fP   ((\fBdm_usize_t\fP) \fBDM_UPTR_MIN_cm\fP)"
+.br
+.RI "size-type unsigned int (32/64 bit) minimum "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef \fBdm_sptr_t\fP \fBdm_ssize_t\fP"
+.br
+.RI "size-type signed int (32/64 bit) "
+.ti -1c
+.RI "typedef \fBdm_uptr_t\fP \fBdm_usize_t\fP"
+.br
+.RI "size-type unsigned int (32/64 bit) "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.PP
+\fBAuthor\fP
+.RS 4
+Martin Hovorka hovorka.martin@protonmail.com 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.1\&.1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBCDataModelSz\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DM_LIT_SSIZE_fm(_VAL_)   ((\fBdm_ssize_t\fP) \fBDM_LIT_SPTR_fm\fP(_VAL_))"
+
+.PP
+define size-type signed int (32/64 bit) literal 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_LIT_USIZE_fm(_VAL_)   ((\fBdm_usize_t\fP) \fBDM_LIT_UPTR_fm\fP(_VAL_))"
+
+.PP
+define size-type unsigned int (32/64 bit) literal 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_SSIZE_MAX_cm   ((\fBdm_ssize_t\fP) \fBDM_SPTR_MAX_cm\fP)"
+
+.PP
+size-type signed int (32/64 bit) maximum 
+.SS "#define DM_SSIZE_MIN_cm   ((\fBdm_ssize_t\fP) \fBDM_SPTR_MIN_cm\fP)"
+
+.PP
+size-type signed int (32/64 bit) minimum 
+.SS "#define DM_TO_SSIZE_fm(_VAR_)   ((\fBdm_ssize_t\fP)(_VAR_))"
+
+.PP
+cast to size-type signed int (32/64 bit) 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_TO_USIZE_fm(_VAR_)   ((\fBdm_usize_t\fP)(_VAR_))"
+
+.PP
+cast to size-type unsigned int (32/64 bit) 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_USIZE_MAX_cm   ((\fBdm_usize_t\fP) \fBDM_UPTR_MAX_cm\fP)"
+
+.PP
+size-type unsigned int (32/64 bit) maximum 
+.SS "#define DM_USIZE_MIN_cm   ((\fBdm_usize_t\fP) \fBDM_UPTR_MIN_cm\fP)"
+
+.PP
+size-type unsigned int (32/64 bit) minimum 
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef \fBdm_sptr_t\fP \fBdm_ssize_t\fP"
+
+.PP
+size-type signed int (32/64 bit) 
+.SS "typedef \fBdm_uptr_t\fP \fBdm_usize_t\fP"
+
+.PP
+size-type unsigned int (32/64 bit) 
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for CDataModel from the source code\&.

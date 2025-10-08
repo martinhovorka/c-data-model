@@ -1,0 +1,320 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_CDataModel_8c" xml:lang="en-US">
+<title>src/CDataModel.c File Reference</title>
+<indexterm><primary>src/CDataModel.c</primary></indexterm>
+<programlisting linenumbering="unnumbered">#include &quot;CDataModel.h&quot;<?linebreak?></programlisting>Include dependency graph for CDataModel.c:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModel_8c__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08">DM_ACTUAL_SIZES_cm</link>&#160;&#160;&#160;{sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void *)}</para>
+
+<para>macro defined array of platform int sizes </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a167c74d3e2c2ae519227b9a5a9bf73c6">DM_ILP32_SIZES_cm</link>&#160;&#160;&#160;{1U, 2U, 4U, 4U, 8U, 4U}</para>
+
+<para>macro defines array of ILP32 int sizes </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1aeb25abb0f4e0bb7af67b57e0bb53d543">DM_LLP64_SIZES_cm</link>&#160;&#160;&#160;{1U, 2U, 4U, 4U, 8U, 8U}</para>
+
+<para>macro defines array of LLP64 int sizes </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a5bca67f3bebb16366633966be1b520a7">DM_LP32_SIZES_cm</link>&#160;&#160;&#160;{1U, 2U, 2U, 4U, 8U, 4U}</para>
+
+<para>macro defines array of LP32 int sizes </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37">DM_LP64_SIZES_cm</link>&#160;&#160;&#160;{1U, 2U, 4U, 8U, 8U, 8U}</para>
+
+<para>macro defines array of LP64 int sizes </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1abef4170068b16966a9110d0eefed583a">DM_PLATFORM_SIZES_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37">DM_LP64_SIZES_cm</link></para>
+
+<para>actual platform int sizes for DM_LP64_cm </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8">DM_TYPE_IDX_CHAR_cm</link>&#160;&#160;&#160;0U</para>
+
+<para>char index </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02">DM_TYPE_IDX_INT_cm</link>&#160;&#160;&#160;2U</para>
+
+<para>int index </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda">DM_TYPE_IDX_LLONG_cm</link>&#160;&#160;&#160;4U</para>
+
+<para>long long index </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7">DM_TYPE_IDX_LONG_cm</link>&#160;&#160;&#160;3U</para>
+
+<para>long index </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f">DM_TYPE_IDX_PTR_cm</link>&#160;&#160;&#160;5U</para>
+
+<para>pointer index </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2">DM_TYPE_IDX_SHORT_cm</link>&#160;&#160;&#160;1U</para>
+
+<para>short index </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8c_1a9971326c7dc6bf60eb650aa919d2966e">DM_TYPE_LENGTHS_cm</link>&#160;&#160;&#160;6U</para>
+
+<para>length of dm_typeLengths_a type </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Typedefs    </title>
+        <itemizedlist>
+            <listitem><para>typedef const unsigned <link linkend="_CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1">dm_typeLengths_a</link>[6U]</para>
+
+<para>array for storing type lengths </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>int <link linkend="_CDataModel_8c_1aa93530dae6b3b300291e947ec3074999">dm_assertDataModel_f</link> (void)</para>
+
+<para>function validates selected data model to actual data sizes </para>
+</listitem>
+            <listitem><para>const <link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link> * <link linkend="_CDataModel_8c_1ab05a3fb0fc2dbd647806986984800797">dm_getVersion_f</link> (void)</para>
+
+<para>function returns pointer to version structure </para>
+</listitem>
+            <listitem><para>const char * <link linkend="_CDataModel_8c_1a792499ad66f9a942d46b437ce4d1cba2">dm_getVersionStr_f</link> (void)</para>
+
+<para>returns pointer to version null-terminated version string </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para><formalpara><title>Author</title>
+
+<para>Martin Hovorka <link xlink:href="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</link> </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.1.1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_">CDataModel.c</link>.</para>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08"/><section>
+    <title>DM_ACTUAL_SIZES_cm</title>
+<indexterm><primary>DM_ACTUAL_SIZES_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_ACTUAL_SIZES_cm</secondary></indexterm>
+<para><computeroutput>#define DM_ACTUAL_SIZES_cm&#160;&#160;&#160;{sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void *)}</computeroutput></para><para>
+
+<para>macro defined array of platform int sizes </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a167c74d3e2c2ae519227b9a5a9bf73c6"/><section>
+    <title>DM_ILP32_SIZES_cm</title>
+<indexterm><primary>DM_ILP32_SIZES_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_ILP32_SIZES_cm</secondary></indexterm>
+<para><computeroutput>#define DM_ILP32_SIZES_cm&#160;&#160;&#160;{1U, 2U, 4U, 4U, 8U, 4U}</computeroutput></para><para>
+
+<para>macro defines array of ILP32 int sizes </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1aeb25abb0f4e0bb7af67b57e0bb53d543"/><section>
+    <title>DM_LLP64_SIZES_cm</title>
+<indexterm><primary>DM_LLP64_SIZES_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_LLP64_SIZES_cm</secondary></indexterm>
+<para><computeroutput>#define DM_LLP64_SIZES_cm&#160;&#160;&#160;{1U, 2U, 4U, 4U, 8U, 8U}</computeroutput></para><para>
+
+<para>macro defines array of LLP64 int sizes </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a5bca67f3bebb16366633966be1b520a7"/><section>
+    <title>DM_LP32_SIZES_cm</title>
+<indexterm><primary>DM_LP32_SIZES_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_LP32_SIZES_cm</secondary></indexterm>
+<para><computeroutput>#define DM_LP32_SIZES_cm&#160;&#160;&#160;{1U, 2U, 2U, 4U, 8U, 4U}</computeroutput></para><para>
+
+<para>macro defines array of LP32 int sizes </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37"/><section>
+    <title>DM_LP64_SIZES_cm</title>
+<indexterm><primary>DM_LP64_SIZES_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_LP64_SIZES_cm</secondary></indexterm>
+<para><computeroutput>#define DM_LP64_SIZES_cm&#160;&#160;&#160;{1U, 2U, 4U, 8U, 8U, 8U}</computeroutput></para><para>
+
+<para>macro defines array of LP64 int sizes </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1abef4170068b16966a9110d0eefed583a"/><section>
+    <title>DM_PLATFORM_SIZES_cm</title>
+<indexterm><primary>DM_PLATFORM_SIZES_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_PLATFORM_SIZES_cm</secondary></indexterm>
+<para><computeroutput>#define DM_PLATFORM_SIZES_cm&#160;&#160;&#160;<link linkend="_CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37">DM_LP64_SIZES_cm</link></computeroutput></para><para>
+
+<para>actual platform int sizes for DM_LP64_cm </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8"/><section>
+    <title>DM_TYPE_IDX_CHAR_cm</title>
+<indexterm><primary>DM_TYPE_IDX_CHAR_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_IDX_CHAR_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_IDX_CHAR_cm&#160;&#160;&#160;0U</computeroutput></para><para>
+
+<para>char index </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02"/><section>
+    <title>DM_TYPE_IDX_INT_cm</title>
+<indexterm><primary>DM_TYPE_IDX_INT_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_IDX_INT_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_IDX_INT_cm&#160;&#160;&#160;2U</computeroutput></para><para>
+
+<para>int index </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda"/><section>
+    <title>DM_TYPE_IDX_LLONG_cm</title>
+<indexterm><primary>DM_TYPE_IDX_LLONG_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_IDX_LLONG_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_IDX_LLONG_cm&#160;&#160;&#160;4U</computeroutput></para><para>
+
+<para>long long index </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7"/><section>
+    <title>DM_TYPE_IDX_LONG_cm</title>
+<indexterm><primary>DM_TYPE_IDX_LONG_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_IDX_LONG_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_IDX_LONG_cm&#160;&#160;&#160;3U</computeroutput></para><para>
+
+<para>long index </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f"/><section>
+    <title>DM_TYPE_IDX_PTR_cm</title>
+<indexterm><primary>DM_TYPE_IDX_PTR_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_IDX_PTR_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_IDX_PTR_cm&#160;&#160;&#160;5U</computeroutput></para><para>
+
+<para>pointer index </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2"/><section>
+    <title>DM_TYPE_IDX_SHORT_cm</title>
+<indexterm><primary>DM_TYPE_IDX_SHORT_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_IDX_SHORT_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_IDX_SHORT_cm&#160;&#160;&#160;1U</computeroutput></para><para>
+
+<para>short index </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8c_1a9971326c7dc6bf60eb650aa919d2966e"/><section>
+    <title>DM_TYPE_LENGTHS_cm</title>
+<indexterm><primary>DM_TYPE_LENGTHS_cm</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>DM_TYPE_LENGTHS_cm</secondary></indexterm>
+<para><computeroutput>#define DM_TYPE_LENGTHS_cm&#160;&#160;&#160;6U</computeroutput></para><para>
+
+<para>length of dm_typeLengths_a type </para>
+</para>
+</section>
+</section>
+<section>
+<title>Typedef Documentation</title>
+<anchor xml:id="_CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1"/><section>
+    <title>dm_typeLengths_a</title>
+<indexterm><primary>dm_typeLengths_a</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>dm_typeLengths_a</secondary></indexterm>
+<para><computeroutput>typedef const unsigned dm_typeLengths_a[6U]</computeroutput></para><para>
+
+<para>array for storing type lengths </para>
+</para>
+</section>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_CDataModel_8c_1aa93530dae6b3b300291e947ec3074999"/><section>
+    <title>dm_assertDataModel_f()</title>
+<indexterm><primary>dm_assertDataModel_f</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>dm_assertDataModel_f</secondary></indexterm>
+<para><computeroutput>int dm_assertDataModel_f (void )</computeroutput></para><para>
+
+<para>function validates selected data model to actual data sizes </para>
+</para>
+
+<para>Function performs runtime check of data model.</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>int 0 on success; non-zero (-1) value on data size mismatch </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00146 {
+00147 &#32;&#32;&#32;&#32;<link linkend="_CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1">dm_typeLengths_a</link>&#32;platformDataModel&#32;=&#32;<link linkend="_CDataModel_8c_1abef4170068b16966a9110d0eefed583a">DM_PLATFORM_SIZES_cm</link>;
+00148 &#32;&#32;&#32;&#32;<link linkend="_CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1">dm_typeLengths_a</link>&#32;actualDataModel&#32;=&#32;<link linkend="_CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08">DM_ACTUAL_SIZES_cm</link>;
+00149 
+00150 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;((actualDataModel[<link linkend="_CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8">DM_TYPE_IDX_CHAR_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8">DM_TYPE_IDX_CHAR_cm</link>])&#32;&amp;&amp;
+00151 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2">DM_TYPE_IDX_SHORT_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2">DM_TYPE_IDX_SHORT_cm</link>])&#32;&amp;&amp;
+00152 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02">DM_TYPE_IDX_INT_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02">DM_TYPE_IDX_INT_cm</link>])&#32;&amp;&amp;
+00153 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7">DM_TYPE_IDX_LONG_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7">DM_TYPE_IDX_LONG_cm</link>])&#32;&amp;&amp;
+00154 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda">DM_TYPE_IDX_LLONG_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda">DM_TYPE_IDX_LLONG_cm</link>])&#32;&amp;&amp;
+00155 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f">DM_TYPE_IDX_PTR_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f">DM_TYPE_IDX_PTR_cm</link>]))
+00156 &#32;&#32;&#32;&#32;{
+00157 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;0;
+00158 &#32;&#32;&#32;&#32;}
+00159 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+00160 &#32;&#32;&#32;&#32;{
+00161 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;-1;
+00162 &#32;&#32;&#32;&#32;}
+00163 }
+</programlisting></section>
+<anchor xml:id="_CDataModel_8c_1ab05a3fb0fc2dbd647806986984800797"/><section>
+    <title>dm_getVersion_f()</title>
+<indexterm><primary>dm_getVersion_f</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>dm_getVersion_f</secondary></indexterm>
+<para><computeroutput>const <link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link> * dm_getVersion_f (void )</computeroutput></para><para>
+
+<para>function returns pointer to version structure </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>const tsb_version_s* pointer to version structure; pointer is always non-null </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00166 {
+00167 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link>&#32;version&#32;=&#32;<link linkend="_CDataModel_8h_1a72683652f2a7178046fc25617aed299d">DM_VERSION_INITIALIZER_cm</link>;
+00168 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;&amp;version;
+00169 }
+</programlisting></section>
+<anchor xml:id="_CDataModel_8c_1a792499ad66f9a942d46b437ce4d1cba2"/><section>
+    <title>dm_getVersionStr_f()</title>
+<indexterm><primary>dm_getVersionStr_f</primary><secondary>CDataModel.c</secondary></indexterm>
+<indexterm><primary>CDataModel.c</primary><secondary>dm_getVersionStr_f</secondary></indexterm>
+<para><computeroutput>const char * dm_getVersionStr_f (void )</computeroutput></para><para>
+
+<para>returns pointer to version null-terminated version string </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>const char* pointer to version string; pointer is always non-null </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00172 {
+00173 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">char</emphasis>*&#32;version&#32;=&#32;<link linkend="_CDataModel_8h_1a299ca883981c81b913caa609604f5d2b">DM_VERSION_STRING_cm</link>;
+00174 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;version;
+00175 }
+</programlisting></section>
+</section>
+</section>

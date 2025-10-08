@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_CDataModel16bit_8h" xml:lang="en-US">
+<title>src/CDataModel16bit.h File Reference</title>
+<indexterm><primary>src/CDataModel16bit.h</primary></indexterm>
+This graph shows which files directly or indirectly include this file:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModel16bit_8h__dep__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193">DM_LIT_S16_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954">dm_s16_t</link>)(_VAL_))</para>
+
+<para>define 16-bit signed int literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679">DM_LIT_U16_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0">dm_u16_t</link>)(_VAL_##U))</para>
+
+<para>define 16-bit unsigned int literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1af725abe3026243bb21b55a8b0c6a06b9">DM_S16_MAX_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193">DM_LIT_S16_fm</link>(32767)</para>
+
+<para>16-bit signed int maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1a96d0930bebb8d785fc8407129981bd13">DM_S16_MIN_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193">DM_LIT_S16_fm</link>(-32768)</para>
+
+<para>16-bit signed int minimum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1aa9351c0e95611a1d3a2c6b35bbacb086">DM_TO_S16_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954">dm_s16_t</link>)(_VAR_))</para>
+
+<para>cast to 16-bit signed int </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1a16f7c99fb9f9b0a75f6161582b2146b5">DM_TO_U16_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0">dm_u16_t</link>)(_VAR_))</para>
+
+<para>cast to 16-bit unsigned int </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1ab8eb2d1b5e41352487cb622feea3b8a4">DM_U16_MAX_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679">DM_LIT_U16_fm</link>(65535)</para>
+
+<para>16-bit unsigned int maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel16bit_8h_1afa355616bbe115a4364faf69c1ab9989">DM_U16_MIN_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679">DM_LIT_U16_fm</link>(0)</para>
+
+<para>16-bit unsigned int minimum </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Typedefs    </title>
+        <itemizedlist>
+            <listitem><para>typedef signed short int <link linkend="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954">dm_s16_t</link></para>
+
+<para>signed 16-bit int </para>
+</listitem>
+            <listitem><para>typedef unsigned short int <link linkend="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0">dm_u16_t</link></para>
+
+<para>unsigned 16-bit int </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para><formalpara><title>Author</title>
+
+<para>Martin Hovorka <link xlink:href="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</link> </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.1.1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_">CDataModel16bit.h</link>.</para>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193"/><section>
+    <title>DM_LIT_S16_fm</title>
+<indexterm><primary>DM_LIT_S16_fm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_LIT_S16_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_S16_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954">dm_s16_t</link>)(_VAL_))</computeroutput></para><para>
+
+<para>define 16-bit signed int literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679"/><section>
+    <title>DM_LIT_U16_fm</title>
+<indexterm><primary>DM_LIT_U16_fm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_LIT_U16_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_U16_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0">dm_u16_t</link>)(_VAL_##U))</computeroutput></para><para>
+
+<para>define 16-bit unsigned int literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1af725abe3026243bb21b55a8b0c6a06b9"/><section>
+    <title>DM_S16_MAX_cm</title>
+<indexterm><primary>DM_S16_MAX_cm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_S16_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_S16_MAX_cm&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193">DM_LIT_S16_fm</link>(32767)</computeroutput></para><para>
+
+<para>16-bit signed int maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1a96d0930bebb8d785fc8407129981bd13"/><section>
+    <title>DM_S16_MIN_cm</title>
+<indexterm><primary>DM_S16_MIN_cm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_S16_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_S16_MIN_cm&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193">DM_LIT_S16_fm</link>(-32768)</computeroutput></para><para>
+
+<para>16-bit signed int minimum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1aa9351c0e95611a1d3a2c6b35bbacb086"/><section>
+    <title>DM_TO_S16_fm</title>
+<indexterm><primary>DM_TO_S16_fm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_TO_S16_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_S16_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954">dm_s16_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to 16-bit signed int </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1a16f7c99fb9f9b0a75f6161582b2146b5"/><section>
+    <title>DM_TO_U16_fm</title>
+<indexterm><primary>DM_TO_U16_fm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_TO_U16_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_U16_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0">dm_u16_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to 16-bit unsigned int </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1ab8eb2d1b5e41352487cb622feea3b8a4"/><section>
+    <title>DM_U16_MAX_cm</title>
+<indexterm><primary>DM_U16_MAX_cm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_U16_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_U16_MAX_cm&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679">DM_LIT_U16_fm</link>(65535)</computeroutput></para><para>
+
+<para>16-bit unsigned int maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1afa355616bbe115a4364faf69c1ab9989"/><section>
+    <title>DM_U16_MIN_cm</title>
+<indexterm><primary>DM_U16_MIN_cm</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>DM_U16_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_U16_MIN_cm&#160;&#160;&#160;<link linkend="_CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679">DM_LIT_U16_fm</link>(0)</computeroutput></para><para>
+
+<para>16-bit unsigned int minimum </para>
+</para>
+</section>
+</section>
+<section>
+<title>Typedef Documentation</title>
+<anchor xml:id="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954"/><section>
+    <title>dm_s16_t</title>
+<indexterm><primary>dm_s16_t</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>dm_s16_t</secondary></indexterm>
+<para><computeroutput>typedef signed short int <link linkend="_CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954">dm_s16_t</link></computeroutput></para><para>
+
+<para>signed 16-bit int </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0"/><section>
+    <title>dm_u16_t</title>
+<indexterm><primary>dm_u16_t</primary><secondary>CDataModel16bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel16bit.h</primary><secondary>dm_u16_t</secondary></indexterm>
+<para><computeroutput>typedef unsigned short int <link linkend="_CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0">dm_u16_t</link></computeroutput></para><para>
+
+<para>unsigned 16-bit int </para>
+</para>
+</section>
+</section>
+</section>

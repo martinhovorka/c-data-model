@@ -1,0 +1,295 @@
+\doxysection{src/\+CData\+Model.c File Reference}
+\hypertarget{CDataModel_8c}{}\label{CDataModel_8c}\index{src/CDataModel.c@{src/CDataModel.c}}
+{\ttfamily \#include "{}CData\+Model.\+h"{}}\newline
+Include dependency graph for CData\+Model.\+c\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{CDataModel_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a79c9fe8d33989cd4d7728d91554f0b08}{DM\+\_\+\+ACTUAL\+\_\+\+SIZES\+\_\+cm}}~\{sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void \texorpdfstring{$\ast$}{*})\}
+\begin{DoxyCompactList}\small\item\em macro defined array of platform int sizes \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a167c74d3e2c2ae519227b9a5a9bf73c6}{DM\+\_\+\+ILP32\+\_\+\+SIZES\+\_\+cm}}~\{1U, 2U, 4U, 4U, 8U, 4U\}
+\begin{DoxyCompactList}\small\item\em macro defines array of ILP32 int sizes \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_aeb25abb0f4e0bb7af67b57e0bb53d543}{DM\+\_\+\+LLP64\+\_\+\+SIZES\+\_\+cm}}~\{1U, 2U, 4U, 4U, 8U, 8U\}
+\begin{DoxyCompactList}\small\item\em macro defines array of LLP64 int sizes \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a5bca67f3bebb16366633966be1b520a7}{DM\+\_\+\+LP32\+\_\+\+SIZES\+\_\+cm}}~\{1U, 2U, 2U, 4U, 8U, 4U\}
+\begin{DoxyCompactList}\small\item\em macro defines array of LP32 int sizes \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a3e89db5792cfbf61fa0a15d60e5ffe37}{DM\+\_\+\+LP64\+\_\+\+SIZES\+\_\+cm}}~\{1U, 2U, 4U, 8U, 8U, 8U\}
+\begin{DoxyCompactList}\small\item\em macro defines array of LP64 int sizes \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_abef4170068b16966a9110d0eefed583a}{DM\+\_\+\+PLATFORM\+\_\+\+SIZES\+\_\+cm}}~\mbox{\hyperlink{CDataModel_8c_a3e89db5792cfbf61fa0a15d60e5ffe37}{DM\+\_\+\+LP64\+\_\+\+SIZES\+\_\+cm}}
+\begin{DoxyCompactList}\small\item\em actual platform int sizes for DM\+\_\+\+LP64\+\_\+cm \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8}{DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+CHAR\+\_\+cm}}~0U
+\begin{DoxyCompactList}\small\item\em char index \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02}{DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+INT\+\_\+cm}}~2U
+\begin{DoxyCompactList}\small\item\em int index \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda}{DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+LLONG\+\_\+cm}}~4U
+\begin{DoxyCompactList}\small\item\em long long index \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7}{DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+LONG\+\_\+cm}}~3U
+\begin{DoxyCompactList}\small\item\em long index \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f}{DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+PTR\+\_\+cm}}~5U
+\begin{DoxyCompactList}\small\item\em pointer index \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2}{DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+SHORT\+\_\+cm}}~1U
+\begin{DoxyCompactList}\small\item\em short index \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8c_a9971326c7dc6bf60eb650aa919d2966e}{DM\+\_\+\+TYPE\+\_\+\+LENGTHS\+\_\+cm}}~6U
+\begin{DoxyCompactList}\small\item\em length of dm\+\_\+type\+Lengths\+\_\+a type \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef const unsigned \mbox{\hyperlink{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1}{dm\+\_\+type\+Lengths\+\_\+a}}\mbox{[}6U\mbox{]}
+\begin{DoxyCompactList}\small\item\em array for storing type lengths \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{CDataModel_8c_aa93530dae6b3b300291e947ec3074999}{dm\+\_\+assert\+Data\+Model\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em function validates selected data model to actual data sizes \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\+\_\+version\+\_\+s}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{CDataModel_8c_ab05a3fb0fc2dbd647806986984800797}{dm\+\_\+get\+Version\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em function returns pointer to version structure \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{CDataModel_8c_a792499ad66f9a942d46b437ce4d1cba2}{dm\+\_\+get\+Version\+Str\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em returns pointer to version null-\/terminated version string \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model.\+c}}.
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModel_8c_a79c9fe8d33989cd4d7728d91554f0b08}\label{CDataModel_8c_a79c9fe8d33989cd4d7728d91554f0b08} 
+\index{CDataModel.c@{CDataModel.c}!DM\_ACTUAL\_SIZES\_cm@{DM\_ACTUAL\_SIZES\_cm}}
+\index{DM\_ACTUAL\_SIZES\_cm@{DM\_ACTUAL\_SIZES\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_ACTUAL\_SIZES\_cm}{DM\_ACTUAL\_SIZES\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+ACTUAL\+\_\+\+SIZES\+\_\+cm~\{sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void \texorpdfstring{$\ast$}{*})\}}
+
+
+
+macro defined array of platform int sizes 
+
+\Hypertarget{CDataModel_8c_a167c74d3e2c2ae519227b9a5a9bf73c6}\label{CDataModel_8c_a167c74d3e2c2ae519227b9a5a9bf73c6} 
+\index{CDataModel.c@{CDataModel.c}!DM\_ILP32\_SIZES\_cm@{DM\_ILP32\_SIZES\_cm}}
+\index{DM\_ILP32\_SIZES\_cm@{DM\_ILP32\_SIZES\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_ILP32\_SIZES\_cm}{DM\_ILP32\_SIZES\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+ILP32\+\_\+\+SIZES\+\_\+cm~\{1U, 2U, 4U, 4U, 8U, 4U\}}
+
+
+
+macro defines array of ILP32 int sizes 
+
+\Hypertarget{CDataModel_8c_aeb25abb0f4e0bb7af67b57e0bb53d543}\label{CDataModel_8c_aeb25abb0f4e0bb7af67b57e0bb53d543} 
+\index{CDataModel.c@{CDataModel.c}!DM\_LLP64\_SIZES\_cm@{DM\_LLP64\_SIZES\_cm}}
+\index{DM\_LLP64\_SIZES\_cm@{DM\_LLP64\_SIZES\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_LLP64\_SIZES\_cm}{DM\_LLP64\_SIZES\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LLP64\+\_\+\+SIZES\+\_\+cm~\{1U, 2U, 4U, 4U, 8U, 8U\}}
+
+
+
+macro defines array of LLP64 int sizes 
+
+\Hypertarget{CDataModel_8c_a5bca67f3bebb16366633966be1b520a7}\label{CDataModel_8c_a5bca67f3bebb16366633966be1b520a7} 
+\index{CDataModel.c@{CDataModel.c}!DM\_LP32\_SIZES\_cm@{DM\_LP32\_SIZES\_cm}}
+\index{DM\_LP32\_SIZES\_cm@{DM\_LP32\_SIZES\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_LP32\_SIZES\_cm}{DM\_LP32\_SIZES\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LP32\+\_\+\+SIZES\+\_\+cm~\{1U, 2U, 2U, 4U, 8U, 4U\}}
+
+
+
+macro defines array of LP32 int sizes 
+
+\Hypertarget{CDataModel_8c_a3e89db5792cfbf61fa0a15d60e5ffe37}\label{CDataModel_8c_a3e89db5792cfbf61fa0a15d60e5ffe37} 
+\index{CDataModel.c@{CDataModel.c}!DM\_LP64\_SIZES\_cm@{DM\_LP64\_SIZES\_cm}}
+\index{DM\_LP64\_SIZES\_cm@{DM\_LP64\_SIZES\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_LP64\_SIZES\_cm}{DM\_LP64\_SIZES\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LP64\+\_\+\+SIZES\+\_\+cm~\{1U, 2U, 4U, 8U, 8U, 8U\}}
+
+
+
+macro defines array of LP64 int sizes 
+
+\Hypertarget{CDataModel_8c_abef4170068b16966a9110d0eefed583a}\label{CDataModel_8c_abef4170068b16966a9110d0eefed583a} 
+\index{CDataModel.c@{CDataModel.c}!DM\_PLATFORM\_SIZES\_cm@{DM\_PLATFORM\_SIZES\_cm}}
+\index{DM\_PLATFORM\_SIZES\_cm@{DM\_PLATFORM\_SIZES\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_PLATFORM\_SIZES\_cm}{DM\_PLATFORM\_SIZES\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+PLATFORM\+\_\+\+SIZES\+\_\+cm~\mbox{\hyperlink{CDataModel_8c_a3e89db5792cfbf61fa0a15d60e5ffe37}{DM\+\_\+\+LP64\+\_\+\+SIZES\+\_\+cm}}}
+
+
+
+actual platform int sizes for DM\+\_\+\+LP64\+\_\+cm 
+
+\Hypertarget{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8}\label{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_IDX\_CHAR\_cm@{DM\_TYPE\_IDX\_CHAR\_cm}}
+\index{DM\_TYPE\_IDX\_CHAR\_cm@{DM\_TYPE\_IDX\_CHAR\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_IDX\_CHAR\_cm}{DM\_TYPE\_IDX\_CHAR\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+CHAR\+\_\+cm~0U}
+
+
+
+char index 
+
+\Hypertarget{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02}\label{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_IDX\_INT\_cm@{DM\_TYPE\_IDX\_INT\_cm}}
+\index{DM\_TYPE\_IDX\_INT\_cm@{DM\_TYPE\_IDX\_INT\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_IDX\_INT\_cm}{DM\_TYPE\_IDX\_INT\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+INT\+\_\+cm~2U}
+
+
+
+int index 
+
+\Hypertarget{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda}\label{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_IDX\_LLONG\_cm@{DM\_TYPE\_IDX\_LLONG\_cm}}
+\index{DM\_TYPE\_IDX\_LLONG\_cm@{DM\_TYPE\_IDX\_LLONG\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_IDX\_LLONG\_cm}{DM\_TYPE\_IDX\_LLONG\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+LLONG\+\_\+cm~4U}
+
+
+
+long long index 
+
+\Hypertarget{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7}\label{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_IDX\_LONG\_cm@{DM\_TYPE\_IDX\_LONG\_cm}}
+\index{DM\_TYPE\_IDX\_LONG\_cm@{DM\_TYPE\_IDX\_LONG\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_IDX\_LONG\_cm}{DM\_TYPE\_IDX\_LONG\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+LONG\+\_\+cm~3U}
+
+
+
+long index 
+
+\Hypertarget{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f}\label{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_IDX\_PTR\_cm@{DM\_TYPE\_IDX\_PTR\_cm}}
+\index{DM\_TYPE\_IDX\_PTR\_cm@{DM\_TYPE\_IDX\_PTR\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_IDX\_PTR\_cm}{DM\_TYPE\_IDX\_PTR\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+PTR\+\_\+cm~5U}
+
+
+
+pointer index 
+
+\Hypertarget{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2}\label{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_IDX\_SHORT\_cm@{DM\_TYPE\_IDX\_SHORT\_cm}}
+\index{DM\_TYPE\_IDX\_SHORT\_cm@{DM\_TYPE\_IDX\_SHORT\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_IDX\_SHORT\_cm}{DM\_TYPE\_IDX\_SHORT\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+IDX\+\_\+\+SHORT\+\_\+cm~1U}
+
+
+
+short index 
+
+\Hypertarget{CDataModel_8c_a9971326c7dc6bf60eb650aa919d2966e}\label{CDataModel_8c_a9971326c7dc6bf60eb650aa919d2966e} 
+\index{CDataModel.c@{CDataModel.c}!DM\_TYPE\_LENGTHS\_cm@{DM\_TYPE\_LENGTHS\_cm}}
+\index{DM\_TYPE\_LENGTHS\_cm@{DM\_TYPE\_LENGTHS\_cm}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{DM\_TYPE\_LENGTHS\_cm}{DM\_TYPE\_LENGTHS\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TYPE\+\_\+\+LENGTHS\+\_\+cm~6U}
+
+
+
+length of dm\+\_\+type\+Lengths\+\_\+a type 
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1}\label{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1} 
+\index{CDataModel.c@{CDataModel.c}!dm\_typeLengths\_a@{dm\_typeLengths\_a}}
+\index{dm\_typeLengths\_a@{dm\_typeLengths\_a}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{dm\_typeLengths\_a}{dm\_typeLengths\_a}}
+{\footnotesize\ttfamily typedef const unsigned dm\+\_\+type\+Lengths\+\_\+a\mbox{[}6U\mbox{]}}
+
+
+
+array for storing type lengths 
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{CDataModel_8c_aa93530dae6b3b300291e947ec3074999}\label{CDataModel_8c_aa93530dae6b3b300291e947ec3074999} 
+\index{CDataModel.c@{CDataModel.c}!dm\_assertDataModel\_f@{dm\_assertDataModel\_f}}
+\index{dm\_assertDataModel\_f@{dm\_assertDataModel\_f}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{dm\_assertDataModel\_f()}{dm\_assertDataModel\_f()}}
+{\footnotesize\ttfamily int dm\+\_\+assert\+Data\+Model\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+function validates selected data model to actual data sizes 
+
+Function performs runtime check of data model.
+
+\begin{DoxyReturn}{Returns}
+int 0 on success; non-\/zero (-\/1) value on data size mismatch 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00146\ \{}
+\DoxyCodeLine{00147\ \ \ \ \ \mbox{\hyperlink{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1}{dm\_typeLengths\_a}}\ platformDataModel\ =\ \mbox{\hyperlink{CDataModel_8c_abef4170068b16966a9110d0eefed583a}{DM\_PLATFORM\_SIZES\_cm}};}
+\DoxyCodeLine{00148\ \ \ \ \ \mbox{\hyperlink{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1}{dm\_typeLengths\_a}}\ actualDataModel\ =\ \mbox{\hyperlink{CDataModel_8c_a79c9fe8d33989cd4d7728d91554f0b08}{DM\_ACTUAL\_SIZES\_cm}};}
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00150\ \ \ \ \ \textcolor{keywordflow}{if}\ ((actualDataModel[\mbox{\hyperlink{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8}{DM\_TYPE\_IDX\_CHAR\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8}{DM\_TYPE\_IDX\_CHAR\_cm}}])\ \&\&}
+\DoxyCodeLine{00151\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2}{DM\_TYPE\_IDX\_SHORT\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2}{DM\_TYPE\_IDX\_SHORT\_cm}}])\ \&\&}
+\DoxyCodeLine{00152\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02}{DM\_TYPE\_IDX\_INT\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02}{DM\_TYPE\_IDX\_INT\_cm}}])\ \&\&}
+\DoxyCodeLine{00153\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7}{DM\_TYPE\_IDX\_LONG\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7}{DM\_TYPE\_IDX\_LONG\_cm}}])\ \&\&}
+\DoxyCodeLine{00154\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda}{DM\_TYPE\_IDX\_LLONG\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda}{DM\_TYPE\_IDX\_LLONG\_cm}}])\ \&\&}
+\DoxyCodeLine{00155\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f}{DM\_TYPE\_IDX\_PTR\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f}{DM\_TYPE\_IDX\_PTR\_cm}}]))}
+\DoxyCodeLine{00156\ \ \ \ \ \{}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{00158\ \ \ \ \ \}}
+\DoxyCodeLine{00159\ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{00160\ \ \ \ \ \{}
+\DoxyCodeLine{00161\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00162\ \ \ \ \ \}}
+\DoxyCodeLine{00163\ \}}
+
+\end{DoxyCode}
+\Hypertarget{CDataModel_8c_ab05a3fb0fc2dbd647806986984800797}\label{CDataModel_8c_ab05a3fb0fc2dbd647806986984800797} 
+\index{CDataModel.c@{CDataModel.c}!dm\_getVersion\_f@{dm\_getVersion\_f}}
+\index{dm\_getVersion\_f@{dm\_getVersion\_f}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{dm\_getVersion\_f()}{dm\_getVersion\_f()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\+\_\+version\+\_\+s}} \texorpdfstring{$\ast$}{*} dm\+\_\+get\+Version\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+function returns pointer to version structure 
+
+\begin{DoxyReturn}{Returns}
+const tsb\+\_\+version\+\_\+s\texorpdfstring{$\ast$}{*} pointer to version structure; pointer is always non-\/null 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00166\ \{}
+\DoxyCodeLine{00167\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\_version\_s}}\ version\ =\ \mbox{\hyperlink{CDataModel_8h_a72683652f2a7178046fc25617aed299d}{DM\_VERSION\_INITIALIZER\_cm}};}
+\DoxyCodeLine{00168\ \ \ \ \ \textcolor{keywordflow}{return}\ \&version;}
+\DoxyCodeLine{00169\ \}}
+
+\end{DoxyCode}
+\Hypertarget{CDataModel_8c_a792499ad66f9a942d46b437ce4d1cba2}\label{CDataModel_8c_a792499ad66f9a942d46b437ce4d1cba2} 
+\index{CDataModel.c@{CDataModel.c}!dm\_getVersionStr\_f@{dm\_getVersionStr\_f}}
+\index{dm\_getVersionStr\_f@{dm\_getVersionStr\_f}!CDataModel.c@{CDataModel.c}}
+\doxysubsubsection{\texorpdfstring{dm\_getVersionStr\_f()}{dm\_getVersionStr\_f()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} dm\+\_\+get\+Version\+Str\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+returns pointer to version null-\/terminated version string 
+
+\begin{DoxyReturn}{Returns}
+const char\texorpdfstring{$\ast$}{*} pointer to version string; pointer is always non-\/null 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00172\ \{}
+\DoxyCodeLine{00173\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ version\ =\ \mbox{\hyperlink{CDataModel_8h_a299ca883981c81b913caa609604f5d2b}{DM\_VERSION\_STRING\_cm}};}
+\DoxyCodeLine{00174\ \ \ \ \ \textcolor{keywordflow}{return}\ version;}
+\DoxyCodeLine{00175\ \}}
+
+\end{DoxyCode}

@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModelErr_8h" kind="file" language="C++">
+    <compoundname>CDataModelErr.h</compoundname>
+    <includes refid="CDataModel32bit_8h" local="yes">CDataModel32bit.h</includes>
+    <includedby refid="CDataModel_8h" local="yes">src/CDataModel.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>CDataModel32bit.h</label>
+        <link refid="CDataModel32bit_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModelErr.h</label>
+        <link refid="CDataModelErr_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>CDataModelId.h</label>
+        <link refid="CDataModelId_8h"/>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="2">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModelErr.h</label>
+        <link refid="CDataModelErr_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3" prot="public" static="no">
+        <name>DM_LIT_SERR_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1" kindref="member">dm_serr_t</ref>) <ref refid="CDataModel32bit_8h_1aad1c61ab426fa8796609a463b135564a" kindref="member">DM_LIT_S32_fm</ref>(_VAL_))</initializer>
+        <briefdescription>
+<para>define generic error signed type literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="49" column="9" bodyfile="src/CDataModelErr.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1a1163f677007870f2949248253ec7decf" prot="public" static="no">
+        <name>DM_LIT_UERR_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847" kindref="member">dm_uerr_t</ref>) <ref refid="CDataModel32bit_8h_1a173b883196a4e6f191fd1678e0b2ef96" kindref="member">DM_LIT_U32_fm</ref>(_VAL_))</initializer>
+        <briefdescription>
+<para>define generic error unsigned type literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="56" column="9" bodyfile="src/CDataModelErr.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1a62c9af80944ca4f81869f4fcf40136f7" prot="public" static="no">
+        <name>DM_SERR_MAX_cm</name>
+        <initializer><ref refid="CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3" kindref="member">DM_LIT_SERR_fm</ref>(<ref refid="CDataModel32bit_8h_1ac43f48137f1e6623604a073b51288626" kindref="member">DM_S32_MAX_cm</ref>)</initializer>
+        <briefdescription>
+<para>generic error signed type maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="82" column="9" bodyfile="src/CDataModelErr.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1abe4ad1f86de98714fc024a747a4ac750" prot="public" static="no">
+        <name>DM_SERR_MIN_cm</name>
+        <initializer><ref refid="CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3" kindref="member">DM_LIT_SERR_fm</ref>(<ref refid="CDataModel32bit_8h_1affb46d8843b8c716dc12212977471461" kindref="member">DM_S32_MIN_cm</ref>)</initializer>
+        <briefdescription>
+<para>generic error signed type minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="76" column="9" bodyfile="src/CDataModelErr.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1a2151c3111a99d2772f2871e6b41f33cc" prot="public" static="no">
+        <name>DM_TO_SERR_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1" kindref="member">dm_serr_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to generic error signed type </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="63" column="9" bodyfile="src/CDataModelErr.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1a999f6889883f9d72e4cf75a5b23fdb6f" prot="public" static="no">
+        <name>DM_TO_UERR_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847" kindref="member">dm_uerr_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to generic error unsigned type </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="70" column="9" bodyfile="src/CDataModelErr.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1aece1114aaddd222f08087eb7f3f44fd3" prot="public" static="no">
+        <name>DM_UERR_MAX_cm</name>
+        <initializer><ref refid="CDataModelErr_8h_1a1163f677007870f2949248253ec7decf" kindref="member">DM_LIT_UERR_fm</ref>(<ref refid="CDataModel32bit_8h_1a95581a52e64187777e265688a9fa55c7" kindref="member">DM_U32_MAX_cm</ref>)</initializer>
+        <briefdescription>
+<para>generic error unsigned type maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="94" column="9" bodyfile="src/CDataModelErr.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelErr_8h_1aca1844f51cf12e515a156c1c5f2d883f" prot="public" static="no">
+        <name>DM_UERR_MIN_cm</name>
+        <initializer><ref refid="CDataModelErr_8h_1a1163f677007870f2949248253ec7decf" kindref="member">DM_LIT_UERR_fm</ref>(<ref refid="CDataModel32bit_8h_1a99f5b775bde1645825066154268c8baa" kindref="member">DM_U32_MIN_cm</ref>)</initializer>
+        <briefdescription>
+<para>generic error unsigned type minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="88" column="9" bodyfile="src/CDataModelErr.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1" prot="public" static="no">
+        <type><ref refid="CDataModel32bit_8h_1aa03650e84819fd14b34a849cd91e967d" kindref="member">dm_s32_t</ref></type>
+        <definition>typedef dm_s32_t dm_serr_t</definition>
+        <argsstring></argsstring>
+        <name>dm_serr_t</name>
+        <briefdescription>
+<para>generic error signed type </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="36" column="18" bodyfile="src/CDataModelErr.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847" prot="public" static="no">
+        <type><ref refid="CDataModel32bit_8h_1aeabca43554f48d3573e9124fff0e6e85" kindref="member">dm_u32_t</ref></type>
+        <definition>typedef dm_u32_t dm_uerr_t</definition>
+        <argsstring></argsstring>
+        <name>dm_uerr_t</name>
+        <briefdescription>
+<para>generic error unsigned type </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelErr.h" line="42" column="18" bodyfile="src/CDataModelErr.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_ERR_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_ERR_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModel32bit_8h" kindref="compound">CDataModel32bit.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/><ref refid="CDataModel32bit_8h_1aa03650e84819fd14b34a849cd91e967d" kindref="member">dm_s32_t</ref><sp/><ref refid="CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1" kindref="member">dm_serr_t</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/><ref refid="CDataModel32bit_8h_1aeabca43554f48d3573e9124fff0e6e85" kindref="member">dm_u32_t</ref><sp/><ref refid="CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847" kindref="member">dm_uerr_t</ref>;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_SERR_fm(_VAL_)<sp/>((dm_serr_t)<sp/>DM_LIT_S32_fm(_VAL_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="CDataModelErr_8h_1a1163f677007870f2949248253ec7decf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_UERR_fm(_VAL_)<sp/>((dm_uerr_t)<sp/>DM_LIT_U32_fm(_VAL_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="CDataModelErr_8h_1a2151c3111a99d2772f2871e6b41f33cc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_SERR_fm(_VAR_)<sp/>((dm_serr_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="CDataModelErr_8h_1a999f6889883f9d72e4cf75a5b23fdb6f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_UERR_fm(_VAR_)<sp/>((dm_uerr_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="CDataModelErr_8h_1abe4ad1f86de98714fc024a747a4ac750" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_SERR_MIN_cm<sp/>DM_LIT_SERR_fm(DM_S32_MIN_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="CDataModelErr_8h_1a62c9af80944ca4f81869f4fcf40136f7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_SERR_MAX_cm<sp/>DM_LIT_SERR_fm(DM_S32_MAX_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="CDataModelErr_8h_1aca1844f51cf12e515a156c1c5f2d883f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_UERR_MIN_cm<sp/>DM_LIT_UERR_fm(DM_U32_MIN_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="CDataModelErr_8h_1aece1114aaddd222f08087eb7f3f44fd3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_UERR_MAX_cm<sp/>DM_LIT_UERR_fm(DM_U32_MAX_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_NAT_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModelErr.h"/>
+  </compounddef>
+</doxygen>

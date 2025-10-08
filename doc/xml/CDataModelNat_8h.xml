@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModelNat_8h" kind="file" language="C++">
+    <compoundname>CDataModelNat.h</compoundname>
+    <includes refid="CDataModelPtr_8h" local="yes">CDataModelPtr.h</includes>
+    <includedby refid="CDataModel_8h" local="yes">src/CDataModel.h</includedby>
+    <incdepgraph>
+      <node id="4">
+        <label>CDataModel64bit.h</label>
+        <link refid="CDataModel64bit_8h"/>
+      </node>
+      <node id="3">
+        <label>CDataModelId.h</label>
+        <link refid="CDataModelId_8h"/>
+      </node>
+      <node id="1">
+        <label>src/CDataModelNat.h</label>
+        <link refid="CDataModelNat_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>CDataModelPtr.h</label>
+        <link refid="CDataModelPtr_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="2">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModelNat.h</label>
+        <link refid="CDataModelNat_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModelNat_8h_1ad0d723188cfd05a09a66410332fb3ced" prot="public" static="no">
+        <name>DM_LIT_SNAT_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" kindref="member">dm_snat_t</ref>) <ref refid="CDataModelPtr_8h_1a0b15ceed45a8b3290e462b330b8733da" kindref="member">DM_LIT_SPTR_fm</ref>(_VAL_))</initializer>
+        <briefdescription>
+<para>define platform-natural signed int (32/64 bit) literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="49" column="9" bodyfile="src/CDataModelNat.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1a8acef9fd7e10c3fc40d8c5ea42fb5235" prot="public" static="no">
+        <name>DM_LIT_UNAT_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" kindref="member">dm_unat_t</ref>) <ref refid="CDataModelPtr_8h_1ad8a07863ddcc835cf52212c3ef439055" kindref="member">DM_LIT_UPTR_fm</ref>(_VAL_))</initializer>
+        <briefdescription>
+<para>define platform-natural unsigned int (32/64 bit) literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="56" column="9" bodyfile="src/CDataModelNat.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1a6b54bf9051ac5d66ec814ac93d1c2f73" prot="public" static="no">
+        <name>DM_SNAT_MAX_cm</name>
+        <initializer>((<ref refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" kindref="member">dm_snat_t</ref>) <ref refid="CDataModelPtr_8h_1abaf76403347d783d13fa4521a5a212bf" kindref="member">DM_SPTR_MAX_cm</ref>)</initializer>
+        <briefdescription>
+<para>platform-natural signed int (32/64 bit) maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="82" column="9" bodyfile="src/CDataModelNat.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1aa2939f2489f7a7442bdf1fcdbc3932f1" prot="public" static="no">
+        <name>DM_SNAT_MIN_cm</name>
+        <initializer>((<ref refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" kindref="member">dm_snat_t</ref>) <ref refid="CDataModelPtr_8h_1ac0d04f77a3bc47f12b4bc7c8d4935d43" kindref="member">DM_SPTR_MIN_cm</ref>)</initializer>
+        <briefdescription>
+<para>platform-natural signed int (32/64 bit) minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="76" column="9" bodyfile="src/CDataModelNat.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1ad88d67203c7d41a6c4f388e91a4dac7c" prot="public" static="no">
+        <name>DM_TO_SNAT_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" kindref="member">dm_snat_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to platform-natural signed int (32/64 bit) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="63" column="9" bodyfile="src/CDataModelNat.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1ab4df0f0e0a926e2c10be0ce33f7c943a" prot="public" static="no">
+        <name>DM_TO_UNAT_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" kindref="member">dm_unat_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to platform-natural unsigned int (32/64 bit) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="70" column="9" bodyfile="src/CDataModelNat.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1ab3f4496537805884a268593d28b32b81" prot="public" static="no">
+        <name>DM_UNAT_MAX_cm</name>
+        <initializer>((<ref refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" kindref="member">dm_unat_t</ref>) <ref refid="CDataModelPtr_8h_1a627bc98b04ecc65b9880cc9e1f89507e" kindref="member">DM_UPTR_MAX_cm</ref>)</initializer>
+        <briefdescription>
+<para>platform-natural unsigned int (32/64 bit) maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="94" column="9" bodyfile="src/CDataModelNat.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModelNat_8h_1a4fffa3daab72a8a39543056f83d46dfb" prot="public" static="no">
+        <name>DM_UNAT_MIN_cm</name>
+        <initializer>((<ref refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" kindref="member">dm_unat_t</ref>) <ref refid="CDataModelPtr_8h_1a91f7774ade4358066de63f3fb097eaee" kindref="member">DM_UPTR_MIN_cm</ref>)</initializer>
+        <briefdescription>
+<para>platform-natural unsigned int (32/64 bit) minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="88" column="9" bodyfile="src/CDataModelNat.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" prot="public" static="no">
+        <type><ref refid="CDataModelPtr_8h_1af592d0262051d36d5670e09146164a52" kindref="member">dm_sptr_t</ref></type>
+        <definition>typedef dm_sptr_t dm_snat_t</definition>
+        <argsstring></argsstring>
+        <name>dm_snat_t</name>
+        <briefdescription>
+<para>platform-natural signed int (32/64 bit) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="36" column="19" bodyfile="src/CDataModelNat.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" prot="public" static="no">
+        <type><ref refid="CDataModelPtr_8h_1a8633517b9830482f03f492663dd012f2" kindref="member">dm_uptr_t</ref></type>
+        <definition>typedef dm_uptr_t dm_unat_t</definition>
+        <argsstring></argsstring>
+        <name>dm_unat_t</name>
+        <briefdescription>
+<para>platform-natural unsigned int (32/64 bit) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModelNat.h" line="42" column="19" bodyfile="src/CDataModelNat.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_NAT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_NAT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModelPtr_8h" kindref="compound">CDataModelPtr.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/><ref refid="CDataModelPtr_8h_1af592d0262051d36d5670e09146164a52" kindref="member">dm_sptr_t</ref><sp/><ref refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" kindref="member">dm_snat_t</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/><ref refid="CDataModelPtr_8h_1a8633517b9830482f03f492663dd012f2" kindref="member">dm_uptr_t</ref><sp/><ref refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" kindref="member">dm_unat_t</ref>;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="CDataModelNat_8h_1ad0d723188cfd05a09a66410332fb3ced" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_SNAT_fm(_VAL_)<sp/>((dm_snat_t)<sp/>DM_LIT_SPTR_fm(_VAL_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="CDataModelNat_8h_1a8acef9fd7e10c3fc40d8c5ea42fb5235" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_UNAT_fm(_VAL_)<sp/>((dm_unat_t)<sp/>DM_LIT_UPTR_fm(_VAL_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="CDataModelNat_8h_1ad88d67203c7d41a6c4f388e91a4dac7c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_SNAT_fm(_VAR_)<sp/>((dm_snat_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="CDataModelNat_8h_1ab4df0f0e0a926e2c10be0ce33f7c943a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_UNAT_fm(_VAR_)<sp/>((dm_unat_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="CDataModelNat_8h_1aa2939f2489f7a7442bdf1fcdbc3932f1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_SNAT_MIN_cm<sp/>((dm_snat_t)<sp/>DM_SPTR_MIN_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="CDataModelNat_8h_1a6b54bf9051ac5d66ec814ac93d1c2f73" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_SNAT_MAX_cm<sp/>((dm_snat_t)<sp/>DM_SPTR_MAX_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="CDataModelNat_8h_1a4fffa3daab72a8a39543056f83d46dfb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_UNAT_MIN_cm<sp/>((dm_unat_t)<sp/>DM_UPTR_MIN_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="CDataModelNat_8h_1ab3f4496537805884a268593d28b32b81" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_UNAT_MAX_cm<sp/>((dm_unat_t)<sp/>DM_UPTR_MAX_cm)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_NAT_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModelNat.h"/>
+  </compounddef>
+</doxygen>

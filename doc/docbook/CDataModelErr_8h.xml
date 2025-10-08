@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_CDataModelErr_8h" xml:lang="en-US">
+<title>src/CDataModelErr.h File Reference</title>
+<indexterm><primary>src/CDataModelErr.h</primary></indexterm>
+<programlisting linenumbering="unnumbered">#include &quot;CDataModel32bit.h&quot;<?linebreak?></programlisting>Include dependency graph for CDataModelErr.h:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModelErr_8h__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+This graph shows which files directly or indirectly include this file:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModelErr_8h__dep__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3">DM_LIT_SERR_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1">dm_serr_t</link>) <link linkend="_CDataModel32bit_8h_1aad1c61ab426fa8796609a463b135564a">DM_LIT_S32_fm</link>(_VAL_))</para>
+
+<para>define generic error signed type literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1a1163f677007870f2949248253ec7decf">DM_LIT_UERR_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847">dm_uerr_t</link>) <link linkend="_CDataModel32bit_8h_1a173b883196a4e6f191fd1678e0b2ef96">DM_LIT_U32_fm</link>(_VAL_))</para>
+
+<para>define generic error unsigned type literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1a62c9af80944ca4f81869f4fcf40136f7">DM_SERR_MAX_cm</link>&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3">DM_LIT_SERR_fm</link>(<link linkend="_CDataModel32bit_8h_1ac43f48137f1e6623604a073b51288626">DM_S32_MAX_cm</link>)</para>
+
+<para>generic error signed type maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1abe4ad1f86de98714fc024a747a4ac750">DM_SERR_MIN_cm</link>&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3">DM_LIT_SERR_fm</link>(<link linkend="_CDataModel32bit_8h_1affb46d8843b8c716dc12212977471461">DM_S32_MIN_cm</link>)</para>
+
+<para>generic error signed type minimum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1a2151c3111a99d2772f2871e6b41f33cc">DM_TO_SERR_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1">dm_serr_t</link>)(_VAR_))</para>
+
+<para>cast to generic error signed type </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1a999f6889883f9d72e4cf75a5b23fdb6f">DM_TO_UERR_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847">dm_uerr_t</link>)(_VAR_))</para>
+
+<para>cast to generic error unsigned type </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1aece1114aaddd222f08087eb7f3f44fd3">DM_UERR_MAX_cm</link>&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1a1163f677007870f2949248253ec7decf">DM_LIT_UERR_fm</link>(<link linkend="_CDataModel32bit_8h_1a95581a52e64187777e265688a9fa55c7">DM_U32_MAX_cm</link>)</para>
+
+<para>generic error unsigned type maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelErr_8h_1aca1844f51cf12e515a156c1c5f2d883f">DM_UERR_MIN_cm</link>&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1a1163f677007870f2949248253ec7decf">DM_LIT_UERR_fm</link>(<link linkend="_CDataModel32bit_8h_1a99f5b775bde1645825066154268c8baa">DM_U32_MIN_cm</link>)</para>
+
+<para>generic error unsigned type minimum </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Typedefs    </title>
+        <itemizedlist>
+            <listitem><para>typedef <link linkend="_CDataModel32bit_8h_1aa03650e84819fd14b34a849cd91e967d">dm_s32_t</link> <link linkend="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1">dm_serr_t</link></para>
+
+<para>generic error signed type </para>
+</listitem>
+            <listitem><para>typedef <link linkend="_CDataModel32bit_8h_1aeabca43554f48d3573e9124fff0e6e85">dm_u32_t</link> <link linkend="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847">dm_uerr_t</link></para>
+
+<para>generic error unsigned type </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para><formalpara><title>Author</title>
+
+<para>Martin Hovorka <link xlink:href="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</link> </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.1.1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_">CDataModelErr.h</link>.</para>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3"/><section>
+    <title>DM_LIT_SERR_fm</title>
+<indexterm><primary>DM_LIT_SERR_fm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_LIT_SERR_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_SERR_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1">dm_serr_t</link>) <link linkend="_CDataModel32bit_8h_1aad1c61ab426fa8796609a463b135564a">DM_LIT_S32_fm</link>(_VAL_))</computeroutput></para><para>
+
+<para>define generic error signed type literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1a1163f677007870f2949248253ec7decf"/><section>
+    <title>DM_LIT_UERR_fm</title>
+<indexterm><primary>DM_LIT_UERR_fm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_LIT_UERR_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_UERR_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847">dm_uerr_t</link>) <link linkend="_CDataModel32bit_8h_1a173b883196a4e6f191fd1678e0b2ef96">DM_LIT_U32_fm</link>(_VAL_))</computeroutput></para><para>
+
+<para>define generic error unsigned type literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1a62c9af80944ca4f81869f4fcf40136f7"/><section>
+    <title>DM_SERR_MAX_cm</title>
+<indexterm><primary>DM_SERR_MAX_cm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_SERR_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_SERR_MAX_cm&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3">DM_LIT_SERR_fm</link>(<link linkend="_CDataModel32bit_8h_1ac43f48137f1e6623604a073b51288626">DM_S32_MAX_cm</link>)</computeroutput></para><para>
+
+<para>generic error signed type maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1abe4ad1f86de98714fc024a747a4ac750"/><section>
+    <title>DM_SERR_MIN_cm</title>
+<indexterm><primary>DM_SERR_MIN_cm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_SERR_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_SERR_MIN_cm&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3">DM_LIT_SERR_fm</link>(<link linkend="_CDataModel32bit_8h_1affb46d8843b8c716dc12212977471461">DM_S32_MIN_cm</link>)</computeroutput></para><para>
+
+<para>generic error signed type minimum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1a2151c3111a99d2772f2871e6b41f33cc"/><section>
+    <title>DM_TO_SERR_fm</title>
+<indexterm><primary>DM_TO_SERR_fm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_TO_SERR_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_SERR_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1">dm_serr_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to generic error signed type </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1a999f6889883f9d72e4cf75a5b23fdb6f"/><section>
+    <title>DM_TO_UERR_fm</title>
+<indexterm><primary>DM_TO_UERR_fm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_TO_UERR_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_UERR_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847">dm_uerr_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to generic error unsigned type </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1aece1114aaddd222f08087eb7f3f44fd3"/><section>
+    <title>DM_UERR_MAX_cm</title>
+<indexterm><primary>DM_UERR_MAX_cm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_UERR_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_UERR_MAX_cm&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1a1163f677007870f2949248253ec7decf">DM_LIT_UERR_fm</link>(<link linkend="_CDataModel32bit_8h_1a95581a52e64187777e265688a9fa55c7">DM_U32_MAX_cm</link>)</computeroutput></para><para>
+
+<para>generic error unsigned type maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1aca1844f51cf12e515a156c1c5f2d883f"/><section>
+    <title>DM_UERR_MIN_cm</title>
+<indexterm><primary>DM_UERR_MIN_cm</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>DM_UERR_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_UERR_MIN_cm&#160;&#160;&#160;<link linkend="_CDataModelErr_8h_1a1163f677007870f2949248253ec7decf">DM_LIT_UERR_fm</link>(<link linkend="_CDataModel32bit_8h_1a99f5b775bde1645825066154268c8baa">DM_U32_MIN_cm</link>)</computeroutput></para><para>
+
+<para>generic error unsigned type minimum </para>
+</para>
+</section>
+</section>
+<section>
+<title>Typedef Documentation</title>
+<anchor xml:id="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1"/><section>
+    <title>dm_serr_t</title>
+<indexterm><primary>dm_serr_t</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>dm_serr_t</secondary></indexterm>
+<para><computeroutput>typedef <link linkend="_CDataModel32bit_8h_1aa03650e84819fd14b34a849cd91e967d">dm_s32_t</link> <link linkend="_CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1">dm_serr_t</link></computeroutput></para><para>
+
+<para>generic error signed type </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847"/><section>
+    <title>dm_uerr_t</title>
+<indexterm><primary>dm_uerr_t</primary><secondary>CDataModelErr.h</secondary></indexterm>
+<indexterm><primary>CDataModelErr.h</primary><secondary>dm_uerr_t</secondary></indexterm>
+<para><computeroutput>typedef <link linkend="_CDataModel32bit_8h_1aeabca43554f48d3573e9124fff0e6e85">dm_u32_t</link> <link linkend="_CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847">dm_uerr_t</link></computeroutput></para><para>
+
+<para>generic error unsigned type </para>
+</para>
+</section>
+</section>
+</section>

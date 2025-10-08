@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_CDataModelNat_8h" xml:lang="en-US">
+<title>src/CDataModelNat.h File Reference</title>
+<indexterm><primary>src/CDataModelNat.h</primary></indexterm>
+<programlisting linenumbering="unnumbered">#include &quot;CDataModelPtr.h&quot;<?linebreak?></programlisting>Include dependency graph for CDataModelNat.h:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModelNat_8h__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+This graph shows which files directly or indirectly include this file:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModelNat_8h__dep__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1ad0d723188cfd05a09a66410332fb3ced">DM_LIT_SNAT_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>) <link linkend="_CDataModelPtr_8h_1a0b15ceed45a8b3290e462b330b8733da">DM_LIT_SPTR_fm</link>(_VAL_))</para>
+
+<para>define platform-natural signed int (32/64 bit) literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1a8acef9fd7e10c3fc40d8c5ea42fb5235">DM_LIT_UNAT_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>) <link linkend="_CDataModelPtr_8h_1ad8a07863ddcc835cf52212c3ef439055">DM_LIT_UPTR_fm</link>(_VAL_))</para>
+
+<para>define platform-natural unsigned int (32/64 bit) literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1a6b54bf9051ac5d66ec814ac93d1c2f73">DM_SNAT_MAX_cm</link>&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>) <link linkend="_CDataModelPtr_8h_1abaf76403347d783d13fa4521a5a212bf">DM_SPTR_MAX_cm</link>)</para>
+
+<para>platform-natural signed int (32/64 bit) maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1aa2939f2489f7a7442bdf1fcdbc3932f1">DM_SNAT_MIN_cm</link>&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>) <link linkend="_CDataModelPtr_8h_1ac0d04f77a3bc47f12b4bc7c8d4935d43">DM_SPTR_MIN_cm</link>)</para>
+
+<para>platform-natural signed int (32/64 bit) minimum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1ad88d67203c7d41a6c4f388e91a4dac7c">DM_TO_SNAT_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>)(_VAR_))</para>
+
+<para>cast to platform-natural signed int (32/64 bit) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1ab4df0f0e0a926e2c10be0ce33f7c943a">DM_TO_UNAT_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>)(_VAR_))</para>
+
+<para>cast to platform-natural unsigned int (32/64 bit) </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1ab3f4496537805884a268593d28b32b81">DM_UNAT_MAX_cm</link>&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>) <link linkend="_CDataModelPtr_8h_1a627bc98b04ecc65b9880cc9e1f89507e">DM_UPTR_MAX_cm</link>)</para>
+
+<para>platform-natural unsigned int (32/64 bit) maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModelNat_8h_1a4fffa3daab72a8a39543056f83d46dfb">DM_UNAT_MIN_cm</link>&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>) <link linkend="_CDataModelPtr_8h_1a91f7774ade4358066de63f3fb097eaee">DM_UPTR_MIN_cm</link>)</para>
+
+<para>platform-natural unsigned int (32/64 bit) minimum </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Typedefs    </title>
+        <itemizedlist>
+            <listitem><para>typedef <link linkend="_CDataModelPtr_8h_1af592d0262051d36d5670e09146164a52">dm_sptr_t</link> <link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link></para>
+
+<para>platform-natural signed int (32/64 bit) </para>
+</listitem>
+            <listitem><para>typedef <link linkend="_CDataModelPtr_8h_1a8633517b9830482f03f492663dd012f2">dm_uptr_t</link> <link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link></para>
+
+<para>platform-natural unsigned int (32/64 bit) </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para><formalpara><title>Author</title>
+
+<para>Martin Hovorka <link xlink:href="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</link> </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.1.1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_">CDataModelNat.h</link>.</para>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_CDataModelNat_8h_1ad0d723188cfd05a09a66410332fb3ced"/><section>
+    <title>DM_LIT_SNAT_fm</title>
+<indexterm><primary>DM_LIT_SNAT_fm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_LIT_SNAT_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_SNAT_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>) <link linkend="_CDataModelPtr_8h_1a0b15ceed45a8b3290e462b330b8733da">DM_LIT_SPTR_fm</link>(_VAL_))</computeroutput></para><para>
+
+<para>define platform-natural signed int (32/64 bit) literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1a8acef9fd7e10c3fc40d8c5ea42fb5235"/><section>
+    <title>DM_LIT_UNAT_fm</title>
+<indexterm><primary>DM_LIT_UNAT_fm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_LIT_UNAT_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_UNAT_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>) <link linkend="_CDataModelPtr_8h_1ad8a07863ddcc835cf52212c3ef439055">DM_LIT_UPTR_fm</link>(_VAL_))</computeroutput></para><para>
+
+<para>define platform-natural unsigned int (32/64 bit) literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1a6b54bf9051ac5d66ec814ac93d1c2f73"/><section>
+    <title>DM_SNAT_MAX_cm</title>
+<indexterm><primary>DM_SNAT_MAX_cm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_SNAT_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_SNAT_MAX_cm&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>) <link linkend="_CDataModelPtr_8h_1abaf76403347d783d13fa4521a5a212bf">DM_SPTR_MAX_cm</link>)</computeroutput></para><para>
+
+<para>platform-natural signed int (32/64 bit) maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1aa2939f2489f7a7442bdf1fcdbc3932f1"/><section>
+    <title>DM_SNAT_MIN_cm</title>
+<indexterm><primary>DM_SNAT_MIN_cm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_SNAT_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_SNAT_MIN_cm&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>) <link linkend="_CDataModelPtr_8h_1ac0d04f77a3bc47f12b4bc7c8d4935d43">DM_SPTR_MIN_cm</link>)</computeroutput></para><para>
+
+<para>platform-natural signed int (32/64 bit) minimum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1ad88d67203c7d41a6c4f388e91a4dac7c"/><section>
+    <title>DM_TO_SNAT_fm</title>
+<indexterm><primary>DM_TO_SNAT_fm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_TO_SNAT_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_SNAT_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to platform-natural signed int (32/64 bit) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1ab4df0f0e0a926e2c10be0ce33f7c943a"/><section>
+    <title>DM_TO_UNAT_fm</title>
+<indexterm><primary>DM_TO_UNAT_fm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_TO_UNAT_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_UNAT_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to platform-natural unsigned int (32/64 bit) </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1ab3f4496537805884a268593d28b32b81"/><section>
+    <title>DM_UNAT_MAX_cm</title>
+<indexterm><primary>DM_UNAT_MAX_cm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_UNAT_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_UNAT_MAX_cm&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>) <link linkend="_CDataModelPtr_8h_1a627bc98b04ecc65b9880cc9e1f89507e">DM_UPTR_MAX_cm</link>)</computeroutput></para><para>
+
+<para>platform-natural unsigned int (32/64 bit) maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1a4fffa3daab72a8a39543056f83d46dfb"/><section>
+    <title>DM_UNAT_MIN_cm</title>
+<indexterm><primary>DM_UNAT_MIN_cm</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>DM_UNAT_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_UNAT_MIN_cm&#160;&#160;&#160;((<link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link>) <link linkend="_CDataModelPtr_8h_1a91f7774ade4358066de63f3fb097eaee">DM_UPTR_MIN_cm</link>)</computeroutput></para><para>
+
+<para>platform-natural unsigned int (32/64 bit) minimum </para>
+</para>
+</section>
+</section>
+<section>
+<title>Typedef Documentation</title>
+<anchor xml:id="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1"/><section>
+    <title>dm_snat_t</title>
+<indexterm><primary>dm_snat_t</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>dm_snat_t</secondary></indexterm>
+<para><computeroutput>typedef <link linkend="_CDataModelPtr_8h_1af592d0262051d36d5670e09146164a52">dm_sptr_t</link> <link linkend="_CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1">dm_snat_t</link></computeroutput></para><para>
+
+<para>platform-natural signed int (32/64 bit) </para>
+</para>
+</section>
+<anchor xml:id="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b"/><section>
+    <title>dm_unat_t</title>
+<indexterm><primary>dm_unat_t</primary><secondary>CDataModelNat.h</secondary></indexterm>
+<indexterm><primary>CDataModelNat.h</primary><secondary>dm_unat_t</secondary></indexterm>
+<para><computeroutput>typedef <link linkend="_CDataModelPtr_8h_1a8633517b9830482f03f492663dd012f2">dm_uptr_t</link> <link linkend="_CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b">dm_unat_t</link></computeroutput></para><para>
+
+<para>platform-natural unsigned int (32/64 bit) </para>
+</para>
+</section>
+</section>
+</section>

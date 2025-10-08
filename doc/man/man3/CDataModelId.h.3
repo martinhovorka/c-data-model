@@ -1,0 +1,66 @@
+.TH "src/CDataModelId.h" 3 "Version 1.1.1.0" "CDataModel" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/CDataModelId.h
+.SH SYNOPSIS
+.br
+.PP
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDM_ILP32_cm\fP   444U"
+.br
+.RI "ILP32 data model\&. "
+.ti -1c
+.RI "#define \fBDM_LLP64_cm\fP   448U"
+.br
+.RI "LLP64 data model\&. "
+.ti -1c
+.RI "#define \fBDM_LP32_cm\fP   244U"
+.br
+.RI "LP32 data model\&. "
+.ti -1c
+.RI "#define \fBDM_LP64_cm\fP   488U"
+.br
+.RI "LP64 data model\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.PP
+\fBAuthor\fP
+.RS 4
+Martin Hovorka hovorka.martin@protonmail.com 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.1\&.1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBCDataModelId\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DM_ILP32_cm   444U"
+
+.PP
+ILP32 data model\&. sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 32b / 4B sizeof(long) = 32b / 4B sizeof(long long) = 64b / 8B sizeof(void*) = 32b / 4B 
+.SS "#define DM_LLP64_cm   448U"
+
+.PP
+LLP64 data model\&. sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 32b / 4B sizeof(long) = 32b / 4B sizeof(long long) = 64b / 8B sizeof(void*) = 64b / 8B 
+.SS "#define DM_LP32_cm   244U"
+
+.PP
+LP32 data model\&. sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 16b / 2B sizeof(long) = 32b / 4B sizeof(long long) = 64b / 8B sizeof(void*) = 32b / 4B 
+.SS "#define DM_LP64_cm   488U"
+
+.PP
+LP64 data model\&. sizeof(char) = 8b / 1B sizeof(short) = 16b / 2B sizeof(int) = 32b / 4B sizeof(long) = 64b / 8B sizeof(long long) = 64b / 8B sizeof(void*) = 64b / 8B 
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for CDataModel from the source code\&.

@@ -1,0 +1,184 @@
+\doxysection{src/\+CData\+Model\+Sz.h File Reference}
+\hypertarget{CDataModelSz_8h}{}\label{CDataModelSz_8h}\index{src/CDataModelSz.h@{src/CDataModelSz.h}}
+{\ttfamily \#include "{}CData\+Model\+Ptr.\+h"{}}\newline
+Include dependency graph for CData\+Model\+Sz.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=304pt]{CDataModelSz_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=194pt]{CDataModelSz_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_a2f19d65761056f19800a9eea5e1ab784}{DM\+\_\+\+LIT\+\_\+\+SSIZE\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da}{DM\+\_\+\+LIT\+\_\+\+SPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define size-\/type signed int (32/64 bit) literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_a2b7b851e8a10cef448e5f7307461647f}{DM\+\_\+\+LIT\+\_\+\+USIZE\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055}{DM\+\_\+\+LIT\+\_\+\+UPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define size-\/type unsigned int (32/64 bit) literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_aefe5e80a41ee62cc17a0d2d460fa920a}{DM\+\_\+\+SSIZE\+\_\+\+MAX\+\_\+cm}}~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf}{DM\+\_\+\+SPTR\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em size-\/type signed int (32/64 bit) maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_ac34f5682f13b291cbce47d23fa4eff7d}{DM\+\_\+\+SSIZE\+\_\+\+MIN\+\_\+cm}}~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43}{DM\+\_\+\+SPTR\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em size-\/type signed int (32/64 bit) minimum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_af5d90862df0b70190151019798a51425}{DM\+\_\+\+TO\+\_\+\+SSIZE\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to size-\/type signed int (32/64 bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_afb0fbc1a43287cee4895b995157096b2}{DM\+\_\+\+TO\+\_\+\+USIZE\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to size-\/type unsigned int (32/64 bit) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_a731a3af52949c53f67f6738ecd758d2c}{DM\+\_\+\+USIZE\+\_\+\+MAX\+\_\+cm}}~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e}{DM\+\_\+\+UPTR\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em size-\/type unsigned int (32/64 bit) maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelSz_8h_a1e028e59e5beb6e9610b2500eb195851}{DM\+\_\+\+USIZE\+\_\+\+MIN\+\_\+cm}}~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee}{DM\+\_\+\+UPTR\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em size-\/type unsigned int (32/64 bit) minimum \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef \mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}} \mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em size-\/type signed int (32/64 bit) \end{DoxyCompactList}\item 
+typedef \mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}} \mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em size-\/type unsigned int (32/64 bit) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model\+Sz.\+h}}.
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModelSz_8h_a2f19d65761056f19800a9eea5e1ab784}\label{CDataModelSz_8h_a2f19d65761056f19800a9eea5e1ab784} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_LIT\_SSIZE\_fm@{DM\_LIT\_SSIZE\_fm}}
+\index{DM\_LIT\_SSIZE\_fm@{DM\_LIT\_SSIZE\_fm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_SSIZE\_fm}{DM\_LIT\_SSIZE\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+SSIZE\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a0b15ceed45a8b3290e462b330b8733da}{DM\+\_\+\+LIT\+\_\+\+SPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define size-\/type signed int (32/64 bit) literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelSz_8h_a2b7b851e8a10cef448e5f7307461647f}\label{CDataModelSz_8h_a2b7b851e8a10cef448e5f7307461647f} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_LIT\_USIZE\_fm@{DM\_LIT\_USIZE\_fm}}
+\index{DM\_LIT\_USIZE\_fm@{DM\_LIT\_USIZE\_fm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_USIZE\_fm}{DM\_LIT\_USIZE\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+USIZE\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ad8a07863ddcc835cf52212c3ef439055}{DM\+\_\+\+LIT\+\_\+\+UPTR\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define size-\/type unsigned int (32/64 bit) literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelSz_8h_aefe5e80a41ee62cc17a0d2d460fa920a}\label{CDataModelSz_8h_aefe5e80a41ee62cc17a0d2d460fa920a} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_SSIZE\_MAX\_cm@{DM\_SSIZE\_MAX\_cm}}
+\index{DM\_SSIZE\_MAX\_cm@{DM\_SSIZE\_MAX\_cm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SSIZE\_MAX\_cm}{DM\_SSIZE\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SSIZE\+\_\+\+MAX\+\_\+cm~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_abaf76403347d783d13fa4521a5a212bf}{DM\+\_\+\+SPTR\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+size-\/type signed int (32/64 bit) maximum 
+
+\Hypertarget{CDataModelSz_8h_ac34f5682f13b291cbce47d23fa4eff7d}\label{CDataModelSz_8h_ac34f5682f13b291cbce47d23fa4eff7d} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_SSIZE\_MIN\_cm@{DM\_SSIZE\_MIN\_cm}}
+\index{DM\_SSIZE\_MIN\_cm@{DM\_SSIZE\_MIN\_cm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SSIZE\_MIN\_cm}{DM\_SSIZE\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SSIZE\+\_\+\+MIN\+\_\+cm~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_ac0d04f77a3bc47f12b4bc7c8d4935d43}{DM\+\_\+\+SPTR\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+size-\/type signed int (32/64 bit) minimum 
+
+\Hypertarget{CDataModelSz_8h_af5d90862df0b70190151019798a51425}\label{CDataModelSz_8h_af5d90862df0b70190151019798a51425} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_TO\_SSIZE\_fm@{DM\_TO\_SSIZE\_fm}}
+\index{DM\_TO\_SSIZE\_fm@{DM\_TO\_SSIZE\_fm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_SSIZE\_fm}{DM\_TO\_SSIZE\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+SSIZE\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to size-\/type signed int (32/64 bit) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelSz_8h_afb0fbc1a43287cee4895b995157096b2}\label{CDataModelSz_8h_afb0fbc1a43287cee4895b995157096b2} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_TO\_USIZE\_fm@{DM\_TO\_USIZE\_fm}}
+\index{DM\_TO\_USIZE\_fm@{DM\_TO\_USIZE\_fm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_USIZE\_fm}{DM\_TO\_USIZE\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+USIZE\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to size-\/type unsigned int (32/64 bit) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelSz_8h_a731a3af52949c53f67f6738ecd758d2c}\label{CDataModelSz_8h_a731a3af52949c53f67f6738ecd758d2c} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_USIZE\_MAX\_cm@{DM\_USIZE\_MAX\_cm}}
+\index{DM\_USIZE\_MAX\_cm@{DM\_USIZE\_MAX\_cm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_USIZE\_MAX\_cm}{DM\_USIZE\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+USIZE\+\_\+\+MAX\+\_\+cm~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a627bc98b04ecc65b9880cc9e1f89507e}{DM\+\_\+\+UPTR\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+size-\/type unsigned int (32/64 bit) maximum 
+
+\Hypertarget{CDataModelSz_8h_a1e028e59e5beb6e9610b2500eb195851}\label{CDataModelSz_8h_a1e028e59e5beb6e9610b2500eb195851} 
+\index{CDataModelSz.h@{CDataModelSz.h}!DM\_USIZE\_MIN\_cm@{DM\_USIZE\_MIN\_cm}}
+\index{DM\_USIZE\_MIN\_cm@{DM\_USIZE\_MIN\_cm}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{DM\_USIZE\_MIN\_cm}{DM\_USIZE\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+USIZE\+\_\+\+MIN\+\_\+cm~((\mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}) \mbox{\hyperlink{CDataModelPtr_8h_a91f7774ade4358066de63f3fb097eaee}{DM\+\_\+\+UPTR\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+size-\/type unsigned int (32/64 bit) minimum 
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}\label{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87} 
+\index{CDataModelSz.h@{CDataModelSz.h}!dm\_ssize\_t@{dm\_ssize\_t}}
+\index{dm\_ssize\_t@{dm\_ssize\_t}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{dm\_ssize\_t}{dm\_ssize\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModelPtr_8h_af592d0262051d36d5670e09146164a52}{dm\+\_\+sptr\+\_\+t}} \mbox{\hyperlink{CDataModelSz_8h_ab02aefa7a911531867442d8b93026b87}{dm\+\_\+ssize\+\_\+t}}}
+
+
+
+size-\/type signed int (32/64 bit) 
+
+\Hypertarget{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}\label{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575} 
+\index{CDataModelSz.h@{CDataModelSz.h}!dm\_usize\_t@{dm\_usize\_t}}
+\index{dm\_usize\_t@{dm\_usize\_t}!CDataModelSz.h@{CDataModelSz.h}}
+\doxysubsubsection{\texorpdfstring{dm\_usize\_t}{dm\_usize\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModelPtr_8h_a8633517b9830482f03f492663dd012f2}{dm\+\_\+uptr\+\_\+t}} \mbox{\hyperlink{CDataModelSz_8h_a70371706875a02fc7096a2cc35c62575}{dm\+\_\+usize\+\_\+t}}}
+
+
+
+size-\/type unsigned int (32/64 bit) 
+

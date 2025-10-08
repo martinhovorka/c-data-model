@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModel8bit_8h" kind="file" language="C++">
+    <compoundname>CDataModel8bit.h</compoundname>
+    <includedby refid="CDataModel_8h" local="yes">src/CDataModel.h</includedby>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="2">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModel8bit.h</label>
+        <link refid="CDataModel8bit_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModel8bit_8h_1a10d1170b9c35c0cfbddc752535db24fc" prot="public" static="no">
+        <name>DM_LIT_S8_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModel8bit_8h_1a67b5f0211fe59e48f14d0c54ac2e7b75" kindref="member">dm_s8_t</ref>)(_VAL_))</initializer>
+        <briefdescription>
+<para>define 8-bit signed int literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="47" column="9" bodyfile="src/CDataModel8bit.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1a355745aa113f53535bfad1001d229c12" prot="public" static="no">
+        <name>DM_LIT_U8_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModel8bit_8h_1abad0ab8ccc24df487f737f1bb8de3288" kindref="member">dm_u8_t</ref>)(_VAL_##U))</initializer>
+        <briefdescription>
+<para>define 8-bit unsigned int literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="54" column="9" bodyfile="src/CDataModel8bit.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1adf370e42e401811630fc4f22bb1ccdc7" prot="public" static="no">
+        <name>DM_S8_MAX_cm</name>
+        <initializer><ref refid="CDataModel8bit_8h_1a10d1170b9c35c0cfbddc752535db24fc" kindref="member">DM_LIT_S8_fm</ref>(128)</initializer>
+        <briefdescription>
+<para>8-bit unsigned int maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="80" column="9" bodyfile="src/CDataModel8bit.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1a3465262cb4b080807957f3a821e8261c" prot="public" static="no">
+        <name>DM_S8_MIN_cm</name>
+        <initializer><ref refid="CDataModel8bit_8h_1a10d1170b9c35c0cfbddc752535db24fc" kindref="member">DM_LIT_S8_fm</ref>(-127)</initializer>
+        <briefdescription>
+<para>8-bit signed int minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="74" column="9" bodyfile="src/CDataModel8bit.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1af61049c2883907aa27d861944136e954" prot="public" static="no">
+        <name>DM_TO_S8_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModel8bit_8h_1a67b5f0211fe59e48f14d0c54ac2e7b75" kindref="member">dm_s8_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to 8-bit signed int </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="61" column="9" bodyfile="src/CDataModel8bit.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1aa1cf5e7bedb6002b8ab5a18cca53e3ce" prot="public" static="no">
+        <name>DM_TO_U8_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModel8bit_8h_1abad0ab8ccc24df487f737f1bb8de3288" kindref="member">dm_u8_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to 8-bit unsigned int </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="68" column="9" bodyfile="src/CDataModel8bit.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1a7517e83757812d514fc4870833a908c8" prot="public" static="no">
+        <name>DM_U8_MAX_cm</name>
+        <initializer><ref refid="CDataModel8bit_8h_1a355745aa113f53535bfad1001d229c12" kindref="member">DM_LIT_U8_fm</ref>(255)</initializer>
+        <briefdescription>
+<para>8-bit unsigned int maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="92" column="9" bodyfile="src/CDataModel8bit.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel8bit_8h_1a7711d9cfaa12c22fc6c67beabcd1ece4" prot="public" static="no">
+        <name>DM_U8_MIN_cm</name>
+        <initializer><ref refid="CDataModel8bit_8h_1a355745aa113f53535bfad1001d229c12" kindref="member">DM_LIT_U8_fm</ref>(0)</initializer>
+        <briefdescription>
+<para>8-bit signed int minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="86" column="9" bodyfile="src/CDataModel8bit.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="CDataModel8bit_8h_1a67b5f0211fe59e48f14d0c54ac2e7b75" prot="public" static="no">
+        <type>signed char</type>
+        <definition>typedef signed char dm_s8_t</definition>
+        <argsstring></argsstring>
+        <name>dm_s8_t</name>
+        <briefdescription>
+<para>signed 8-bit int </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="34" column="21" bodyfile="src/CDataModel8bit.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="CDataModel8bit_8h_1abad0ab8ccc24df487f737f1bb8de3288" prot="public" static="no">
+        <type>unsigned char</type>
+        <definition>typedef unsigned char dm_u8_t</definition>
+        <argsstring></argsstring>
+        <name>dm_u8_t</name>
+        <briefdescription>
+<para>unsigned 8-bit int </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel8bit.h" line="40" column="23" bodyfile="src/CDataModel8bit.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_8BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_8BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="CDataModel8bit_8h_1a67b5f0211fe59e48f14d0c54ac2e7b75" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">signed</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="CDataModel8bit_8h_1a67b5f0211fe59e48f14d0c54ac2e7b75" kindref="member">dm_s8_t</ref>;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="CDataModel8bit_8h_1abad0ab8ccc24df487f737f1bb8de3288" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="CDataModel8bit_8h_1abad0ab8ccc24df487f737f1bb8de3288" kindref="member">dm_u8_t</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="CDataModel8bit_8h_1a10d1170b9c35c0cfbddc752535db24fc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_S8_fm(_VAL_)<sp/>((dm_s8_t)(_VAL_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="CDataModel8bit_8h_1a355745aa113f53535bfad1001d229c12" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_U8_fm(_VAL_)<sp/>((dm_u8_t)(_VAL_##U))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="CDataModel8bit_8h_1af61049c2883907aa27d861944136e954" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_S8_fm(_VAR_)<sp/>((dm_s8_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="CDataModel8bit_8h_1aa1cf5e7bedb6002b8ab5a18cca53e3ce" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_U8_fm(_VAR_)<sp/>((dm_u8_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="CDataModel8bit_8h_1a3465262cb4b080807957f3a821e8261c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_S8_MIN_cm<sp/>DM_LIT_S8_fm(-127)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="CDataModel8bit_8h_1adf370e42e401811630fc4f22bb1ccdc7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_S8_MAX_cm<sp/>DM_LIT_S8_fm(128)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="CDataModel8bit_8h_1a7711d9cfaa12c22fc6c67beabcd1ece4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_U8_MIN_cm<sp/>DM_LIT_U8_fm(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="CDataModel8bit_8h_1a7517e83757812d514fc4870833a908c8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_U8_MAX_cm<sp/>DM_LIT_U8_fm(255)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_8BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModel8bit.h"/>
+  </compounddef>
+</doxygen>

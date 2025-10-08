@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.9.8" xml:lang="en-US">
+  <compound refid="structdm__version__s" kind="struct"><name>dm_version_s</name>
+    <member refid="structdm__version__s_1ac8947941479c38403a09c14a60b03f01" kind="variable"><name>major</name></member>
+    <member refid="structdm__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" kind="variable"><name>minor</name></member>
+    <member refid="structdm__version__s_1a48843924eb2b9ecec5a10291d3588966" kind="variable"><name>patch</name></member>
+    <member refid="structdm__version__s_1a6b42544b6b9bc54463c81e7290141ab4" kind="variable"><name>revision</name></member>
+  </compound>
+  <compound refid="namespacestd" kind="namespace"><name>std</name>
+  </compound>
+  <compound refid="CDataModel_8c" kind="file"><name>CDataModel.c</name>
+    <member refid="CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08" kind="define"><name>DM_ACTUAL_SIZES_cm</name></member>
+    <member refid="CDataModel_8c_1a167c74d3e2c2ae519227b9a5a9bf73c6" kind="define"><name>DM_ILP32_SIZES_cm</name></member>
+    <member refid="CDataModel_8c_1aeb25abb0f4e0bb7af67b57e0bb53d543" kind="define"><name>DM_LLP64_SIZES_cm</name></member>
+    <member refid="CDataModel_8c_1a5bca67f3bebb16366633966be1b520a7" kind="define"><name>DM_LP32_SIZES_cm</name></member>
+    <member refid="CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37" kind="define"><name>DM_LP64_SIZES_cm</name></member>
+    <member refid="CDataModel_8c_1abef4170068b16966a9110d0eefed583a" kind="define"><name>DM_PLATFORM_SIZES_cm</name></member>
+    <member refid="CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8" kind="define"><name>DM_TYPE_IDX_CHAR_cm</name></member>
+    <member refid="CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02" kind="define"><name>DM_TYPE_IDX_INT_cm</name></member>
+    <member refid="CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda" kind="define"><name>DM_TYPE_IDX_LLONG_cm</name></member>
+    <member refid="CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7" kind="define"><name>DM_TYPE_IDX_LONG_cm</name></member>
+    <member refid="CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f" kind="define"><name>DM_TYPE_IDX_PTR_cm</name></member>
+    <member refid="CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2" kind="define"><name>DM_TYPE_IDX_SHORT_cm</name></member>
+    <member refid="CDataModel_8c_1a9971326c7dc6bf60eb650aa919d2966e" kind="define"><name>DM_TYPE_LENGTHS_cm</name></member>
+    <member refid="CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1" kind="typedef"><name>dm_typeLengths_a</name></member>
+    <member refid="CDataModel_8c_1aa93530dae6b3b300291e947ec3074999" kind="function"><name>dm_assertDataModel_f</name></member>
+    <member refid="CDataModel_8c_1ab05a3fb0fc2dbd647806986984800797" kind="function"><name>dm_getVersion_f</name></member>
+    <member refid="CDataModel_8c_1a792499ad66f9a942d46b437ce4d1cba2" kind="function"><name>dm_getVersionStr_f</name></member>
+  </compound>
+  <compound refid="CDataModel_8h" kind="file"><name>CDataModel.h</name>
+    <member refid="CDataModel_8h_1a025dc8d9003566a2cf8ab7136406bb9e" kind="define"><name>_C_DATA_MODEL_H_</name></member>
+    <member refid="CDataModel_8h_1a72683652f2a7178046fc25617aed299d" kind="define"><name>DM_VERSION_INITIALIZER_cm</name></member>
+    <member refid="CDataModel_8h_1a299ca883981c81b913caa609604f5d2b" kind="define"><name>DM_VERSION_STRING_cm</name></member>
+    <member refid="CDataModel_8h_1aa93530dae6b3b300291e947ec3074999" kind="function"><name>dm_assertDataModel_f</name></member>
+    <member refid="CDataModel_8h_1ab05a3fb0fc2dbd647806986984800797" kind="function"><name>dm_getVersion_f</name></member>
+    <member refid="CDataModel_8h_1a792499ad66f9a942d46b437ce4d1cba2" kind="function"><name>dm_getVersionStr_f</name></member>
+  </compound>
+  <compound refid="CDataModel16bit_8h" kind="file"><name>CDataModel16bit.h</name>
+    <member refid="CDataModel16bit_8h_1a9123fcb5e21b099ee355de7ee5a6b193" kind="define"><name>DM_LIT_S16_fm</name></member>
+    <member refid="CDataModel16bit_8h_1a9dc6cad7f4cd1a5fc7e61f3d2267e679" kind="define"><name>DM_LIT_U16_fm</name></member>
+    <member refid="CDataModel16bit_8h_1af725abe3026243bb21b55a8b0c6a06b9" kind="define"><name>DM_S16_MAX_cm</name></member>
+    <member refid="CDataModel16bit_8h_1a96d0930bebb8d785fc8407129981bd13" kind="define"><name>DM_S16_MIN_cm</name></member>
+    <member refid="CDataModel16bit_8h_1aa9351c0e95611a1d3a2c6b35bbacb086" kind="define"><name>DM_TO_S16_fm</name></member>
+    <member refid="CDataModel16bit_8h_1a16f7c99fb9f9b0a75f6161582b2146b5" kind="define"><name>DM_TO_U16_fm</name></member>
+    <member refid="CDataModel16bit_8h_1ab8eb2d1b5e41352487cb622feea3b8a4" kind="define"><name>DM_U16_MAX_cm</name></member>
+    <member refid="CDataModel16bit_8h_1afa355616bbe115a4364faf69c1ab9989" kind="define"><name>DM_U16_MIN_cm</name></member>
+    <member refid="CDataModel16bit_8h_1afcc640b522a2d7df39dab565935ea954" kind="typedef"><name>dm_s16_t</name></member>
+    <member refid="CDataModel16bit_8h_1a97ab4a690dd8d027a283d27fa134c6f0" kind="typedef"><name>dm_u16_t</name></member>
+  </compound>
+  <compound refid="CDataModel32bit_8h" kind="file"><name>CDataModel32bit.h</name>
+    <member refid="CDataModel32bit_8h_1aad1c61ab426fa8796609a463b135564a" kind="define"><name>DM_LIT_S32_fm</name></member>
+    <member refid="CDataModel32bit_8h_1a173b883196a4e6f191fd1678e0b2ef96" kind="define"><name>DM_LIT_U32_fm</name></member>
+    <member refid="CDataModel32bit_8h_1ac43f48137f1e6623604a073b51288626" kind="define"><name>DM_S32_MAX_cm</name></member>
+    <member refid="CDataModel32bit_8h_1affb46d8843b8c716dc12212977471461" kind="define"><name>DM_S32_MIN_cm</name></member>
+    <member refid="CDataModel32bit_8h_1ac71ebc2fddd5cd213f88eebfba680001" kind="define"><name>DM_TO_S32_fm</name></member>
+    <member refid="CDataModel32bit_8h_1a464a4bb6a8bd77b8768ec0925f445271" kind="define"><name>DM_TO_U32_fm</name></member>
+    <member refid="CDataModel32bit_8h_1a95581a52e64187777e265688a9fa55c7" kind="define"><name>DM_U32_MAX_cm</name></member>
+    <member refid="CDataModel32bit_8h_1a99f5b775bde1645825066154268c8baa" kind="define"><name>DM_U32_MIN_cm</name></member>
+    <member refid="CDataModel32bit_8h_1aa03650e84819fd14b34a849cd91e967d" kind="typedef"><name>dm_s32_t</name></member>
+    <member refid="CDataModel32bit_8h_1aeabca43554f48d3573e9124fff0e6e85" kind="typedef"><name>dm_u32_t</name></member>
+  </compound>
+  <compound refid="CDataModel64bit_8h" kind="file"><name>CDataModel64bit.h</name>
+    <member refid="CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954" kind="define"><name>DM_LIT_S64_fm</name></member>
+    <member refid="CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6" kind="define"><name>DM_LIT_U64_fm</name></member>
+    <member refid="CDataModel64bit_8h_1aedd6bfe40ba0b209d7e0b9f8cf119efa" kind="define"><name>DM_S64_MAX_cm</name></member>
+    <member refid="CDataModel64bit_8h_1ac59938ae62e8cc2fdc03b0eb050fd7b6" kind="define"><name>DM_S64_MIN_cm</name></member>
+    <member refid="CDataModel64bit_8h_1a4ec8fdf8642bb681918739b579a5a331" kind="define"><name>DM_TO_S64_fm</name></member>
+    <member refid="CDataModel64bit_8h_1a8a1b93a2f8c766ca3fd0f28be18b46e3" kind="define"><name>DM_TO_U64_fm</name></member>
+    <member refid="CDataModel64bit_8h_1aae1efdc6716f726ba6c8faa884fa3781" kind="define"><name>DM_U64_MAX_cm</name></member>
+    <member refid="CDataModel64bit_8h_1a9b06b1cf0a60d9329aee15091fc31c4a" kind="define"><name>DM_U64_MIN_cm</name></member>
+    <member refid="CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f" kind="typedef"><name>dm_s64_t</name></member>
+    <member refid="CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41" kind="typedef"><name>dm_u64_t</name></member>
+  </compound>
+  <compound refid="CDataModel8bit_8h" kind="file"><name>CDataModel8bit.h</name>
+    <member refid="CDataModel8bit_8h_1a10d1170b9c35c0cfbddc752535db24fc" kind="define"><name>DM_LIT_S8_fm</name></member>
+    <member refid="CDataModel8bit_8h_1a355745aa113f53535bfad1001d229c12" kind="define"><name>DM_LIT_U8_fm</name></member>
+    <member refid="CDataModel8bit_8h_1adf370e42e401811630fc4f22bb1ccdc7" kind="define"><name>DM_S8_MAX_cm</name></member>
+    <member refid="CDataModel8bit_8h_1a3465262cb4b080807957f3a821e8261c" kind="define"><name>DM_S8_MIN_cm</name></member>
+    <member refid="CDataModel8bit_8h_1af61049c2883907aa27d861944136e954" kind="define"><name>DM_TO_S8_fm</name></member>
+    <member refid="CDataModel8bit_8h_1aa1cf5e7bedb6002b8ab5a18cca53e3ce" kind="define"><name>DM_TO_U8_fm</name></member>
+    <member refid="CDataModel8bit_8h_1a7517e83757812d514fc4870833a908c8" kind="define"><name>DM_U8_MAX_cm</name></member>
+    <member refid="CDataModel8bit_8h_1a7711d9cfaa12c22fc6c67beabcd1ece4" kind="define"><name>DM_U8_MIN_cm</name></member>
+    <member refid="CDataModel8bit_8h_1a67b5f0211fe59e48f14d0c54ac2e7b75" kind="typedef"><name>dm_s8_t</name></member>
+    <member refid="CDataModel8bit_8h_1abad0ab8ccc24df487f737f1bb8de3288" kind="typedef"><name>dm_u8_t</name></member>
+  </compound>
+  <compound refid="CDataModelErr_8h" kind="file"><name>CDataModelErr.h</name>
+    <member refid="CDataModelErr_8h_1ad1942fdc528a9488e6faf8af13fd2fe3" kind="define"><name>DM_LIT_SERR_fm</name></member>
+    <member refid="CDataModelErr_8h_1a1163f677007870f2949248253ec7decf" kind="define"><name>DM_LIT_UERR_fm</name></member>
+    <member refid="CDataModelErr_8h_1a62c9af80944ca4f81869f4fcf40136f7" kind="define"><name>DM_SERR_MAX_cm</name></member>
+    <member refid="CDataModelErr_8h_1abe4ad1f86de98714fc024a747a4ac750" kind="define"><name>DM_SERR_MIN_cm</name></member>
+    <member refid="CDataModelErr_8h_1a2151c3111a99d2772f2871e6b41f33cc" kind="define"><name>DM_TO_SERR_fm</name></member>
+    <member refid="CDataModelErr_8h_1a999f6889883f9d72e4cf75a5b23fdb6f" kind="define"><name>DM_TO_UERR_fm</name></member>
+    <member refid="CDataModelErr_8h_1aece1114aaddd222f08087eb7f3f44fd3" kind="define"><name>DM_UERR_MAX_cm</name></member>
+    <member refid="CDataModelErr_8h_1aca1844f51cf12e515a156c1c5f2d883f" kind="define"><name>DM_UERR_MIN_cm</name></member>
+    <member refid="CDataModelErr_8h_1a5a54019143af178d61cfbc4cf160f0e1" kind="typedef"><name>dm_serr_t</name></member>
+    <member refid="CDataModelErr_8h_1a4b324a0b1e282132b0de706eea7aa847" kind="typedef"><name>dm_uerr_t</name></member>
+  </compound>
+  <compound refid="CDataModelId_8h" kind="file"><name>CDataModelId.h</name>
+    <member refid="CDataModelId_8h_1a5ad03d8821ff407a4a7ab647859266bf" kind="define"><name>DM_ILP32_cm</name></member>
+    <member refid="CDataModelId_8h_1a8d720cd2eeb595d8bebd5c6978e6a0b8" kind="define"><name>DM_LLP64_cm</name></member>
+    <member refid="CDataModelId_8h_1ae9f97f3c2bcdb799cc29cb71add9d288" kind="define"><name>DM_LP32_cm</name></member>
+    <member refid="CDataModelId_8h_1a4f031fab05677d6c13f4e4aad3c375ed" kind="define"><name>DM_LP64_cm</name></member>
+  </compound>
+  <compound refid="CDataModelNat_8h" kind="file"><name>CDataModelNat.h</name>
+    <member refid="CDataModelNat_8h_1ad0d723188cfd05a09a66410332fb3ced" kind="define"><name>DM_LIT_SNAT_fm</name></member>
+    <member refid="CDataModelNat_8h_1a8acef9fd7e10c3fc40d8c5ea42fb5235" kind="define"><name>DM_LIT_UNAT_fm</name></member>
+    <member refid="CDataModelNat_8h_1a6b54bf9051ac5d66ec814ac93d1c2f73" kind="define"><name>DM_SNAT_MAX_cm</name></member>
+    <member refid="CDataModelNat_8h_1aa2939f2489f7a7442bdf1fcdbc3932f1" kind="define"><name>DM_SNAT_MIN_cm</name></member>
+    <member refid="CDataModelNat_8h_1ad88d67203c7d41a6c4f388e91a4dac7c" kind="define"><name>DM_TO_SNAT_fm</name></member>
+    <member refid="CDataModelNat_8h_1ab4df0f0e0a926e2c10be0ce33f7c943a" kind="define"><name>DM_TO_UNAT_fm</name></member>
+    <member refid="CDataModelNat_8h_1ab3f4496537805884a268593d28b32b81" kind="define"><name>DM_UNAT_MAX_cm</name></member>
+    <member refid="CDataModelNat_8h_1a4fffa3daab72a8a39543056f83d46dfb" kind="define"><name>DM_UNAT_MIN_cm</name></member>
+    <member refid="CDataModelNat_8h_1aa221f4cffcb57ac42718ba2efa60d0f1" kind="typedef"><name>dm_snat_t</name></member>
+    <member refid="CDataModelNat_8h_1af3d55a54dcff02d95532986e29fd008b" kind="typedef"><name>dm_unat_t</name></member>
+  </compound>
+  <compound refid="CDataModelPtr_8h" kind="file"><name>CDataModelPtr.h</name>
+    <member refid="CDataModelPtr_8h_1a0b15ceed45a8b3290e462b330b8733da" kind="define"><name>DM_LIT_SPTR_fm</name></member>
+    <member refid="CDataModelPtr_8h_1ad8a07863ddcc835cf52212c3ef439055" kind="define"><name>DM_LIT_UPTR_fm</name></member>
+    <member refid="CDataModelPtr_8h_1abaf76403347d783d13fa4521a5a212bf" kind="define"><name>DM_SPTR_MAX_cm</name></member>
+    <member refid="CDataModelPtr_8h_1ac0d04f77a3bc47f12b4bc7c8d4935d43" kind="define"><name>DM_SPTR_MIN_cm</name></member>
+    <member refid="CDataModelPtr_8h_1a051139a3e0edc8d1cbf5c74391c14ef0" kind="define"><name>DM_TO_SPTR_fm</name></member>
+    <member refid="CDataModelPtr_8h_1affaa03319668291eae12ec4a32255c11" kind="define"><name>DM_TO_UPTR_fm</name></member>
+    <member refid="CDataModelPtr_8h_1a627bc98b04ecc65b9880cc9e1f89507e" kind="define"><name>DM_UPTR_MAX_cm</name></member>
+    <member refid="CDataModelPtr_8h_1a91f7774ade4358066de63f3fb097eaee" kind="define"><name>DM_UPTR_MIN_cm</name></member>
+    <member refid="CDataModelPtr_8h_1af592d0262051d36d5670e09146164a52" kind="typedef"><name>dm_sptr_t</name></member>
+    <member refid="CDataModelPtr_8h_1a8633517b9830482f03f492663dd012f2" kind="typedef"><name>dm_uptr_t</name></member>
+  </compound>
+  <compound refid="CDataModelSz_8h" kind="file"><name>CDataModelSz.h</name>
+    <member refid="CDataModelSz_8h_1a2f19d65761056f19800a9eea5e1ab784" kind="define"><name>DM_LIT_SSIZE_fm</name></member>
+    <member refid="CDataModelSz_8h_1a2b7b851e8a10cef448e5f7307461647f" kind="define"><name>DM_LIT_USIZE_fm</name></member>
+    <member refid="CDataModelSz_8h_1aefe5e80a41ee62cc17a0d2d460fa920a" kind="define"><name>DM_SSIZE_MAX_cm</name></member>
+    <member refid="CDataModelSz_8h_1ac34f5682f13b291cbce47d23fa4eff7d" kind="define"><name>DM_SSIZE_MIN_cm</name></member>
+    <member refid="CDataModelSz_8h_1af5d90862df0b70190151019798a51425" kind="define"><name>DM_TO_SSIZE_fm</name></member>
+    <member refid="CDataModelSz_8h_1afb0fbc1a43287cee4895b995157096b2" kind="define"><name>DM_TO_USIZE_fm</name></member>
+    <member refid="CDataModelSz_8h_1a731a3af52949c53f67f6738ecd758d2c" kind="define"><name>DM_USIZE_MAX_cm</name></member>
+    <member refid="CDataModelSz_8h_1a1e028e59e5beb6e9610b2500eb195851" kind="define"><name>DM_USIZE_MIN_cm</name></member>
+    <member refid="CDataModelSz_8h_1ab02aefa7a911531867442d8b93026b87" kind="typedef"><name>dm_ssize_t</name></member>
+    <member refid="CDataModelSz_8h_1a70371706875a02fc7096a2cc35c62575" kind="typedef"><name>dm_usize_t</name></member>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+</doxygenindex>

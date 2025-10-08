@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_CDataModel64bit_8h" xml:lang="en-US">
+<title>src/CDataModel64bit.h File Reference</title>
+<indexterm><primary>src/CDataModel64bit.h</primary></indexterm>
+This graph shows which files directly or indirectly include this file:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModel64bit_8h__dep__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f">dm_s64_t</link>)(_VAL_##LL))</para>
+
+<para>define 64-bit signed int literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6">DM_LIT_U64_fm</link>(_VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41">dm_u64_t</link>)(_VAL_##ULL))</para>
+
+<para>define 64-bit unsigned int literal </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1aedd6bfe40ba0b209d7e0b9f8cf119efa">DM_S64_MAX_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(9223372036854775807)</para>
+
+<para>64-bit signed int maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1ac59938ae62e8cc2fdc03b0eb050fd7b6">DM_S64_MIN_cm</link>&#160;&#160;&#160;(<link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(-9223372036854775807) - <link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(1))</para>
+
+<para>64-bit signed int minimum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1a4ec8fdf8642bb681918739b579a5a331">DM_TO_S64_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f">dm_s64_t</link>)(_VAR_))</para>
+
+<para>cast to 64-bit signed int </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1a8a1b93a2f8c766ca3fd0f28be18b46e3">DM_TO_U64_fm</link>(_VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41">dm_u64_t</link>)(_VAR_))</para>
+
+<para>cast to 64-bit unsigned int </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1aae1efdc6716f726ba6c8faa884fa3781">DM_U64_MAX_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6">DM_LIT_U64_fm</link>(18446744073709551615)</para>
+
+<para>64-bit unsigned int maximum </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel64bit_8h_1a9b06b1cf0a60d9329aee15091fc31c4a">DM_U64_MIN_cm</link>&#160;&#160;&#160;<link linkend="_CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6">DM_LIT_U64_fm</link>(0)</para>
+
+<para>64-bit unsigned int minimum </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Typedefs    </title>
+        <itemizedlist>
+            <listitem><para>typedef signed long long int <link linkend="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f">dm_s64_t</link></para>
+
+<para>signed 64-bit int type </para>
+</listitem>
+            <listitem><para>typedef unsigned long long int <link linkend="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41">dm_u64_t</link></para>
+
+<para>unsigned 64-bit itn type </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para><formalpara><title>Author</title>
+
+<para>Martin Hovorka <link xlink:href="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</link> </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.1.1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_">CDataModel64bit.h</link>.</para>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954"/><section>
+    <title>DM_LIT_S64_fm</title>
+<indexterm><primary>DM_LIT_S64_fm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_LIT_S64_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_S64_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f">dm_s64_t</link>)(_VAL_##LL))</computeroutput></para><para>
+
+<para>define 64-bit signed int literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6"/><section>
+    <title>DM_LIT_U64_fm</title>
+<indexterm><primary>DM_LIT_U64_fm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_LIT_U64_fm</secondary></indexterm>
+<para><computeroutput>#define DM_LIT_U64_fm( _VAL_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41">dm_u64_t</link>)(_VAL_##ULL))</computeroutput></para><para>
+
+<para>define 64-bit unsigned int literal </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAL_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1aedd6bfe40ba0b209d7e0b9f8cf119efa"/><section>
+    <title>DM_S64_MAX_cm</title>
+<indexterm><primary>DM_S64_MAX_cm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_S64_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_S64_MAX_cm&#160;&#160;&#160;<link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(9223372036854775807)</computeroutput></para><para>
+
+<para>64-bit signed int maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1ac59938ae62e8cc2fdc03b0eb050fd7b6"/><section>
+    <title>DM_S64_MIN_cm</title>
+<indexterm><primary>DM_S64_MIN_cm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_S64_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_S64_MIN_cm&#160;&#160;&#160;(<link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(-9223372036854775807) - <link linkend="_CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954">DM_LIT_S64_fm</link>(1))</computeroutput></para><para>
+
+<para>64-bit signed int minimum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1a4ec8fdf8642bb681918739b579a5a331"/><section>
+    <title>DM_TO_S64_fm</title>
+<indexterm><primary>DM_TO_S64_fm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_TO_S64_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_S64_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f">dm_s64_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to 64-bit signed int </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input value </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1a8a1b93a2f8c766ca3fd0f28be18b46e3"/><section>
+    <title>DM_TO_U64_fm</title>
+<indexterm><primary>DM_TO_U64_fm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_TO_U64_fm</secondary></indexterm>
+<para><computeroutput>#define DM_TO_U64_fm( _VAR_)&#160;&#160;&#160;((<link linkend="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41">dm_u64_t</link>)(_VAR_))</computeroutput></para><para>
+
+<para>cast to 64-bit unsigned int </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>_VAR_</entry><entry>
+<para>input variable </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                </para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1aae1efdc6716f726ba6c8faa884fa3781"/><section>
+    <title>DM_U64_MAX_cm</title>
+<indexterm><primary>DM_U64_MAX_cm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_U64_MAX_cm</secondary></indexterm>
+<para><computeroutput>#define DM_U64_MAX_cm&#160;&#160;&#160;<link linkend="_CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6">DM_LIT_U64_fm</link>(18446744073709551615)</computeroutput></para><para>
+
+<para>64-bit unsigned int maximum </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1a9b06b1cf0a60d9329aee15091fc31c4a"/><section>
+    <title>DM_U64_MIN_cm</title>
+<indexterm><primary>DM_U64_MIN_cm</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>DM_U64_MIN_cm</secondary></indexterm>
+<para><computeroutput>#define DM_U64_MIN_cm&#160;&#160;&#160;<link linkend="_CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6">DM_LIT_U64_fm</link>(0)</computeroutput></para><para>
+
+<para>64-bit unsigned int minimum </para>
+</para>
+</section>
+</section>
+<section>
+<title>Typedef Documentation</title>
+<anchor xml:id="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f"/><section>
+    <title>dm_s64_t</title>
+<indexterm><primary>dm_s64_t</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>dm_s64_t</secondary></indexterm>
+<para><computeroutput>typedef signed long long int <link linkend="_CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f">dm_s64_t</link></computeroutput></para><para>
+
+<para>signed 64-bit int type </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41"/><section>
+    <title>dm_u64_t</title>
+<indexterm><primary>dm_u64_t</primary><secondary>CDataModel64bit.h</secondary></indexterm>
+<indexterm><primary>CDataModel64bit.h</primary><secondary>dm_u64_t</secondary></indexterm>
+<para><computeroutput>typedef unsigned long long int <link linkend="_CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41">dm_u64_t</link></computeroutput></para><para>
+
+<para>unsigned 64-bit itn type </para>
+</para>
+</section>
+</section>
+</section>

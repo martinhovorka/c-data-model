@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_CDataModel_8h" xml:lang="en-US">
+<title>src/CDataModel.h File Reference</title>
+<indexterm><primary>src/CDataModel.h</primary></indexterm>
+<programlisting linenumbering="unnumbered">#include &quot;CDataModel8bit.h&quot;<?linebreak?>#include &quot;CDataModel16bit.h&quot;<?linebreak?>#include &quot;CDataModel32bit.h&quot;<?linebreak?>#include &quot;CDataModel64bit.h&quot;<?linebreak?>#include &quot;CDataModelErr.h&quot;<?linebreak?>#include &quot;CDataModelPtr.h&quot;<?linebreak?>#include &quot;CDataModelNat.h&quot;<?linebreak?>#include &quot;CDataModelSz.h&quot;<?linebreak?></programlisting>Include dependency graph for CDataModel.h:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModel_8h__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+This graph shows which files directly or indirectly include this file:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="CDataModel_8h__dep__incl.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<simplesect>
+    <title>Data Structures    </title>
+        <itemizedlist>
+            <listitem><para>struct <link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link></para>
+
+<para>canonical version description </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Macros    </title>
+        <itemizedlist>
+            <listitem><para>#define <link linkend="_CDataModel_8h_1a025dc8d9003566a2cf8ab7136406bb9e">_C_DATA_MODEL_H_</link></para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8h_1a72683652f2a7178046fc25617aed299d">DM_VERSION_INITIALIZER_cm</link>&#160;&#160;&#160;{1, 1, 1, 0}</para>
+
+<para>library version string </para>
+</listitem>
+            <listitem><para>#define <link linkend="_CDataModel_8h_1a299ca883981c81b913caa609604f5d2b">DM_VERSION_STRING_cm</link>&#160;&#160;&#160;&quot;1.1.1.0&quot;</para>
+
+<para>library version string </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Functions    </title>
+        <itemizedlist>
+            <listitem><para>int <link linkend="_CDataModel_8h_1aa93530dae6b3b300291e947ec3074999">dm_assertDataModel_f</link> (void)</para>
+
+<para>function validates selected data model to actual data sizes </para>
+</listitem>
+            <listitem><para>const <link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link> * <link linkend="_CDataModel_8h_1ab05a3fb0fc2dbd647806986984800797">dm_getVersion_f</link> (void)</para>
+
+<para>function returns pointer to version structure </para>
+</listitem>
+            <listitem><para>const char * <link linkend="_CDataModel_8h_1a792499ad66f9a942d46b437ce4d1cba2">dm_getVersionStr_f</link> (void)</para>
+
+<para>returns pointer to version null-terminated version string </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para><formalpara><title>Author</title>
+
+<para>Martin Hovorka <link xlink:href="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</link> </para>
+</formalpara>
+<formalpara><title>Version</title>
+
+<para>1.1.1.0 </para>
+</formalpara>
+</para>
+<para>
+Definition in file <link linkend="_">CDataModel.h</link>.</para>
+</section>
+<section>
+<title>Data Structure Documentation</title>
+<indexterm><primary>dm_version_s</primary></indexterm>
+<section>
+<title>struct dm_version_s</title>
+
+<para>canonical version description </para>
+Collaboration diagram for dm_version_s:<para>
+    <informalfigure>
+        <mediaobject>
+            <imageobject>
+                <imagedata width="50%" align="center" valign="middle" scalefit="0" fileref="structdm__version__s__coll__graph.svg"></imagedata>
+            </imageobject>
+        </mediaobject>
+    </informalfigure>
+</para>
+<table frame="all">
+<title>Data Fields</title>
+    <tgroup cols="3" align="left" colsep="1" rowsep="1">
+      <colspec colname='c1'/>
+      <colspec colname='c2'/>
+      <colspec colname='c3'/>
+<tbody>
+<row><entry><anchor xml:id="_CDataModel_8h_1ac8947941479c38403a09c14a60b03f01"/>int</entry><entry>major</entry><entry>
+<para>major release; no backwards compatibility </para>
+</entry></row>
+<row><entry><anchor xml:id="_CDataModel_8h_1aec7b96885baf2e6f10efbdef9d935a0b"/>int</entry><entry>minor</entry><entry>
+<para>minor release; backward compatibility guaranteed </para>
+</entry></row>
+<row><entry><anchor xml:id="_CDataModel_8h_1a48843924eb2b9ecec5a10291d3588966"/>int</entry><entry>patch</entry><entry>
+<para>fix of functionality; no functionality changed beside the fix </para>
+</entry></row>
+<row><entry><anchor xml:id="_CDataModel_8h_1a6b42544b6b9bc54463c81e7290141ab4"/>int</entry><entry>revision</entry><entry>
+<para>no changes in core functionality </para>
+</entry></row>
+    </tbody>
+    </tgroup>
+</table>
+</section>
+<section>
+<title>Macro Definition Documentation</title>
+<anchor xml:id="_CDataModel_8h_1a025dc8d9003566a2cf8ab7136406bb9e"/><section>
+    <title>_C_DATA_MODEL_H_</title>
+<indexterm><primary>_C_DATA_MODEL_H_</primary><secondary>CDataModel.h</secondary></indexterm>
+<indexterm><primary>CDataModel.h</primary><secondary>_C_DATA_MODEL_H_</secondary></indexterm>
+<para><computeroutput>#define _C_DATA_MODEL_H_</computeroutput></para></section>
+<anchor xml:id="_CDataModel_8h_1a72683652f2a7178046fc25617aed299d"/><section>
+    <title>DM_VERSION_INITIALIZER_cm</title>
+<indexterm><primary>DM_VERSION_INITIALIZER_cm</primary><secondary>CDataModel.h</secondary></indexterm>
+<indexterm><primary>CDataModel.h</primary><secondary>DM_VERSION_INITIALIZER_cm</secondary></indexterm>
+<para><computeroutput>#define DM_VERSION_INITIALIZER_cm&#160;&#160;&#160;{1, 1, 1, 0}</computeroutput></para><para>
+
+<para>library version string </para>
+</para>
+</section>
+<anchor xml:id="_CDataModel_8h_1a299ca883981c81b913caa609604f5d2b"/><section>
+    <title>DM_VERSION_STRING_cm</title>
+<indexterm><primary>DM_VERSION_STRING_cm</primary><secondary>CDataModel.h</secondary></indexterm>
+<indexterm><primary>CDataModel.h</primary><secondary>DM_VERSION_STRING_cm</secondary></indexterm>
+<para><computeroutput>#define DM_VERSION_STRING_cm&#160;&#160;&#160;&quot;1.1.1.0&quot;</computeroutput></para><para>
+
+<para>library version string </para>
+</para>
+</section>
+</section>
+<section>
+<title>Function Documentation</title>
+<anchor xml:id="_CDataModel_8h_1aa93530dae6b3b300291e947ec3074999"/><section>
+    <title>dm_assertDataModel_f()</title>
+<indexterm><primary>dm_assertDataModel_f</primary><secondary>CDataModel.h</secondary></indexterm>
+<indexterm><primary>CDataModel.h</primary><secondary>dm_assertDataModel_f</secondary></indexterm>
+<para><computeroutput>int dm_assertDataModel_f (void )</computeroutput></para><para>
+
+<para>function validates selected data model to actual data sizes </para>
+</para>
+
+<para>Function performs runtime check of data model.</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>int 0 on success; non-zero (-1) value on data size mismatch </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00146 {
+00147 &#32;&#32;&#32;&#32;<link linkend="_CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1">dm_typeLengths_a</link>&#32;platformDataModel&#32;=&#32;<link linkend="_CDataModel_8c_1abef4170068b16966a9110d0eefed583a">DM_PLATFORM_SIZES_cm</link>;
+00148 &#32;&#32;&#32;&#32;<link linkend="_CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1">dm_typeLengths_a</link>&#32;actualDataModel&#32;=&#32;<link linkend="_CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08">DM_ACTUAL_SIZES_cm</link>;
+00149 
+00150 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">if</emphasis>&#32;((actualDataModel[<link linkend="_CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8">DM_TYPE_IDX_CHAR_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8">DM_TYPE_IDX_CHAR_cm</link>])&#32;&amp;&amp;
+00151 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2">DM_TYPE_IDX_SHORT_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2">DM_TYPE_IDX_SHORT_cm</link>])&#32;&amp;&amp;
+00152 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02">DM_TYPE_IDX_INT_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02">DM_TYPE_IDX_INT_cm</link>])&#32;&amp;&amp;
+00153 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7">DM_TYPE_IDX_LONG_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7">DM_TYPE_IDX_LONG_cm</link>])&#32;&amp;&amp;
+00154 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda">DM_TYPE_IDX_LLONG_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda">DM_TYPE_IDX_LLONG_cm</link>])&#32;&amp;&amp;
+00155 &#32;&#32;&#32;&#32;(actualDataModel[<link linkend="_CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f">DM_TYPE_IDX_PTR_cm</link>]&#32;==&#32;platformDataModel[<link linkend="_CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f">DM_TYPE_IDX_PTR_cm</link>]))
+00156 &#32;&#32;&#32;&#32;{
+00157 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;0;
+00158 &#32;&#32;&#32;&#32;}
+00159 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">else</emphasis>
+00160 &#32;&#32;&#32;&#32;{
+00161 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;-1;
+00162 &#32;&#32;&#32;&#32;}
+00163 }
+</programlisting></section>
+<anchor xml:id="_CDataModel_8h_1ab05a3fb0fc2dbd647806986984800797"/><section>
+    <title>dm_getVersion_f()</title>
+<indexterm><primary>dm_getVersion_f</primary><secondary>CDataModel.h</secondary></indexterm>
+<indexterm><primary>CDataModel.h</primary><secondary>dm_getVersion_f</secondary></indexterm>
+<para><computeroutput>const <link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link> * dm_getVersion_f (void )</computeroutput></para><para>
+
+<para>function returns pointer to version structure </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>const tsb_version_s* pointer to version structure; pointer is always non-null </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00166 {
+00167 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<link linkend="_CDataModel_8h_1structdm__version__s">dm_version_s</link>&#32;version&#32;=&#32;<link linkend="_CDataModel_8h_1a72683652f2a7178046fc25617aed299d">DM_VERSION_INITIALIZER_cm</link>;
+00168 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;&amp;version;
+00169 }
+</programlisting></section>
+<anchor xml:id="_CDataModel_8h_1a792499ad66f9a942d46b437ce4d1cba2"/><section>
+    <title>dm_getVersionStr_f()</title>
+<indexterm><primary>dm_getVersionStr_f</primary><secondary>CDataModel.h</secondary></indexterm>
+<indexterm><primary>CDataModel.h</primary><secondary>dm_getVersionStr_f</secondary></indexterm>
+<para><computeroutput>const char * dm_getVersionStr_f (void )</computeroutput></para><para>
+
+<para>returns pointer to version null-terminated version string </para>
+</para>
+
+<para><formalpara><title>Returns</title>
+
+<para>const char* pointer to version string; pointer is always non-null </para>
+</formalpara>
+</para>
+<programlisting linenumbering="unnumbered">00172 {
+00173 &#32;&#32;&#32;&#32;<emphasis role="keyword">static</emphasis>&#32;<emphasis role="keyword">const</emphasis>&#32;<emphasis role="keywordtype">char</emphasis>*&#32;version&#32;=&#32;<link linkend="_CDataModel_8h_1a299ca883981c81b913caa609604f5d2b">DM_VERSION_STRING_cm</link>;
+00174 &#32;&#32;&#32;&#32;<emphasis role="keywordflow">return</emphasis>&#32;version;
+00175 }
+</programlisting></section>
+</section>
+</section>
+</section>

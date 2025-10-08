@@ -1,0 +1,433 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModel_8c" kind="file" language="C++">
+    <compoundname>CDataModel.c</compoundname>
+    <includes refid="CDataModel_8h" local="yes">CDataModel.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>CDataModel16bit.h</label>
+        <link refid="CDataModel16bit_8h"/>
+      </node>
+      <node id="5">
+        <label>CDataModel32bit.h</label>
+        <link refid="CDataModel32bit_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>CDataModel64bit.h</label>
+        <link refid="CDataModel64bit_8h"/>
+      </node>
+      <node id="3">
+        <label>CDataModel8bit.h</label>
+        <link refid="CDataModel8bit_8h"/>
+      </node>
+      <node id="8">
+        <label>CDataModelErr.h</label>
+        <link refid="CDataModelErr_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>CDataModelId.h</label>
+        <link refid="CDataModelId_8h"/>
+      </node>
+      <node id="10">
+        <label>CDataModelNat.h</label>
+        <link refid="CDataModelNat_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>CDataModelPtr.h</label>
+        <link refid="CDataModelPtr_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>CDataModelSz.h</label>
+        <link refid="CDataModelSz_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08" prot="public" static="no">
+        <name>DM_ACTUAL_SIZES_cm</name>
+        <initializer>{sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void *)}</initializer>
+        <briefdescription>
+<para>macro defined array of platform int sizes </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="45" column="9" bodyfile="src/CDataModel.c" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a167c74d3e2c2ae519227b9a5a9bf73c6" prot="public" static="no">
+        <name>DM_ILP32_SIZES_cm</name>
+        <initializer>{1U, 2U, 4U, 4U, 8U, 4U}</initializer>
+        <briefdescription>
+<para>macro defines array of ILP32 int sizes </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="57" column="9" bodyfile="src/CDataModel.c" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1aeb25abb0f4e0bb7af67b57e0bb53d543" prot="public" static="no">
+        <name>DM_LLP64_SIZES_cm</name>
+        <initializer>{1U, 2U, 4U, 4U, 8U, 8U}</initializer>
+        <briefdescription>
+<para>macro defines array of LLP64 int sizes </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="63" column="9" bodyfile="src/CDataModel.c" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a5bca67f3bebb16366633966be1b520a7" prot="public" static="no">
+        <name>DM_LP32_SIZES_cm</name>
+        <initializer>{1U, 2U, 2U, 4U, 8U, 4U}</initializer>
+        <briefdescription>
+<para>macro defines array of LP32 int sizes </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="51" column="9" bodyfile="src/CDataModel.c" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37" prot="public" static="no">
+        <name>DM_LP64_SIZES_cm</name>
+        <initializer>{1U, 2U, 4U, 8U, 8U, 8U}</initializer>
+        <briefdescription>
+<para>macro defines array of LP64 int sizes </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="69" column="9" bodyfile="src/CDataModel.c" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1abef4170068b16966a9110d0eefed583a" prot="public" static="no">
+        <name>DM_PLATFORM_SIZES_cm</name>
+        <initializer><ref refid="CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37" kindref="member">DM_LP64_SIZES_cm</ref></initializer>
+        <briefdescription>
+<para>actual platform int sizes for DM_LP64_cm </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="137" column="13" bodyfile="src/CDataModel.c" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8" prot="public" static="no">
+        <name>DM_TYPE_IDX_CHAR_cm</name>
+        <initializer>0U</initializer>
+        <briefdescription>
+<para>char index </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="75" column="9" bodyfile="src/CDataModel.c" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02" prot="public" static="no">
+        <name>DM_TYPE_IDX_INT_cm</name>
+        <initializer>2U</initializer>
+        <briefdescription>
+<para>int index </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="87" column="9" bodyfile="src/CDataModel.c" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda" prot="public" static="no">
+        <name>DM_TYPE_IDX_LLONG_cm</name>
+        <initializer>4U</initializer>
+        <briefdescription>
+<para>long long index </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="99" column="9" bodyfile="src/CDataModel.c" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7" prot="public" static="no">
+        <name>DM_TYPE_IDX_LONG_cm</name>
+        <initializer>3U</initializer>
+        <briefdescription>
+<para>long index </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="93" column="9" bodyfile="src/CDataModel.c" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f" prot="public" static="no">
+        <name>DM_TYPE_IDX_PTR_cm</name>
+        <initializer>5U</initializer>
+        <briefdescription>
+<para>pointer index </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="105" column="9" bodyfile="src/CDataModel.c" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2" prot="public" static="no">
+        <name>DM_TYPE_IDX_SHORT_cm</name>
+        <initializer>1U</initializer>
+        <briefdescription>
+<para>short index </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="81" column="9" bodyfile="src/CDataModel.c" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8c_1a9971326c7dc6bf60eb650aa919d2966e" prot="public" static="no">
+        <name>DM_TYPE_LENGTHS_cm</name>
+        <initializer>6U</initializer>
+        <briefdescription>
+<para>length of dm_typeLengths_a type </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="33" column="9" bodyfile="src/CDataModel.c" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1" prot="public" static="no">
+        <type>const unsigned</type>
+        <definition>typedef const unsigned dm_typeLengths_a[6U]</definition>
+        <argsstring>[6U]</argsstring>
+        <name>dm_typeLengths_a</name>
+        <briefdescription>
+<para>array for storing type lengths </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="39" column="24" bodyfile="src/CDataModel.c" bodystart="39" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="CDataModel_8c_1aa93530dae6b3b300291e947ec3074999" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int dm_assertDataModel_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>dm_assertDataModel_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>function validates selected data model to actual data sizes </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Function performs runtime check of data model.</para>
+<para><simplesect kind="return"><para>int 0 on success; non-zero (-1) value on data size mismatch </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="145" column="5" bodyfile="src/CDataModel.c" bodystart="145" bodyend="163"/>
+      </memberdef>
+      <memberdef kind="function" id="CDataModel_8c_1ab05a3fb0fc2dbd647806986984800797" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const <ref refid="structdm__version__s" kindref="compound">dm_version_s</ref> *</type>
+        <definition>const dm_version_s * dm_getVersion_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>dm_getVersion_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>function returns pointer to version structure </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>const tsb_version_s* pointer to version structure; pointer is always non-null </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="165" column="20" bodyfile="src/CDataModel.c" bodystart="165" bodyend="169"/>
+      </memberdef>
+      <memberdef kind="function" id="CDataModel_8c_1a792499ad66f9a942d46b437ce4d1cba2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * dm_getVersionStr_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>dm_getVersionStr_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>returns pointer to version null-terminated version string </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>const char* pointer to version string; pointer is always non-null </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.c" line="171" column="12" bodyfile="src/CDataModel.c" bodystart="171" bodyend="175"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModel_8h" kindref="compound">CDataModel.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="CDataModel_8c_1a9971326c7dc6bf60eb650aa919d2966e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_LENGTHS_cm<sp/>6U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/><ref refid="CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1" kindref="member">dm_typeLengths_a</ref>[<ref refid="CDataModel_8c_1a9971326c7dc6bf60eb650aa919d2966e" kindref="member">DM_TYPE_LENGTHS_cm</ref>];</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_ACTUAL_SIZES_cm<sp/><sp/>{sizeof(char),<sp/>sizeof(short),<sp/>sizeof(int),<sp/>sizeof(long),<sp/>sizeof(long<sp/>long),<sp/>sizeof(void<sp/>*)}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="CDataModel_8c_1a5bca67f3bebb16366633966be1b520a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LP32_SIZES_cm<sp/>{1U,<sp/>2U,<sp/>2U,<sp/>4U,<sp/>8U,<sp/>4U}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="CDataModel_8c_1a167c74d3e2c2ae519227b9a5a9bf73c6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_ILP32_SIZES_cm<sp/>{1U,<sp/>2U,<sp/>4U,<sp/>4U,<sp/>8U,<sp/>4U}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="CDataModel_8c_1aeb25abb0f4e0bb7af67b57e0bb53d543" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LLP64_SIZES_cm<sp/>{1U,<sp/>2U,<sp/>4U,<sp/>4U,<sp/>8U,<sp/>8U}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="CDataModel_8c_1a3e89db5792cfbf61fa0a15d60e5ffe37" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LP64_SIZES_cm<sp/>{1U,<sp/>2U,<sp/>4U,<sp/>8U,<sp/>8U,<sp/>8U}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_IDX_CHAR_cm<sp/>0U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_IDX_SHORT_cm<sp/>1U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_IDX_INT_cm<sp/>2U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_IDX_LONG_cm<sp/>3U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_IDX_LLONG_cm<sp/>4U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TYPE_IDX_PTR_cm<sp/>5U</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>DM_DATAMODEL_cm<sp/>==<sp/>DM_LP32_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#define<sp/>DM_PLATFORM_SIZES_cm<sp/>DM_LP32_SIZES_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>DM_DATAMODEL_cm<sp/>==<sp/>DM_ILP32_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#define<sp/>DM_PLATFORM_SIZES_cm<sp/>DM_ILP32_SIZES_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>DM_DATAMODEL_cm<sp/>==<sp/>DM_LLP64_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#define<sp/>DM_PLATFORM_SIZES_cm<sp/>DM_LLP64_SIZES_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>DM_DATAMODEL_cm<sp/>==<sp/>DM_LP64_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="CDataModel_8c_1abef4170068b16966a9110d0eefed583a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#define<sp/>DM_PLATFORM_SIZES_cm<sp/>DM_LP64_SIZES_cm</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#error<sp/>&quot;DM_DATAMODEL_cm<sp/>is<sp/>not<sp/>defined;<sp/>please<sp/>define<sp/>it<sp/>as<sp/>one<sp/>of:<sp/>244<sp/>(DM_LP32_cm),<sp/>444<sp/>(DM_ILP32_cm),<sp/>448<sp/>(DM_LLP64_cm),<sp/>488<sp/>(DM_LP64_cm)&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="CDataModel_8c_1aa93530dae6b3b300291e947ec3074999" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="CDataModel_8c_1aa93530dae6b3b300291e947ec3074999" kindref="member">dm_assertDataModel_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="146"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1" kindref="member">dm_typeLengths_a</ref><sp/>platformDataModel<sp/>=<sp/><ref refid="CDataModel_8c_1abef4170068b16966a9110d0eefed583a" kindref="member">DM_PLATFORM_SIZES_cm</ref>;</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="CDataModel_8c_1a4cf9f45ff8b23a9166ed2dc2d28bd9b1" kindref="member">dm_typeLengths_a</ref><sp/>actualDataModel<sp/>=<sp/><ref refid="CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08" kindref="member">DM_ACTUAL_SIZES_cm</ref>;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>((actualDataModel[<ref refid="CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8" kindref="member">DM_TYPE_IDX_CHAR_cm</ref>]<sp/>==<sp/>platformDataModel[<ref refid="CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8" kindref="member">DM_TYPE_IDX_CHAR_cm</ref>])<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>(actualDataModel[<ref refid="CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2" kindref="member">DM_TYPE_IDX_SHORT_cm</ref>]<sp/>==<sp/>platformDataModel[<ref refid="CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2" kindref="member">DM_TYPE_IDX_SHORT_cm</ref>])<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>(actualDataModel[<ref refid="CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02" kindref="member">DM_TYPE_IDX_INT_cm</ref>]<sp/>==<sp/>platformDataModel[<ref refid="CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02" kindref="member">DM_TYPE_IDX_INT_cm</ref>])<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>(actualDataModel[<ref refid="CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7" kindref="member">DM_TYPE_IDX_LONG_cm</ref>]<sp/>==<sp/>platformDataModel[<ref refid="CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7" kindref="member">DM_TYPE_IDX_LONG_cm</ref>])<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>(actualDataModel[<ref refid="CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda" kindref="member">DM_TYPE_IDX_LLONG_cm</ref>]<sp/>==<sp/>platformDataModel[<ref refid="CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda" kindref="member">DM_TYPE_IDX_LLONG_cm</ref>])<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>(actualDataModel[<ref refid="CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f" kindref="member">DM_TYPE_IDX_PTR_cm</ref>]<sp/>==<sp/>platformDataModel[<ref refid="CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f" kindref="member">DM_TYPE_IDX_PTR_cm</ref>]))</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>-1;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="163"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="CDataModel_8c_1ab05a3fb0fc2dbd647806986984800797" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s" kindref="compound">dm_version_s</ref>*<sp/><ref refid="CDataModel_8c_1ab05a3fb0fc2dbd647806986984800797" kindref="member">dm_getVersion_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="166"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s" kindref="compound">dm_version_s</ref><sp/>version<sp/>=<sp/><ref refid="CDataModel_8h_1a72683652f2a7178046fc25617aed299d" kindref="member">DM_VERSION_INITIALIZER_cm</ref>;</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>&amp;version;</highlight></codeline>
+<codeline lineno="169"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight></codeline>
+<codeline lineno="171" refid="CDataModel_8c_1a792499ad66f9a942d46b437ce4d1cba2" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="CDataModel_8c_1a792499ad66f9a942d46b437ce4d1cba2" kindref="member">dm_getVersionStr_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="172"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>version<sp/>=<sp/><ref refid="CDataModel_8h_1a299ca883981c81b913caa609604f5d2b" kindref="member">DM_VERSION_STRING_cm</ref>;</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>version;</highlight></codeline>
+<codeline lineno="175"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModel.c"/>
+  </compounddef>
+</doxygen>

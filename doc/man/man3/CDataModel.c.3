@@ -1,0 +1,241 @@
+.TH "src/CDataModel.c" 3 "Version 1.1.1.0" "CDataModel" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/CDataModel.c
+.SH SYNOPSIS
+.br
+.PP
+\fC#include 'CDataModel\&.h'\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDM_ACTUAL_SIZES_cm\fP   {sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void *)}"
+.br
+.RI "macro defined array of platform int sizes "
+.ti -1c
+.RI "#define \fBDM_ILP32_SIZES_cm\fP   {1U, 2U, 4U, 4U, 8U, 4U}"
+.br
+.RI "macro defines array of ILP32 int sizes "
+.ti -1c
+.RI "#define \fBDM_LLP64_SIZES_cm\fP   {1U, 2U, 4U, 4U, 8U, 8U}"
+.br
+.RI "macro defines array of LLP64 int sizes "
+.ti -1c
+.RI "#define \fBDM_LP32_SIZES_cm\fP   {1U, 2U, 2U, 4U, 8U, 4U}"
+.br
+.RI "macro defines array of LP32 int sizes "
+.ti -1c
+.RI "#define \fBDM_LP64_SIZES_cm\fP   {1U, 2U, 4U, 8U, 8U, 8U}"
+.br
+.RI "macro defines array of LP64 int sizes "
+.ti -1c
+.RI "#define \fBDM_PLATFORM_SIZES_cm\fP   \fBDM_LP64_SIZES_cm\fP"
+.br
+.RI "actual platform int sizes for DM_LP64_cm "
+.ti -1c
+.RI "#define \fBDM_TYPE_IDX_CHAR_cm\fP   0U"
+.br
+.RI "char index "
+.ti -1c
+.RI "#define \fBDM_TYPE_IDX_INT_cm\fP   2U"
+.br
+.RI "int index "
+.ti -1c
+.RI "#define \fBDM_TYPE_IDX_LLONG_cm\fP   4U"
+.br
+.RI "long long index "
+.ti -1c
+.RI "#define \fBDM_TYPE_IDX_LONG_cm\fP   3U"
+.br
+.RI "long index "
+.ti -1c
+.RI "#define \fBDM_TYPE_IDX_PTR_cm\fP   5U"
+.br
+.RI "pointer index "
+.ti -1c
+.RI "#define \fBDM_TYPE_IDX_SHORT_cm\fP   1U"
+.br
+.RI "short index "
+.ti -1c
+.RI "#define \fBDM_TYPE_LENGTHS_cm\fP   6U"
+.br
+.RI "length of dm_typeLengths_a type "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef const unsigned \fBdm_typeLengths_a\fP[6U]"
+.br
+.RI "array for storing type lengths "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBdm_assertDataModel_f\fP (void)"
+.br
+.RI "function validates selected data model to actual data sizes "
+.ti -1c
+.RI "const \fBdm_version_s\fP * \fBdm_getVersion_f\fP (void)"
+.br
+.RI "function returns pointer to version structure "
+.ti -1c
+.RI "const char * \fBdm_getVersionStr_f\fP (void)"
+.br
+.RI "returns pointer to version null-terminated version string "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.PP
+\fBAuthor\fP
+.RS 4
+Martin Hovorka hovorka.martin@protonmail.com 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.1\&.1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBCDataModel\&.c\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DM_ACTUAL_SIZES_cm   {sizeof(char), sizeof(short), sizeof(int), sizeof(long), sizeof(long long), sizeof(void *)}"
+
+.PP
+macro defined array of platform int sizes 
+.SS "#define DM_ILP32_SIZES_cm   {1U, 2U, 4U, 4U, 8U, 4U}"
+
+.PP
+macro defines array of ILP32 int sizes 
+.SS "#define DM_LLP64_SIZES_cm   {1U, 2U, 4U, 4U, 8U, 8U}"
+
+.PP
+macro defines array of LLP64 int sizes 
+.SS "#define DM_LP32_SIZES_cm   {1U, 2U, 2U, 4U, 8U, 4U}"
+
+.PP
+macro defines array of LP32 int sizes 
+.SS "#define DM_LP64_SIZES_cm   {1U, 2U, 4U, 8U, 8U, 8U}"
+
+.PP
+macro defines array of LP64 int sizes 
+.SS "#define DM_PLATFORM_SIZES_cm   \fBDM_LP64_SIZES_cm\fP"
+
+.PP
+actual platform int sizes for DM_LP64_cm 
+.SS "#define DM_TYPE_IDX_CHAR_cm   0U"
+
+.PP
+char index 
+.SS "#define DM_TYPE_IDX_INT_cm   2U"
+
+.PP
+int index 
+.SS "#define DM_TYPE_IDX_LLONG_cm   4U"
+
+.PP
+long long index 
+.SS "#define DM_TYPE_IDX_LONG_cm   3U"
+
+.PP
+long index 
+.SS "#define DM_TYPE_IDX_PTR_cm   5U"
+
+.PP
+pointer index 
+.SS "#define DM_TYPE_IDX_SHORT_cm   1U"
+
+.PP
+short index 
+.SS "#define DM_TYPE_LENGTHS_cm   6U"
+
+.PP
+length of dm_typeLengths_a type 
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef const unsigned dm_typeLengths_a[6U]"
+
+.PP
+array for storing type lengths 
+.SH "Function Documentation"
+.PP 
+.SS "int dm_assertDataModel_f (void)"
+
+.PP
+function validates selected data model to actual data sizes Function performs runtime check of data model\&.
+.PP
+\fBReturns\fP
+.RS 4
+int 0 on success; non-zero (-1) value on data size mismatch 
+.RE
+.PP
+.PP
+.nf
+146 {
+147     dm_typeLengths_a platformDataModel = DM_PLATFORM_SIZES_cm;
+148     dm_typeLengths_a actualDataModel = DM_ACTUAL_SIZES_cm;
+149 
+150     if ((actualDataModel[DM_TYPE_IDX_CHAR_cm] == platformDataModel[DM_TYPE_IDX_CHAR_cm]) &&
+151     (actualDataModel[DM_TYPE_IDX_SHORT_cm] == platformDataModel[DM_TYPE_IDX_SHORT_cm]) &&
+152     (actualDataModel[DM_TYPE_IDX_INT_cm] == platformDataModel[DM_TYPE_IDX_INT_cm]) &&
+153     (actualDataModel[DM_TYPE_IDX_LONG_cm] == platformDataModel[DM_TYPE_IDX_LONG_cm]) &&
+154     (actualDataModel[DM_TYPE_IDX_LLONG_cm] == platformDataModel[DM_TYPE_IDX_LLONG_cm]) &&
+155     (actualDataModel[DM_TYPE_IDX_PTR_cm] == platformDataModel[DM_TYPE_IDX_PTR_cm]))
+156     {
+157         return 0;
+158     }
+159     else
+160     {
+161         return \-1;
+162     }
+163 }
+.fi
+
+.SS "const \fBdm_version_s\fP * dm_getVersion_f (void)"
+
+.PP
+function returns pointer to version structure 
+.PP
+\fBReturns\fP
+.RS 4
+const tsb_version_s* pointer to version structure; pointer is always non-null 
+.RE
+.PP
+.PP
+.nf
+166 {
+167     static const dm_version_s version = DM_VERSION_INITIALIZER_cm;
+168     return &version;
+169 }
+.fi
+
+.SS "const char * dm_getVersionStr_f (void)"
+
+.PP
+returns pointer to version null-terminated version string 
+.PP
+\fBReturns\fP
+.RS 4
+const char* pointer to version string; pointer is always non-null 
+.RE
+.PP
+.PP
+.nf
+172 {
+173     static const char* version = DM_VERSION_STRING_cm;
+174     return version;
+175 }
+.fi
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for CDataModel from the source code\&.

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir">
+    <compoundname>src</compoundname>
+    <innerfile refid="CDataModel_8c">CDataModel.c</innerfile>
+    <innerfile refid="CDataModel_8h">CDataModel.h</innerfile>
+    <innerfile refid="CDataModel16bit_8h">CDataModel16bit.h</innerfile>
+    <innerfile refid="CDataModel32bit_8h">CDataModel32bit.h</innerfile>
+    <innerfile refid="CDataModel64bit_8h">CDataModel64bit.h</innerfile>
+    <innerfile refid="CDataModel8bit_8h">CDataModel8bit.h</innerfile>
+    <innerfile refid="CDataModelErr_8h">CDataModelErr.h</innerfile>
+    <innerfile refid="CDataModelId_8h">CDataModelId.h</innerfile>
+    <innerfile refid="CDataModelNat_8h">CDataModelNat.h</innerfile>
+    <innerfile refid="CDataModelPtr_8h">CDataModelPtr.h</innerfile>
+    <innerfile refid="CDataModelSz_8h">CDataModelSz.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/"/>
+  </compounddef>
+</doxygen>

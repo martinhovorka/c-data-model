@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<book xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_index" xml:lang="en-US">
+    <info>
+    <title>CDataModel</title>
+    </info>
+<chapter>
+    <title>File Documentation</title>
+    <xi:include href="CDataModel_8c.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModel_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModel16bit_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModel32bit_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModel64bit_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModel8bit_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModelErr_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModelId_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModelNat_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModelPtr_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href="CDataModelSz_8h.xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    <xi:include href=".xml" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+</chapter>
+<index/>
+</book>

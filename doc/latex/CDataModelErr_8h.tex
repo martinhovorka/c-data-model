@@ -1,0 +1,184 @@
+\doxysection{src/\+CData\+Model\+Err.h File Reference}
+\hypertarget{CDataModelErr_8h}{}\label{CDataModelErr_8h}\index{src/CDataModelErr.h@{src/CDataModelErr.h}}
+{\ttfamily \#include "{}CData\+Model32bit.\+h"{}}\newline
+Include dependency graph for CData\+Model\+Err.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{CDataModelErr_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{CDataModelErr_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3}{DM\+\_\+\+LIT\+\_\+\+SERR\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}{dm\+\_\+serr\+\_\+t}}) \mbox{\hyperlink{CDataModel32bit_8h_aad1c61ab426fa8796609a463b135564a}{DM\+\_\+\+LIT\+\_\+\+S32\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define generic error signed type literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_a1163f677007870f2949248253ec7decf}{DM\+\_\+\+LIT\+\_\+\+UERR\+\_\+fm}}(\+\_\+\+VAL\+\_\+)~((\mbox{\hyperlink{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}{dm\+\_\+uerr\+\_\+t}}) \mbox{\hyperlink{CDataModel32bit_8h_a173b883196a4e6f191fd1678e0b2ef96}{DM\+\_\+\+LIT\+\_\+\+U32\+\_\+fm}}(\+\_\+\+VAL\+\_\+))
+\begin{DoxyCompactList}\small\item\em define generic error unsigned type literal \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_a62c9af80944ca4f81869f4fcf40136f7}{DM\+\_\+\+SERR\+\_\+\+MAX\+\_\+cm}}~\mbox{\hyperlink{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3}{DM\+\_\+\+LIT\+\_\+\+SERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_ac43f48137f1e6623604a073b51288626}{DM\+\_\+\+S32\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em generic error signed type maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_abe4ad1f86de98714fc024a747a4ac750}{DM\+\_\+\+SERR\+\_\+\+MIN\+\_\+cm}}~\mbox{\hyperlink{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3}{DM\+\_\+\+LIT\+\_\+\+SERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_affb46d8843b8c716dc12212977471461}{DM\+\_\+\+S32\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em generic error signed type minimum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_a2151c3111a99d2772f2871e6b41f33cc}{DM\+\_\+\+TO\+\_\+\+SERR\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}{dm\+\_\+serr\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to generic error signed type \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_a999f6889883f9d72e4cf75a5b23fdb6f}{DM\+\_\+\+TO\+\_\+\+UERR\+\_\+fm}}(\+\_\+\+VAR\+\_\+)~((\mbox{\hyperlink{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}{dm\+\_\+uerr\+\_\+t}})(\+\_\+\+VAR\+\_\+))
+\begin{DoxyCompactList}\small\item\em cast to generic error unsigned type \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_aece1114aaddd222f08087eb7f3f44fd3}{DM\+\_\+\+UERR\+\_\+\+MAX\+\_\+cm}}~\mbox{\hyperlink{CDataModelErr_8h_a1163f677007870f2949248253ec7decf}{DM\+\_\+\+LIT\+\_\+\+UERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_a95581a52e64187777e265688a9fa55c7}{DM\+\_\+\+U32\+\_\+\+MAX\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em generic error unsigned type maximum \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModelErr_8h_aca1844f51cf12e515a156c1c5f2d883f}{DM\+\_\+\+UERR\+\_\+\+MIN\+\_\+cm}}~\mbox{\hyperlink{CDataModelErr_8h_a1163f677007870f2949248253ec7decf}{DM\+\_\+\+LIT\+\_\+\+UERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_a99f5b775bde1645825066154268c8baa}{DM\+\_\+\+U32\+\_\+\+MIN\+\_\+cm}})
+\begin{DoxyCompactList}\small\item\em generic error unsigned type minimum \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Typedefs}
+\begin{DoxyCompactItemize}
+\item 
+typedef \mbox{\hyperlink{CDataModel32bit_8h_aa03650e84819fd14b34a849cd91e967d}{dm\+\_\+s32\+\_\+t}} \mbox{\hyperlink{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}{dm\+\_\+serr\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em generic error signed type \end{DoxyCompactList}\item 
+typedef \mbox{\hyperlink{CDataModel32bit_8h_aeabca43554f48d3573e9124fff0e6e85}{dm\+\_\+u32\+\_\+t}} \mbox{\hyperlink{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}{dm\+\_\+uerr\+\_\+t}}
+\begin{DoxyCompactList}\small\item\em generic error unsigned type \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model\+Err.\+h}}.
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3}\label{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_LIT\_SERR\_fm@{DM\_LIT\_SERR\_fm}}
+\index{DM\_LIT\_SERR\_fm@{DM\_LIT\_SERR\_fm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_SERR\_fm}{DM\_LIT\_SERR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+SERR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}{dm\+\_\+serr\+\_\+t}}) \mbox{\hyperlink{CDataModel32bit_8h_aad1c61ab426fa8796609a463b135564a}{DM\+\_\+\+LIT\+\_\+\+S32\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define generic error signed type literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelErr_8h_a1163f677007870f2949248253ec7decf}\label{CDataModelErr_8h_a1163f677007870f2949248253ec7decf} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_LIT\_UERR\_fm@{DM\_LIT\_UERR\_fm}}
+\index{DM\_LIT\_UERR\_fm@{DM\_LIT\_UERR\_fm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_LIT\_UERR\_fm}{DM\_LIT\_UERR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+LIT\+\_\+\+UERR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAL\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}{dm\+\_\+uerr\+\_\+t}}) \mbox{\hyperlink{CDataModel32bit_8h_a173b883196a4e6f191fd1678e0b2ef96}{DM\+\_\+\+LIT\+\_\+\+U32\+\_\+fm}}(\+\_\+\+VAL\+\_\+))}
+
+
+
+define generic error unsigned type literal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAL\+\_\+} & input value \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelErr_8h_a62c9af80944ca4f81869f4fcf40136f7}\label{CDataModelErr_8h_a62c9af80944ca4f81869f4fcf40136f7} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_SERR\_MAX\_cm@{DM\_SERR\_MAX\_cm}}
+\index{DM\_SERR\_MAX\_cm@{DM\_SERR\_MAX\_cm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SERR\_MAX\_cm}{DM\_SERR\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SERR\+\_\+\+MAX\+\_\+cm~\mbox{\hyperlink{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3}{DM\+\_\+\+LIT\+\_\+\+SERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_ac43f48137f1e6623604a073b51288626}{DM\+\_\+\+S32\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+generic error signed type maximum 
+
+\Hypertarget{CDataModelErr_8h_abe4ad1f86de98714fc024a747a4ac750}\label{CDataModelErr_8h_abe4ad1f86de98714fc024a747a4ac750} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_SERR\_MIN\_cm@{DM\_SERR\_MIN\_cm}}
+\index{DM\_SERR\_MIN\_cm@{DM\_SERR\_MIN\_cm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_SERR\_MIN\_cm}{DM\_SERR\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+SERR\+\_\+\+MIN\+\_\+cm~\mbox{\hyperlink{CDataModelErr_8h_ad1942fdc528a9488e6faf8af13fd2fe3}{DM\+\_\+\+LIT\+\_\+\+SERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_affb46d8843b8c716dc12212977471461}{DM\+\_\+\+S32\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+generic error signed type minimum 
+
+\Hypertarget{CDataModelErr_8h_a2151c3111a99d2772f2871e6b41f33cc}\label{CDataModelErr_8h_a2151c3111a99d2772f2871e6b41f33cc} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_TO\_SERR\_fm@{DM\_TO\_SERR\_fm}}
+\index{DM\_TO\_SERR\_fm@{DM\_TO\_SERR\_fm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_SERR\_fm}{DM\_TO\_SERR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+SERR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}{dm\+\_\+serr\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to generic error signed type 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelErr_8h_a999f6889883f9d72e4cf75a5b23fdb6f}\label{CDataModelErr_8h_a999f6889883f9d72e4cf75a5b23fdb6f} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_TO\_UERR\_fm@{DM\_TO\_UERR\_fm}}
+\index{DM\_TO\_UERR\_fm@{DM\_TO\_UERR\_fm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_TO\_UERR\_fm}{DM\_TO\_UERR\_fm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+TO\+\_\+\+UERR\+\_\+fm(\begin{DoxyParamCaption}\item[{}]{\+\_\+\+VAR\+\_\+ }\end{DoxyParamCaption})~((\mbox{\hyperlink{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}{dm\+\_\+uerr\+\_\+t}})(\+\_\+\+VAR\+\_\+))}
+
+
+
+cast to generic error unsigned type 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+\+VAR\+\_\+} & input variable \\
+\hline
+\end{DoxyParams}
+\Hypertarget{CDataModelErr_8h_aece1114aaddd222f08087eb7f3f44fd3}\label{CDataModelErr_8h_aece1114aaddd222f08087eb7f3f44fd3} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_UERR\_MAX\_cm@{DM\_UERR\_MAX\_cm}}
+\index{DM\_UERR\_MAX\_cm@{DM\_UERR\_MAX\_cm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_UERR\_MAX\_cm}{DM\_UERR\_MAX\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+UERR\+\_\+\+MAX\+\_\+cm~\mbox{\hyperlink{CDataModelErr_8h_a1163f677007870f2949248253ec7decf}{DM\+\_\+\+LIT\+\_\+\+UERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_a95581a52e64187777e265688a9fa55c7}{DM\+\_\+\+U32\+\_\+\+MAX\+\_\+cm}})}
+
+
+
+generic error unsigned type maximum 
+
+\Hypertarget{CDataModelErr_8h_aca1844f51cf12e515a156c1c5f2d883f}\label{CDataModelErr_8h_aca1844f51cf12e515a156c1c5f2d883f} 
+\index{CDataModelErr.h@{CDataModelErr.h}!DM\_UERR\_MIN\_cm@{DM\_UERR\_MIN\_cm}}
+\index{DM\_UERR\_MIN\_cm@{DM\_UERR\_MIN\_cm}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{DM\_UERR\_MIN\_cm}{DM\_UERR\_MIN\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+UERR\+\_\+\+MIN\+\_\+cm~\mbox{\hyperlink{CDataModelErr_8h_a1163f677007870f2949248253ec7decf}{DM\+\_\+\+LIT\+\_\+\+UERR\+\_\+fm}}(\mbox{\hyperlink{CDataModel32bit_8h_a99f5b775bde1645825066154268c8baa}{DM\+\_\+\+U32\+\_\+\+MIN\+\_\+cm}})}
+
+
+
+generic error unsigned type minimum 
+
+
+
+\doxysubsection{Typedef Documentation}
+\Hypertarget{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}\label{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1} 
+\index{CDataModelErr.h@{CDataModelErr.h}!dm\_serr\_t@{dm\_serr\_t}}
+\index{dm\_serr\_t@{dm\_serr\_t}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{dm\_serr\_t}{dm\_serr\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModel32bit_8h_aa03650e84819fd14b34a849cd91e967d}{dm\+\_\+s32\+\_\+t}} \mbox{\hyperlink{CDataModelErr_8h_a5a54019143af178d61cfbc4cf160f0e1}{dm\+\_\+serr\+\_\+t}}}
+
+
+
+generic error signed type 
+
+\Hypertarget{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}\label{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847} 
+\index{CDataModelErr.h@{CDataModelErr.h}!dm\_uerr\_t@{dm\_uerr\_t}}
+\index{dm\_uerr\_t@{dm\_uerr\_t}!CDataModelErr.h@{CDataModelErr.h}}
+\doxysubsubsection{\texorpdfstring{dm\_uerr\_t}{dm\_uerr\_t}}
+{\footnotesize\ttfamily typedef \mbox{\hyperlink{CDataModel32bit_8h_aeabca43554f48d3573e9124fff0e6e85}{dm\+\_\+u32\+\_\+t}} \mbox{\hyperlink{CDataModelErr_8h_a4b324a0b1e282132b0de706eea7aa847}{dm\+\_\+uerr\+\_\+t}}}
+
+
+
+generic error unsigned type 
+

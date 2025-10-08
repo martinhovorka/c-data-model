@@ -1,0 +1,148 @@
+.TH "src/CDataModel64bit.h" 3 "Version 1.1.1.0" "CDataModel" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+src/CDataModel64bit.h
+.SH SYNOPSIS
+.br
+.PP
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDM_LIT_S64_fm\fP(_VAL_)   ((\fBdm_s64_t\fP)(_VAL_##LL))"
+.br
+.RI "define 64-bit signed int literal "
+.ti -1c
+.RI "#define \fBDM_LIT_U64_fm\fP(_VAL_)   ((\fBdm_u64_t\fP)(_VAL_##ULL))"
+.br
+.RI "define 64-bit unsigned int literal "
+.ti -1c
+.RI "#define \fBDM_S64_MAX_cm\fP   \fBDM_LIT_S64_fm\fP(9223372036854775807)"
+.br
+.RI "64-bit signed int maximum "
+.ti -1c
+.RI "#define \fBDM_S64_MIN_cm\fP   (\fBDM_LIT_S64_fm\fP(\-9223372036854775807) \- \fBDM_LIT_S64_fm\fP(1))"
+.br
+.RI "64-bit signed int minimum "
+.ti -1c
+.RI "#define \fBDM_TO_S64_fm\fP(_VAR_)   ((\fBdm_s64_t\fP)(_VAR_))"
+.br
+.RI "cast to 64-bit signed int "
+.ti -1c
+.RI "#define \fBDM_TO_U64_fm\fP(_VAR_)   ((\fBdm_u64_t\fP)(_VAR_))"
+.br
+.RI "cast to 64-bit unsigned int "
+.ti -1c
+.RI "#define \fBDM_U64_MAX_cm\fP   \fBDM_LIT_U64_fm\fP(18446744073709551615)"
+.br
+.RI "64-bit unsigned int maximum "
+.ti -1c
+.RI "#define \fBDM_U64_MIN_cm\fP   \fBDM_LIT_U64_fm\fP(0)"
+.br
+.RI "64-bit unsigned int minimum "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef signed long long int \fBdm_s64_t\fP"
+.br
+.RI "signed 64-bit int type "
+.ti -1c
+.RI "typedef unsigned long long int \fBdm_u64_t\fP"
+.br
+.RI "unsigned 64-bit itn type "
+.in -1c
+.SH "Detailed Description"
+.PP 
+
+.PP
+\fBAuthor\fP
+.RS 4
+Martin Hovorka hovorka.martin@protonmail.com 
+.RE
+.PP
+\fBVersion\fP
+.RS 4
+1\&.1\&.1\&.0 
+.RE
+.PP
+
+.PP
+Definition in file \fBCDataModel64bit\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DM_LIT_S64_fm(_VAL_)   ((\fBdm_s64_t\fP)(_VAL_##LL))"
+
+.PP
+define 64-bit signed int literal 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_LIT_U64_fm(_VAL_)   ((\fBdm_u64_t\fP)(_VAL_##ULL))"
+
+.PP
+define 64-bit unsigned int literal 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAL_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_S64_MAX_cm   \fBDM_LIT_S64_fm\fP(9223372036854775807)"
+
+.PP
+64-bit signed int maximum 
+.SS "#define DM_S64_MIN_cm   (\fBDM_LIT_S64_fm\fP(\-9223372036854775807) \- \fBDM_LIT_S64_fm\fP(1))"
+
+.PP
+64-bit signed int minimum 
+.SS "#define DM_TO_S64_fm(_VAR_)   ((\fBdm_s64_t\fP)(_VAR_))"
+
+.PP
+cast to 64-bit signed int 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input value 
+.RE
+.PP
+
+.SS "#define DM_TO_U64_fm(_VAR_)   ((\fBdm_u64_t\fP)(_VAR_))"
+
+.PP
+cast to 64-bit unsigned int 
+.PP
+\fBParameters\fP
+.RS 4
+\fI_VAR_\fP input variable 
+.RE
+.PP
+
+.SS "#define DM_U64_MAX_cm   \fBDM_LIT_U64_fm\fP(18446744073709551615)"
+
+.PP
+64-bit unsigned int maximum 
+.SS "#define DM_U64_MIN_cm   \fBDM_LIT_U64_fm\fP(0)"
+
+.PP
+64-bit unsigned int minimum 
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef signed long long int \fBdm_s64_t\fP"
+
+.PP
+signed 64-bit int type 
+.SS "typedef unsigned long long int \fBdm_u64_t\fP"
+
+.PP
+unsigned 64-bit itn type 
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for CDataModel from the source code\&.

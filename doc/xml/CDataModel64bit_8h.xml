@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModel64bit_8h" kind="file" language="C++">
+    <compoundname>CDataModel64bit.h</compoundname>
+    <includedby refid="CDataModel_8h" local="yes">src/CDataModel.h</includedby>
+    <includedby refid="CDataModelPtr_8h" local="yes">src/CDataModelPtr.h</includedby>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="2">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/CDataModel64bit.h</label>
+        <link refid="CDataModel64bit_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/CDataModelNat.h</label>
+        <link refid="CDataModelNat_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>src/CDataModelPtr.h</label>
+        <link refid="CDataModelPtr_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>src/CDataModelSz.h</label>
+        <link refid="CDataModelSz_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954" prot="public" static="no">
+        <name>DM_LIT_S64_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f" kindref="member">dm_s64_t</ref>)(_VAL_##LL))</initializer>
+        <briefdescription>
+<para>define 64-bit signed int literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="47" column="9" bodyfile="src/CDataModel64bit.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6" prot="public" static="no">
+        <name>DM_LIT_U64_fm</name>
+        <param><defname>_VAL_</defname></param>
+        <initializer>((<ref refid="CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41" kindref="member">dm_u64_t</ref>)(_VAL_##ULL))</initializer>
+        <briefdescription>
+<para>define 64-bit unsigned int literal </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAL_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="54" column="9" bodyfile="src/CDataModel64bit.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1aedd6bfe40ba0b209d7e0b9f8cf119efa" prot="public" static="no">
+        <name>DM_S64_MAX_cm</name>
+        <initializer><ref refid="CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954" kindref="member">DM_LIT_S64_fm</ref>(9223372036854775807)</initializer>
+        <briefdescription>
+<para>64-bit signed int maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="80" column="9" bodyfile="src/CDataModel64bit.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1ac59938ae62e8cc2fdc03b0eb050fd7b6" prot="public" static="no">
+        <name>DM_S64_MIN_cm</name>
+        <initializer>(<ref refid="CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954" kindref="member">DM_LIT_S64_fm</ref>(-9223372036854775807) - <ref refid="CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954" kindref="member">DM_LIT_S64_fm</ref>(1))</initializer>
+        <briefdescription>
+<para>64-bit signed int minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="74" column="9" bodyfile="src/CDataModel64bit.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1a4ec8fdf8642bb681918739b579a5a331" prot="public" static="no">
+        <name>DM_TO_S64_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f" kindref="member">dm_s64_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to 64-bit signed int </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input value </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="61" column="9" bodyfile="src/CDataModel64bit.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1a8a1b93a2f8c766ca3fd0f28be18b46e3" prot="public" static="no">
+        <name>DM_TO_U64_fm</name>
+        <param><defname>_VAR_</defname></param>
+        <initializer>((<ref refid="CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41" kindref="member">dm_u64_t</ref>)(_VAR_))</initializer>
+        <briefdescription>
+<para>cast to 64-bit unsigned int </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>_VAR_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>input variable </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="68" column="9" bodyfile="src/CDataModel64bit.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1aae1efdc6716f726ba6c8faa884fa3781" prot="public" static="no">
+        <name>DM_U64_MAX_cm</name>
+        <initializer><ref refid="CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6" kindref="member">DM_LIT_U64_fm</ref>(18446744073709551615)</initializer>
+        <briefdescription>
+<para>64-bit unsigned int maximum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="92" column="9" bodyfile="src/CDataModel64bit.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel64bit_8h_1a9b06b1cf0a60d9329aee15091fc31c4a" prot="public" static="no">
+        <name>DM_U64_MIN_cm</name>
+        <initializer><ref refid="CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6" kindref="member">DM_LIT_U64_fm</ref>(0)</initializer>
+        <briefdescription>
+<para>64-bit unsigned int minimum </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="86" column="9" bodyfile="src/CDataModel64bit.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f" prot="public" static="no">
+        <type>signed long long int</type>
+        <definition>typedef signed long long int dm_s64_t</definition>
+        <argsstring></argsstring>
+        <name>dm_s64_t</name>
+        <briefdescription>
+<para>signed 64-bit int type </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="34" column="30" bodyfile="src/CDataModel64bit.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41" prot="public" static="no">
+        <type>unsigned long long int</type>
+        <definition>typedef unsigned long long int dm_u64_t</definition>
+        <argsstring></argsstring>
+        <name>dm_u64_t</name>
+        <briefdescription>
+<para>unsigned 64-bit itn type </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel64bit.h" line="40" column="32" bodyfile="src/CDataModel64bit.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_64BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_64BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">signed</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="CDataModel64bit_8h_1a72ef2852784c90491f8b73c270a3299f" kindref="member">dm_s64_t</ref>;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="CDataModel64bit_8h_1ad2bd47a5c53916802209f9d033c0ce41" kindref="member">dm_u64_t</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="CDataModel64bit_8h_1ab52ddfd29c7d545d193a5930e40e9954" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_S64_fm(_VAL_)<sp/>((dm_s64_t)(_VAL_##LL))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="CDataModel64bit_8h_1ab23e0aca52887c4eb4f212a48cc175f6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_LIT_U64_fm(_VAL_)<sp/>((dm_u64_t)(_VAL_##ULL))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="CDataModel64bit_8h_1a4ec8fdf8642bb681918739b579a5a331" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_S64_fm(_VAR_)<sp/>((dm_s64_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="CDataModel64bit_8h_1a8a1b93a2f8c766ca3fd0f28be18b46e3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_TO_U64_fm(_VAR_)<sp/>((dm_u64_t)(_VAR_))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="CDataModel64bit_8h_1ac59938ae62e8cc2fdc03b0eb050fd7b6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_S64_MIN_cm<sp/>(DM_LIT_S64_fm(-9223372036854775807)<sp/>-<sp/>DM_LIT_S64_fm(1))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="CDataModel64bit_8h_1aedd6bfe40ba0b209d7e0b9f8cf119efa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_S64_MAX_cm<sp/>DM_LIT_S64_fm(9223372036854775807)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="CDataModel64bit_8h_1a9b06b1cf0a60d9329aee15091fc31c4a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_U64_MIN_cm<sp/>DM_LIT_U64_fm(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="CDataModel64bit_8h_1aae1efdc6716f726ba6c8faa884fa3781" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_U64_MAX_cm<sp/>DM_LIT_U64_fm(18446744073709551615)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_64BIT_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModel64bit.h"/>
+  </compounddef>
+</doxygen>

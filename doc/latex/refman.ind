@@ -1,0 +1,354 @@
+\begin{theindex}
+
+  \item {\_C\_DATA\_MODEL\_H\_}
+    \subitem {CDataModel.h}, \hyperpage{9}
+
+  \indexspace
+
+  \item {CDataModel.c}
+    \subitem {DM\_ACTUAL\_SIZES\_cm}, \hyperpage{4}
+    \subitem {dm\_assertDataModel\_f}, \hyperpage{6}
+    \subitem {dm\_getVersion\_f}, \hyperpage{6}
+    \subitem {dm\_getVersionStr\_f}, \hyperpage{7}
+    \subitem {DM\_ILP32\_SIZES\_cm}, \hyperpage{4}
+    \subitem {DM\_LLP64\_SIZES\_cm}, \hyperpage{5}
+    \subitem {DM\_LP32\_SIZES\_cm}, \hyperpage{5}
+    \subitem {DM\_LP64\_SIZES\_cm}, \hyperpage{5}
+    \subitem {DM\_PLATFORM\_SIZES\_cm}, \hyperpage{5}
+    \subitem {DM\_TYPE\_IDX\_CHAR\_cm}, \hyperpage{5}
+    \subitem {DM\_TYPE\_IDX\_INT\_cm}, \hyperpage{5}
+    \subitem {DM\_TYPE\_IDX\_LLONG\_cm}, \hyperpage{5}
+    \subitem {DM\_TYPE\_IDX\_LONG\_cm}, \hyperpage{5}
+    \subitem {DM\_TYPE\_IDX\_PTR\_cm}, \hyperpage{6}
+    \subitem {DM\_TYPE\_IDX\_SHORT\_cm}, \hyperpage{6}
+    \subitem {DM\_TYPE\_LENGTHS\_cm}, \hyperpage{6}
+    \subitem {dm\_typeLengths\_a}, \hyperpage{6}
+  \item {CDataModel.h}
+    \subitem {\_C\_DATA\_MODEL\_H\_}, \hyperpage{9}
+    \subitem {dm\_assertDataModel\_f}, \hyperpage{10}
+    \subitem {dm\_getVersion\_f}, \hyperpage{10}
+    \subitem {dm\_getVersionStr\_f}, \hyperpage{10}
+    \subitem {DM\_VERSION\_INITIALIZER\_cm}, \hyperpage{9}
+    \subitem {DM\_VERSION\_STRING\_cm}, \hyperpage{9}
+  \item {CDataModel16bit.h}
+    \subitem {DM\_LIT\_S16\_fm}, \hyperpage{12}
+    \subitem {DM\_LIT\_U16\_fm}, \hyperpage{12}
+    \subitem {DM\_S16\_MAX\_cm}, \hyperpage{12}
+    \subitem {DM\_S16\_MIN\_cm}, \hyperpage{12}
+    \subitem {dm\_s16\_t}, \hyperpage{14}
+    \subitem {DM\_TO\_S16\_fm}, \hyperpage{13}
+    \subitem {DM\_TO\_U16\_fm}, \hyperpage{13}
+    \subitem {DM\_U16\_MAX\_cm}, \hyperpage{13}
+    \subitem {DM\_U16\_MIN\_cm}, \hyperpage{13}
+    \subitem {dm\_u16\_t}, \hyperpage{14}
+  \item {CDataModel32bit.h}
+    \subitem {DM\_LIT\_S32\_fm}, \hyperpage{16}
+    \subitem {DM\_LIT\_U32\_fm}, \hyperpage{16}
+    \subitem {DM\_S32\_MAX\_cm}, \hyperpage{16}
+    \subitem {DM\_S32\_MIN\_cm}, \hyperpage{16}
+    \subitem {dm\_s32\_t}, \hyperpage{18}
+    \subitem {DM\_TO\_S32\_fm}, \hyperpage{17}
+    \subitem {DM\_TO\_U32\_fm}, \hyperpage{17}
+    \subitem {DM\_U32\_MAX\_cm}, \hyperpage{17}
+    \subitem {DM\_U32\_MIN\_cm}, \hyperpage{17}
+    \subitem {dm\_u32\_t}, \hyperpage{18}
+  \item {CDataModel64bit.h}
+    \subitem {DM\_LIT\_S64\_fm}, \hyperpage{19}
+    \subitem {DM\_LIT\_U64\_fm}, \hyperpage{19}
+    \subitem {DM\_S64\_MAX\_cm}, \hyperpage{20}
+    \subitem {DM\_S64\_MIN\_cm}, \hyperpage{20}
+    \subitem {dm\_s64\_t}, \hyperpage{21}
+    \subitem {DM\_TO\_S64\_fm}, \hyperpage{20}
+    \subitem {DM\_TO\_U64\_fm}, \hyperpage{20}
+    \subitem {DM\_U64\_MAX\_cm}, \hyperpage{21}
+    \subitem {DM\_U64\_MIN\_cm}, \hyperpage{21}
+    \subitem {dm\_u64\_t}, \hyperpage{21}
+  \item {CDataModel8bit.h}
+    \subitem {DM\_LIT\_S8\_fm}, \hyperpage{22}
+    \subitem {DM\_LIT\_U8\_fm}, \hyperpage{23}
+    \subitem {DM\_S8\_MAX\_cm}, \hyperpage{23}
+    \subitem {DM\_S8\_MIN\_cm}, \hyperpage{23}
+    \subitem {dm\_s8\_t}, \hyperpage{24}
+    \subitem {DM\_TO\_S8\_fm}, \hyperpage{23}
+    \subitem {DM\_TO\_U8\_fm}, \hyperpage{23}
+    \subitem {DM\_U8\_MAX\_cm}, \hyperpage{24}
+    \subitem {DM\_U8\_MIN\_cm}, \hyperpage{24}
+    \subitem {dm\_u8\_t}, \hyperpage{24}
+  \item {CDataModelErr.h}
+    \subitem {DM\_LIT\_SERR\_fm}, \hyperpage{26}
+    \subitem {DM\_LIT\_UERR\_fm}, \hyperpage{26}
+    \subitem {DM\_SERR\_MAX\_cm}, \hyperpage{27}
+    \subitem {DM\_SERR\_MIN\_cm}, \hyperpage{27}
+    \subitem {dm\_serr\_t}, \hyperpage{28}
+    \subitem {DM\_TO\_SERR\_fm}, \hyperpage{27}
+    \subitem {DM\_TO\_UERR\_fm}, \hyperpage{27}
+    \subitem {DM\_UERR\_MAX\_cm}, \hyperpage{28}
+    \subitem {DM\_UERR\_MIN\_cm}, \hyperpage{28}
+    \subitem {dm\_uerr\_t}, \hyperpage{28}
+  \item {CDataModelId.h}
+    \subitem {DM\_ILP32\_cm}, \hyperpage{29}
+    \subitem {DM\_LLP64\_cm}, \hyperpage{29}
+    \subitem {DM\_LP32\_cm}, \hyperpage{29}
+    \subitem {DM\_LP64\_cm}, \hyperpage{29}
+  \item {CDataModelNat.h}
+    \subitem {DM\_LIT\_SNAT\_fm}, \hyperpage{31}
+    \subitem {DM\_LIT\_UNAT\_fm}, \hyperpage{32}
+    \subitem {DM\_SNAT\_MAX\_cm}, \hyperpage{32}
+    \subitem {DM\_SNAT\_MIN\_cm}, \hyperpage{32}
+    \subitem {dm\_snat\_t}, \hyperpage{33}
+    \subitem {DM\_TO\_SNAT\_fm}, \hyperpage{32}
+    \subitem {DM\_TO\_UNAT\_fm}, \hyperpage{32}
+    \subitem {DM\_UNAT\_MAX\_cm}, \hyperpage{33}
+    \subitem {DM\_UNAT\_MIN\_cm}, \hyperpage{33}
+    \subitem {dm\_unat\_t}, \hyperpage{33}
+  \item {CDataModelPtr.h}
+    \subitem {DM\_LIT\_SPTR\_fm}, \hyperpage{35}
+    \subitem {DM\_LIT\_UPTR\_fm}, \hyperpage{35}
+    \subitem {DM\_SPTR\_MAX\_cm}, \hyperpage{36}
+    \subitem {DM\_SPTR\_MIN\_cm}, \hyperpage{36}
+    \subitem {dm\_sptr\_t}, \hyperpage{37}
+    \subitem {DM\_TO\_SPTR\_fm}, \hyperpage{36}
+    \subitem {DM\_TO\_UPTR\_fm}, \hyperpage{36}
+    \subitem {DM\_UPTR\_MAX\_cm}, \hyperpage{37}
+    \subitem {DM\_UPTR\_MIN\_cm}, \hyperpage{37}
+    \subitem {dm\_uptr\_t}, \hyperpage{37}
+  \item {CDataModelSz.h}
+    \subitem {DM\_LIT\_SSIZE\_fm}, \hyperpage{39}
+    \subitem {DM\_LIT\_USIZE\_fm}, \hyperpage{39}
+    \subitem {DM\_SSIZE\_MAX\_cm}, \hyperpage{40}
+    \subitem {DM\_SSIZE\_MIN\_cm}, \hyperpage{40}
+    \subitem {dm\_ssize\_t}, \hyperpage{41}
+    \subitem {DM\_TO\_SSIZE\_fm}, \hyperpage{40}
+    \subitem {DM\_TO\_USIZE\_fm}, \hyperpage{40}
+    \subitem {DM\_USIZE\_MAX\_cm}, \hyperpage{41}
+    \subitem {DM\_USIZE\_MIN\_cm}, \hyperpage{41}
+    \subitem {dm\_usize\_t}, \hyperpage{41}
+
+  \indexspace
+
+  \item {DM\_ACTUAL\_SIZES\_cm}
+    \subitem {CDataModel.c}, \hyperpage{4}
+  \item {dm\_assertDataModel\_f}
+    \subitem {CDataModel.c}, \hyperpage{6}
+    \subitem {CDataModel.h}, \hyperpage{10}
+  \item {dm\_getVersion\_f}
+    \subitem {CDataModel.c}, \hyperpage{6}
+    \subitem {CDataModel.h}, \hyperpage{10}
+  \item {dm\_getVersionStr\_f}
+    \subitem {CDataModel.c}, \hyperpage{7}
+    \subitem {CDataModel.h}, \hyperpage{10}
+  \item {DM\_ILP32\_cm}
+    \subitem {CDataModelId.h}, \hyperpage{29}
+  \item {DM\_ILP32\_SIZES\_cm}
+    \subitem {CDataModel.c}, \hyperpage{4}
+  \item {DM\_LIT\_S16\_fm}
+    \subitem {CDataModel16bit.h}, \hyperpage{12}
+  \item {DM\_LIT\_S32\_fm}
+    \subitem {CDataModel32bit.h}, \hyperpage{16}
+  \item {DM\_LIT\_S64\_fm}
+    \subitem {CDataModel64bit.h}, \hyperpage{19}
+  \item {DM\_LIT\_S8\_fm}
+    \subitem {CDataModel8bit.h}, \hyperpage{22}
+  \item {DM\_LIT\_SERR\_fm}
+    \subitem {CDataModelErr.h}, \hyperpage{26}
+  \item {DM\_LIT\_SNAT\_fm}
+    \subitem {CDataModelNat.h}, \hyperpage{31}
+  \item {DM\_LIT\_SPTR\_fm}
+    \subitem {CDataModelPtr.h}, \hyperpage{35}
+  \item {DM\_LIT\_SSIZE\_fm}
+    \subitem {CDataModelSz.h}, \hyperpage{39}
+  \item {DM\_LIT\_U16\_fm}
+    \subitem {CDataModel16bit.h}, \hyperpage{12}
+  \item {DM\_LIT\_U32\_fm}
+    \subitem {CDataModel32bit.h}, \hyperpage{16}
+  \item {DM\_LIT\_U64\_fm}
+    \subitem {CDataModel64bit.h}, \hyperpage{19}
+  \item {DM\_LIT\_U8\_fm}
+    \subitem {CDataModel8bit.h}, \hyperpage{23}
+  \item {DM\_LIT\_UERR\_fm}
+    \subitem {CDataModelErr.h}, \hyperpage{26}
+  \item {DM\_LIT\_UNAT\_fm}
+    \subitem {CDataModelNat.h}, \hyperpage{32}
+  \item {DM\_LIT\_UPTR\_fm}
+    \subitem {CDataModelPtr.h}, \hyperpage{35}
+  \item {DM\_LIT\_USIZE\_fm}
+    \subitem {CDataModelSz.h}, \hyperpage{39}
+  \item {DM\_LLP64\_cm}
+    \subitem {CDataModelId.h}, \hyperpage{29}
+  \item {DM\_LLP64\_SIZES\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_LP32\_cm}
+    \subitem {CDataModelId.h}, \hyperpage{29}
+  \item {DM\_LP32\_SIZES\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_LP64\_cm}
+    \subitem {CDataModelId.h}, \hyperpage{29}
+  \item {DM\_LP64\_SIZES\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_PLATFORM\_SIZES\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_S16\_MAX\_cm}
+    \subitem {CDataModel16bit.h}, \hyperpage{12}
+  \item {DM\_S16\_MIN\_cm}
+    \subitem {CDataModel16bit.h}, \hyperpage{12}
+  \item {dm\_s16\_t}
+    \subitem {CDataModel16bit.h}, \hyperpage{14}
+  \item {DM\_S32\_MAX\_cm}
+    \subitem {CDataModel32bit.h}, \hyperpage{16}
+  \item {DM\_S32\_MIN\_cm}
+    \subitem {CDataModel32bit.h}, \hyperpage{16}
+  \item {dm\_s32\_t}
+    \subitem {CDataModel32bit.h}, \hyperpage{18}
+  \item {DM\_S64\_MAX\_cm}
+    \subitem {CDataModel64bit.h}, \hyperpage{20}
+  \item {DM\_S64\_MIN\_cm}
+    \subitem {CDataModel64bit.h}, \hyperpage{20}
+  \item {dm\_s64\_t}
+    \subitem {CDataModel64bit.h}, \hyperpage{21}
+  \item {DM\_S8\_MAX\_cm}
+    \subitem {CDataModel8bit.h}, \hyperpage{23}
+  \item {DM\_S8\_MIN\_cm}
+    \subitem {CDataModel8bit.h}, \hyperpage{23}
+  \item {dm\_s8\_t}
+    \subitem {CDataModel8bit.h}, \hyperpage{24}
+  \item {DM\_SERR\_MAX\_cm}
+    \subitem {CDataModelErr.h}, \hyperpage{27}
+  \item {DM\_SERR\_MIN\_cm}
+    \subitem {CDataModelErr.h}, \hyperpage{27}
+  \item {dm\_serr\_t}
+    \subitem {CDataModelErr.h}, \hyperpage{28}
+  \item {DM\_SNAT\_MAX\_cm}
+    \subitem {CDataModelNat.h}, \hyperpage{32}
+  \item {DM\_SNAT\_MIN\_cm}
+    \subitem {CDataModelNat.h}, \hyperpage{32}
+  \item {dm\_snat\_t}
+    \subitem {CDataModelNat.h}, \hyperpage{33}
+  \item {DM\_SPTR\_MAX\_cm}
+    \subitem {CDataModelPtr.h}, \hyperpage{36}
+  \item {DM\_SPTR\_MIN\_cm}
+    \subitem {CDataModelPtr.h}, \hyperpage{36}
+  \item {dm\_sptr\_t}
+    \subitem {CDataModelPtr.h}, \hyperpage{37}
+  \item {DM\_SSIZE\_MAX\_cm}
+    \subitem {CDataModelSz.h}, \hyperpage{40}
+  \item {DM\_SSIZE\_MIN\_cm}
+    \subitem {CDataModelSz.h}, \hyperpage{40}
+  \item {dm\_ssize\_t}
+    \subitem {CDataModelSz.h}, \hyperpage{41}
+  \item {DM\_TO\_S16\_fm}
+    \subitem {CDataModel16bit.h}, \hyperpage{13}
+  \item {DM\_TO\_S32\_fm}
+    \subitem {CDataModel32bit.h}, \hyperpage{17}
+  \item {DM\_TO\_S64\_fm}
+    \subitem {CDataModel64bit.h}, \hyperpage{20}
+  \item {DM\_TO\_S8\_fm}
+    \subitem {CDataModel8bit.h}, \hyperpage{23}
+  \item {DM\_TO\_SERR\_fm}
+    \subitem {CDataModelErr.h}, \hyperpage{27}
+  \item {DM\_TO\_SNAT\_fm}
+    \subitem {CDataModelNat.h}, \hyperpage{32}
+  \item {DM\_TO\_SPTR\_fm}
+    \subitem {CDataModelPtr.h}, \hyperpage{36}
+  \item {DM\_TO\_SSIZE\_fm}
+    \subitem {CDataModelSz.h}, \hyperpage{40}
+  \item {DM\_TO\_U16\_fm}
+    \subitem {CDataModel16bit.h}, \hyperpage{13}
+  \item {DM\_TO\_U32\_fm}
+    \subitem {CDataModel32bit.h}, \hyperpage{17}
+  \item {DM\_TO\_U64\_fm}
+    \subitem {CDataModel64bit.h}, \hyperpage{20}
+  \item {DM\_TO\_U8\_fm}
+    \subitem {CDataModel8bit.h}, \hyperpage{23}
+  \item {DM\_TO\_UERR\_fm}
+    \subitem {CDataModelErr.h}, \hyperpage{27}
+  \item {DM\_TO\_UNAT\_fm}
+    \subitem {CDataModelNat.h}, \hyperpage{32}
+  \item {DM\_TO\_UPTR\_fm}
+    \subitem {CDataModelPtr.h}, \hyperpage{36}
+  \item {DM\_TO\_USIZE\_fm}
+    \subitem {CDataModelSz.h}, \hyperpage{40}
+  \item {DM\_TYPE\_IDX\_CHAR\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_TYPE\_IDX\_INT\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_TYPE\_IDX\_LLONG\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_TYPE\_IDX\_LONG\_cm}
+    \subitem {CDataModel.c}, \hyperpage{5}
+  \item {DM\_TYPE\_IDX\_PTR\_cm}
+    \subitem {CDataModel.c}, \hyperpage{6}
+  \item {DM\_TYPE\_IDX\_SHORT\_cm}
+    \subitem {CDataModel.c}, \hyperpage{6}
+  \item {DM\_TYPE\_LENGTHS\_cm}
+    \subitem {CDataModel.c}, \hyperpage{6}
+  \item {dm\_typeLengths\_a}
+    \subitem {CDataModel.c}, \hyperpage{6}
+  \item {DM\_U16\_MAX\_cm}
+    \subitem {CDataModel16bit.h}, \hyperpage{13}
+  \item {DM\_U16\_MIN\_cm}
+    \subitem {CDataModel16bit.h}, \hyperpage{13}
+  \item {dm\_u16\_t}
+    \subitem {CDataModel16bit.h}, \hyperpage{14}
+  \item {DM\_U32\_MAX\_cm}
+    \subitem {CDataModel32bit.h}, \hyperpage{17}
+  \item {DM\_U32\_MIN\_cm}
+    \subitem {CDataModel32bit.h}, \hyperpage{17}
+  \item {dm\_u32\_t}
+    \subitem {CDataModel32bit.h}, \hyperpage{18}
+  \item {DM\_U64\_MAX\_cm}
+    \subitem {CDataModel64bit.h}, \hyperpage{21}
+  \item {DM\_U64\_MIN\_cm}
+    \subitem {CDataModel64bit.h}, \hyperpage{21}
+  \item {dm\_u64\_t}
+    \subitem {CDataModel64bit.h}, \hyperpage{21}
+  \item {DM\_U8\_MAX\_cm}
+    \subitem {CDataModel8bit.h}, \hyperpage{24}
+  \item {DM\_U8\_MIN\_cm}
+    \subitem {CDataModel8bit.h}, \hyperpage{24}
+  \item {dm\_u8\_t}
+    \subitem {CDataModel8bit.h}, \hyperpage{24}
+  \item {DM\_UERR\_MAX\_cm}
+    \subitem {CDataModelErr.h}, \hyperpage{28}
+  \item {DM\_UERR\_MIN\_cm}
+    \subitem {CDataModelErr.h}, \hyperpage{28}
+  \item {dm\_uerr\_t}
+    \subitem {CDataModelErr.h}, \hyperpage{28}
+  \item {DM\_UNAT\_MAX\_cm}
+    \subitem {CDataModelNat.h}, \hyperpage{33}
+  \item {DM\_UNAT\_MIN\_cm}
+    \subitem {CDataModelNat.h}, \hyperpage{33}
+  \item {dm\_unat\_t}
+    \subitem {CDataModelNat.h}, \hyperpage{33}
+  \item {DM\_UPTR\_MAX\_cm}
+    \subitem {CDataModelPtr.h}, \hyperpage{37}
+  \item {DM\_UPTR\_MIN\_cm}
+    \subitem {CDataModelPtr.h}, \hyperpage{37}
+  \item {dm\_uptr\_t}
+    \subitem {CDataModelPtr.h}, \hyperpage{37}
+  \item {DM\_USIZE\_MAX\_cm}
+    \subitem {CDataModelSz.h}, \hyperpage{41}
+  \item {DM\_USIZE\_MIN\_cm}
+    \subitem {CDataModelSz.h}, \hyperpage{41}
+  \item {dm\_usize\_t}
+    \subitem {CDataModelSz.h}, \hyperpage{41}
+  \item {DM\_VERSION\_INITIALIZER\_cm}
+    \subitem {CDataModel.h}, \hyperpage{9}
+  \item {dm\_version\_s}, \hyperpage{9}
+  \item {DM\_VERSION\_STRING\_cm}
+    \subitem {CDataModel.h}, \hyperpage{9}
+
+  \indexspace
+
+  \item {src/CDataModel.c}, \hyperpage{3}
+  \item {src/CDataModel.h}, \hyperpage{7}
+  \item {src/CDataModel16bit.h}, \hyperpage{11}
+  \item {src/CDataModel32bit.h}, \hyperpage{14}
+  \item {src/CDataModel64bit.h}, \hyperpage{18}
+  \item {src/CDataModel8bit.h}, \hyperpage{21}
+  \item {src/CDataModelErr.h}, \hyperpage{25}
+  \item {src/CDataModelId.h}, \hyperpage{28}
+  \item {src/CDataModelNat.h}, \hyperpage{30}
+  \item {src/CDataModelPtr.h}, \hyperpage{34}
+  \item {src/CDataModelSz.h}, \hyperpage{38}
+
+\end{theindex}

@@ -1,0 +1,26 @@
+<map id="src/CDataModel.h" name="src/CDataModel.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="465,5,602,31"/>
+<area shape="rect" id="Node000002" href="$CDataModel8bit_8h.html" title=" " alt="" coords="5,79,144,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="465,33,158,80,157,75,464,27"/>
+<area shape="rect" id="Node000003" href="$CDataModel16bit_8h.html" title=" " alt="" coords="168,79,315,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="487,33,302,78,301,73,486,28"/>
+<area shape="rect" id="Node000004" href="$CDataModel32bit_8h.html" title=" " alt="" coords="381,152,528,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="465,30,417,48,396,62,380,80,375,97,383,114,400,129,420,143,417,147,396,134,379,117,370,98,375,77,393,58,415,43,463,25"/>
+<area shape="rect" id="Node000006" href="$CDataModel64bit_8h.html" title=" " alt="" coords="773,225,920,251"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="602,19,677,24,757,34,827,51,853,63,871,77,881,93,886,111,886,148,876,184,862,214,857,212,871,183,880,147,881,111,876,95,867,80,851,67,825,56,756,39,676,29,602,24"/>
+<area shape="rect" id="Node000007" href="$CDataModelErr_8h.html" title=" " alt="" coords="389,79,520,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="522,33,479,71,476,68,519,29"/>
+<area shape="rect" id="Node000008" href="$CDataModelPtr_8h.html" title=" " alt="" coords="705,152,836,177"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="602,20,672,26,745,36,809,53,833,64,850,77,856,87,856,97,848,116,830,133,808,147,805,143,826,129,843,113,851,96,850,88,846,80,831,68,807,58,744,41,671,31,602,25"/>
+<area shape="rect" id="Node000009" href="$CDataModelNat_8h.html" title=" " alt="" coords="545,79,682,104"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="548,29,592,68,588,72,544,33"/>
+<area shape="rect" id="Node000010" href="$CDataModelSz_8h.html" title=" " alt="" coords="706,79,835,104"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="572,28,720,72,718,77,571,33"/>
+<area shape="rect" id="Node000005" href="$CDataModelId_8h.html" title=" " alt="" coords="545,225,671,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="480,175,572,217,570,222,478,180"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="457,104,457,138,452,138,452,104"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="746,180,648,222,646,217,743,175"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="785,175,826,214,822,218,781,179"/>
+<area shape="poly" id="edge12_Node000009_Node000008" title=" " alt="" coords="640,102,734,144,732,149,638,106"/>
+<area shape="poly" id="edge14_Node000010_Node000008" title=" " alt="" coords="773,104,773,138,768,138,768,104"/>
+</map>

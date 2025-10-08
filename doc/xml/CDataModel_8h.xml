@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="CDataModel_8h" kind="file" language="C++">
+    <compoundname>CDataModel.h</compoundname>
+    <includes refid="CDataModel8bit_8h" local="yes">CDataModel8bit.h</includes>
+    <includes refid="CDataModel16bit_8h" local="yes">CDataModel16bit.h</includes>
+    <includes refid="CDataModel32bit_8h" local="yes">CDataModel32bit.h</includes>
+    <includes refid="CDataModel64bit_8h" local="yes">CDataModel64bit.h</includes>
+    <includes refid="CDataModelErr_8h" local="yes">CDataModelErr.h</includes>
+    <includes refid="CDataModelPtr_8h" local="yes">CDataModelPtr.h</includes>
+    <includes refid="CDataModelNat_8h" local="yes">CDataModelNat.h</includes>
+    <includes refid="CDataModelSz_8h" local="yes">CDataModelSz.h</includes>
+    <includedby refid="CDataModel_8c" local="yes">src/CDataModel.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>CDataModel16bit.h</label>
+        <link refid="CDataModel16bit_8h"/>
+      </node>
+      <node id="4">
+        <label>CDataModel32bit.h</label>
+        <link refid="CDataModel32bit_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>CDataModel64bit.h</label>
+        <link refid="CDataModel64bit_8h"/>
+      </node>
+      <node id="2">
+        <label>CDataModel8bit.h</label>
+        <link refid="CDataModel8bit_8h"/>
+      </node>
+      <node id="7">
+        <label>CDataModelErr.h</label>
+        <link refid="CDataModelErr_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>CDataModelId.h</label>
+        <link refid="CDataModelId_8h"/>
+      </node>
+      <node id="9">
+        <label>CDataModelNat.h</label>
+        <link refid="CDataModelNat_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>CDataModelPtr.h</label>
+        <link refid="CDataModelPtr_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>CDataModelSz.h</label>
+        <link refid="CDataModelSz_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/CDataModel.c</label>
+        <link refid="CDataModel_8c"/>
+      </node>
+      <node id="1">
+        <label>src/CDataModel.h</label>
+        <link refid="CDataModel_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structdm__version__s" prot="public">dm_version_s</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="CDataModel_8h_1a025dc8d9003566a2cf8ab7136406bb9e" prot="public" static="no">
+        <name>_C_DATA_MODEL_H_</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="36" column="9" bodyfile="src/CDataModel.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8h_1a72683652f2a7178046fc25617aed299d" prot="public" static="no">
+        <name>DM_VERSION_INITIALIZER_cm</name>
+        <initializer>{1, 1, 1, 0}</initializer>
+        <briefdescription>
+<para>library version string </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="57" column="9" bodyfile="src/CDataModel.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="CDataModel_8h_1a299ca883981c81b913caa609604f5d2b" prot="public" static="no">
+        <name>DM_VERSION_STRING_cm</name>
+        <initializer>&quot;1.1.1.0&quot;</initializer>
+        <briefdescription>
+<para>library version string </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="51" column="9" bodyfile="src/CDataModel.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="CDataModel_8h_1aa93530dae6b3b300291e947ec3074999" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int dm_assertDataModel_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>dm_assertDataModel_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>function validates selected data model to actual data sizes </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Function performs runtime check of data model.</para>
+<para><simplesect kind="return"><para>int 0 on success; non-zero (-1) value on data size mismatch </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="96" column="5" bodyfile="src/CDataModel.c" bodystart="145" bodyend="163" declfile="src/CDataModel.h" declline="96" declcolumn="5"/>
+        <references refid="CDataModel_8c_1a79c9fe8d33989cd4d7728d91554f0b08" compoundref="CDataModel_8c" startline="45">DM_ACTUAL_SIZES_cm</references>
+        <references refid="CDataModel_8c_1abef4170068b16966a9110d0eefed583a" compoundref="CDataModel_8c" startline="137">DM_PLATFORM_SIZES_cm</references>
+        <references refid="CDataModel_8c_1a049d13a3ffd2bb5ae4bfc88a09f68ef8" compoundref="CDataModel_8c" startline="75">DM_TYPE_IDX_CHAR_cm</references>
+        <references refid="CDataModel_8c_1a930f6dce60ba19d0862efaea4b9dce02" compoundref="CDataModel_8c" startline="87">DM_TYPE_IDX_INT_cm</references>
+        <references refid="CDataModel_8c_1aa6c14dd8573504c6377ea1e968187bda" compoundref="CDataModel_8c" startline="99">DM_TYPE_IDX_LLONG_cm</references>
+        <references refid="CDataModel_8c_1ad4662b23572a898dd7c4df4c0e8572c7" compoundref="CDataModel_8c" startline="93">DM_TYPE_IDX_LONG_cm</references>
+        <references refid="CDataModel_8c_1aa2d80ca5e6e5e7c5bc917b41145fd00f" compoundref="CDataModel_8c" startline="105">DM_TYPE_IDX_PTR_cm</references>
+        <references refid="CDataModel_8c_1a53194024ddd3b5b5117fb8a546730ad2" compoundref="CDataModel_8c" startline="81">DM_TYPE_IDX_SHORT_cm</references>
+      </memberdef>
+      <memberdef kind="function" id="CDataModel_8h_1ab05a3fb0fc2dbd647806986984800797" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const <ref refid="structdm__version__s" kindref="compound">dm_version_s</ref> *</type>
+        <definition>const dm_version_s * dm_getVersion_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>dm_getVersion_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>function returns pointer to version structure </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>const tsb_version_s* pointer to version structure; pointer is always non-null </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="80" column="20" bodyfile="src/CDataModel.c" bodystart="165" bodyend="169" declfile="src/CDataModel.h" declline="80" declcolumn="20"/>
+        <references refid="CDataModel_8h_1a72683652f2a7178046fc25617aed299d" compoundref="CDataModel_8h" startline="57">DM_VERSION_INITIALIZER_cm</references>
+      </memberdef>
+      <memberdef kind="function" id="CDataModel_8h_1a792499ad66f9a942d46b437ce4d1cba2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * dm_getVersionStr_f</definition>
+        <argsstring>(void)</argsstring>
+        <name>dm_getVersionStr_f</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>returns pointer to version null-terminated version string </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>const char* pointer to version string; pointer is always non-null </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/CDataModel.h" line="87" column="12" bodyfile="src/CDataModel.c" bodystart="171" bodyend="175" declfile="src/CDataModel.h" declline="87" declcolumn="12"/>
+        <references refid="CDataModel_8h_1a299ca883981c81b913caa609604f5d2b" compoundref="CDataModel_8h" startline="51">DM_VERSION_STRING_cm</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Martin Hovorka <ulink url="mailto:hovorka.martin@protonmail.com">hovorka.martin@protonmail.com</ulink> </para>
+</simplesect>
+<simplesect kind="version"><para>1.1.1.0 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>CDataModel.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>-<sp/>Integer<sp/>Abstraction<sp/>Library<sp/>for<sp/>C/C++</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2024<sp/>Martin<sp/>Hovorka<sp/>(hovorka.martin@protonmail.com)</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>CDataModel<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>CDataModel.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__STDC_VERSION__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#if<sp/>__STDC_VERSION__<sp/>&lt;<sp/>199901L</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>#error<sp/>&quot;Compiler<sp/>must<sp/>support<sp/>C99<sp/>standard;<sp/>please<sp/>make<sp/>sure<sp/>compiler<sp/>is<sp/>configured<sp/>correctly!&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#warning<sp/>&quot;Unable<sp/>to<sp/>determine<sp/>if<sp/>C99<sp/>standard<sp/>is<sp/>used;<sp/>please<sp/>make<sp/>sure<sp/>compiler<sp/>is<sp/>configured<sp/>correctly!&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_C_DATA_MODEL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="CDataModel_8h_1a025dc8d9003566a2cf8ab7136406bb9e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_C_DATA_MODEL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModel8bit_8h" kindref="compound">CDataModel8bit.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModel16bit_8h" kindref="compound">CDataModel16bit.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModel32bit_8h" kindref="compound">CDataModel32bit.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModel64bit_8h" kindref="compound">CDataModel64bit.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModelErr_8h" kindref="compound">CDataModelErr.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModelPtr_8h" kindref="compound">CDataModelPtr.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModelNat_8h" kindref="compound">CDataModelNat.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="CDataModelSz_8h" kindref="compound">CDataModelSz.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="CDataModel_8h_1a299ca883981c81b913caa609604f5d2b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_VERSION_STRING_cm<sp/>&quot;1.1.1.0&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="CDataModel_8h_1a72683652f2a7178046fc25617aed299d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DM_VERSION_INITIALIZER_cm<sp/>{1,<sp/>1,<sp/>1,<sp/>0}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="structdm__version__s" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="66" refid="structdm__version__s_1ac8947941479c38403a09c14a60b03f01" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s_1ac8947941479c38403a09c14a60b03f01" kindref="member">major</ref>;</highlight></codeline>
+<codeline lineno="68" refid="structdm__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s_1aec7b96885baf2e6f10efbdef9d935a0b" kindref="member">minor</ref>;</highlight></codeline>
+<codeline lineno="70" refid="structdm__version__s_1a48843924eb2b9ecec5a10291d3588966" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s_1a48843924eb2b9ecec5a10291d3588966" kindref="member">patch</ref>;</highlight></codeline>
+<codeline lineno="72" refid="structdm__version__s_1a6b42544b6b9bc54463c81e7290141ab4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s_1a6b42544b6b9bc54463c81e7290141ab4" kindref="member">revision</ref>;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal">}<sp/><ref refid="structdm__version__s" kindref="compound">dm_version_s</ref>;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structdm__version__s" kindref="compound">dm_version_s</ref>*<sp/><ref refid="CDataModel_8h_1ab05a3fb0fc2dbd647806986984800797" kindref="member">dm_getVersion_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="CDataModel_8h_1a792499ad66f9a942d46b437ce4d1cba2" kindref="member">dm_getVersionStr_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="CDataModel_8h_1aa93530dae6b3b300291e947ec3074999" kindref="member">dm_assertDataModel_f</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_C_DATA_MODEL_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/CDataModel.h"/>
+  </compounddef>
+</doxygen>

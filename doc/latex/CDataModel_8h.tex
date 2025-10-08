@@ -1,0 +1,215 @@
+\doxysection{src/\+CData\+Model.h File Reference}
+\hypertarget{CDataModel_8h}{}\label{CDataModel_8h}\index{src/CDataModel.h@{src/CDataModel.h}}
+{\ttfamily \#include "{}CData\+Model8bit.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model16bit.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model32bit.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model64bit.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model\+Err.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model\+Ptr.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model\+Nat.\+h"{}}\newline
+{\ttfamily \#include "{}CData\+Model\+Sz.\+h"{}}\newline
+Include dependency graph for CData\+Model.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{CDataModel_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=183pt]{CDataModel_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\+\_\+version\+\_\+s}}
+\begin{DoxyCompactList}\small\item\em canonical version description  \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{More...}}\end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{CDataModel_8h_a025dc8d9003566a2cf8ab7136406bb9e}{\+\_\+\+C\+\_\+\+DATA\+\_\+\+MODEL\+\_\+\+H\+\_\+}}
+\item 
+\#define \mbox{\hyperlink{CDataModel_8h_a72683652f2a7178046fc25617aed299d}{DM\+\_\+\+VERSION\+\_\+\+INITIALIZER\+\_\+cm}}~\{1, 1, 1, 0\}
+\begin{DoxyCompactList}\small\item\em library version string \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{CDataModel_8h_a299ca883981c81b913caa609604f5d2b}{DM\+\_\+\+VERSION\+\_\+\+STRING\+\_\+cm}}~"{}1.\+1.\+1.\+0"{}
+\begin{DoxyCompactList}\small\item\em library version string \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{CDataModel_8h_aa93530dae6b3b300291e947ec3074999}{dm\+\_\+assert\+Data\+Model\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em function validates selected data model to actual data sizes \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\+\_\+version\+\_\+s}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{CDataModel_8h_ab05a3fb0fc2dbd647806986984800797}{dm\+\_\+get\+Version\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em function returns pointer to version structure \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{CDataModel_8h_a792499ad66f9a942d46b437ce4d1cba2}{dm\+\_\+get\+Version\+Str\+\_\+f}} (void)
+\begin{DoxyCompactList}\small\item\em returns pointer to version null-\/terminated version string \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Martin Hovorka \href{mailto:hovorka.martin@protonmail.com}{\texttt{ hovorka.\+martin@protonmail.\+com}} 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+1.\+1.\+0 
+\end{DoxyVersion}
+
+
+Definition in file \mbox{\hyperlink{}{CData\+Model.\+h}}.
+
+
+
+\doxysubsection{Data Structure Documentation}
+\index{dm\_version\_s@{dm\_version\_s}}\label{structdm__version__s}
+\Hypertarget{CDataModel_8h_structdm__version__s}
+\doxysubsubsection{struct dm\+\_\+version\+\_\+s}
+canonical version description 
+
+Collaboration diagram for dm\+\_\+version\+\_\+s\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=158pt]{structdm__version__s__coll__graph}
+\end{center}
+\end{figure}
+\begin{DoxyFields}{Data Fields}
+\mbox{\Hypertarget{CDataModel_8h_ac8947941479c38403a09c14a60b03f01}\label{CDataModel_8h_ac8947941479c38403a09c14a60b03f01}} 
+int&
+major&
+major release; no backwards compatibility \\
+\hline
+
+\mbox{\Hypertarget{CDataModel_8h_aec7b96885baf2e6f10efbdef9d935a0b}\label{CDataModel_8h_aec7b96885baf2e6f10efbdef9d935a0b}} 
+int&
+minor&
+minor release; backward compatibility guaranteed \\
+\hline
+
+\mbox{\Hypertarget{CDataModel_8h_a48843924eb2b9ecec5a10291d3588966}\label{CDataModel_8h_a48843924eb2b9ecec5a10291d3588966}} 
+int&
+patch&
+fix of functionality; no functionality changed beside the fix \\
+\hline
+
+\mbox{\Hypertarget{CDataModel_8h_a6b42544b6b9bc54463c81e7290141ab4}\label{CDataModel_8h_a6b42544b6b9bc54463c81e7290141ab4}} 
+int&
+revision&
+no changes in core functionality \\
+\hline
+
+\end{DoxyFields}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{CDataModel_8h_a025dc8d9003566a2cf8ab7136406bb9e}\label{CDataModel_8h_a025dc8d9003566a2cf8ab7136406bb9e} 
+\index{CDataModel.h@{CDataModel.h}!\_C\_DATA\_MODEL\_H\_@{\_C\_DATA\_MODEL\_H\_}}
+\index{\_C\_DATA\_MODEL\_H\_@{\_C\_DATA\_MODEL\_H\_}!CDataModel.h@{CDataModel.h}}
+\doxysubsubsection{\texorpdfstring{\_C\_DATA\_MODEL\_H\_}{\_C\_DATA\_MODEL\_H\_}}
+{\footnotesize\ttfamily \#define \+\_\+\+C\+\_\+\+DATA\+\_\+\+MODEL\+\_\+\+H\+\_\+}
+
+\Hypertarget{CDataModel_8h_a72683652f2a7178046fc25617aed299d}\label{CDataModel_8h_a72683652f2a7178046fc25617aed299d} 
+\index{CDataModel.h@{CDataModel.h}!DM\_VERSION\_INITIALIZER\_cm@{DM\_VERSION\_INITIALIZER\_cm}}
+\index{DM\_VERSION\_INITIALIZER\_cm@{DM\_VERSION\_INITIALIZER\_cm}!CDataModel.h@{CDataModel.h}}
+\doxysubsubsection{\texorpdfstring{DM\_VERSION\_INITIALIZER\_cm}{DM\_VERSION\_INITIALIZER\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+VERSION\+\_\+\+INITIALIZER\+\_\+cm~\{1, 1, 1, 0\}}
+
+
+
+library version string 
+
+\Hypertarget{CDataModel_8h_a299ca883981c81b913caa609604f5d2b}\label{CDataModel_8h_a299ca883981c81b913caa609604f5d2b} 
+\index{CDataModel.h@{CDataModel.h}!DM\_VERSION\_STRING\_cm@{DM\_VERSION\_STRING\_cm}}
+\index{DM\_VERSION\_STRING\_cm@{DM\_VERSION\_STRING\_cm}!CDataModel.h@{CDataModel.h}}
+\doxysubsubsection{\texorpdfstring{DM\_VERSION\_STRING\_cm}{DM\_VERSION\_STRING\_cm}}
+{\footnotesize\ttfamily \#define DM\+\_\+\+VERSION\+\_\+\+STRING\+\_\+cm~"{}1.\+1.\+1.\+0"{}}
+
+
+
+library version string 
+
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{CDataModel_8h_aa93530dae6b3b300291e947ec3074999}\label{CDataModel_8h_aa93530dae6b3b300291e947ec3074999} 
+\index{CDataModel.h@{CDataModel.h}!dm\_assertDataModel\_f@{dm\_assertDataModel\_f}}
+\index{dm\_assertDataModel\_f@{dm\_assertDataModel\_f}!CDataModel.h@{CDataModel.h}}
+\doxysubsubsection{\texorpdfstring{dm\_assertDataModel\_f()}{dm\_assertDataModel\_f()}}
+{\footnotesize\ttfamily int dm\+\_\+assert\+Data\+Model\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+function validates selected data model to actual data sizes 
+
+Function performs runtime check of data model.
+
+\begin{DoxyReturn}{Returns}
+int 0 on success; non-\/zero (-\/1) value on data size mismatch 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00146\ \{}
+\DoxyCodeLine{00147\ \ \ \ \ \mbox{\hyperlink{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1}{dm\_typeLengths\_a}}\ platformDataModel\ =\ \mbox{\hyperlink{CDataModel_8c_abef4170068b16966a9110d0eefed583a}{DM\_PLATFORM\_SIZES\_cm}};}
+\DoxyCodeLine{00148\ \ \ \ \ \mbox{\hyperlink{CDataModel_8c_a4cf9f45ff8b23a9166ed2dc2d28bd9b1}{dm\_typeLengths\_a}}\ actualDataModel\ =\ \mbox{\hyperlink{CDataModel_8c_a79c9fe8d33989cd4d7728d91554f0b08}{DM\_ACTUAL\_SIZES\_cm}};}
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00150\ \ \ \ \ \textcolor{keywordflow}{if}\ ((actualDataModel[\mbox{\hyperlink{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8}{DM\_TYPE\_IDX\_CHAR\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_a049d13a3ffd2bb5ae4bfc88a09f68ef8}{DM\_TYPE\_IDX\_CHAR\_cm}}])\ \&\&}
+\DoxyCodeLine{00151\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2}{DM\_TYPE\_IDX\_SHORT\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_a53194024ddd3b5b5117fb8a546730ad2}{DM\_TYPE\_IDX\_SHORT\_cm}}])\ \&\&}
+\DoxyCodeLine{00152\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02}{DM\_TYPE\_IDX\_INT\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_a930f6dce60ba19d0862efaea4b9dce02}{DM\_TYPE\_IDX\_INT\_cm}}])\ \&\&}
+\DoxyCodeLine{00153\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7}{DM\_TYPE\_IDX\_LONG\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_ad4662b23572a898dd7c4df4c0e8572c7}{DM\_TYPE\_IDX\_LONG\_cm}}])\ \&\&}
+\DoxyCodeLine{00154\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda}{DM\_TYPE\_IDX\_LLONG\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_aa6c14dd8573504c6377ea1e968187bda}{DM\_TYPE\_IDX\_LLONG\_cm}}])\ \&\&}
+\DoxyCodeLine{00155\ \ \ \ \ (actualDataModel[\mbox{\hyperlink{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f}{DM\_TYPE\_IDX\_PTR\_cm}}]\ ==\ platformDataModel[\mbox{\hyperlink{CDataModel_8c_aa2d80ca5e6e5e7c5bc917b41145fd00f}{DM\_TYPE\_IDX\_PTR\_cm}}]))}
+\DoxyCodeLine{00156\ \ \ \ \ \{}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{00158\ \ \ \ \ \}}
+\DoxyCodeLine{00159\ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{00160\ \ \ \ \ \{}
+\DoxyCodeLine{00161\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00162\ \ \ \ \ \}}
+\DoxyCodeLine{00163\ \}}
+
+\end{DoxyCode}
+\Hypertarget{CDataModel_8h_ab05a3fb0fc2dbd647806986984800797}\label{CDataModel_8h_ab05a3fb0fc2dbd647806986984800797} 
+\index{CDataModel.h@{CDataModel.h}!dm\_getVersion\_f@{dm\_getVersion\_f}}
+\index{dm\_getVersion\_f@{dm\_getVersion\_f}!CDataModel.h@{CDataModel.h}}
+\doxysubsubsection{\texorpdfstring{dm\_getVersion\_f()}{dm\_getVersion\_f()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\+\_\+version\+\_\+s}} \texorpdfstring{$\ast$}{*} dm\+\_\+get\+Version\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+function returns pointer to version structure 
+
+\begin{DoxyReturn}{Returns}
+const tsb\+\_\+version\+\_\+s\texorpdfstring{$\ast$}{*} pointer to version structure; pointer is always non-\/null 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00166\ \{}
+\DoxyCodeLine{00167\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \mbox{\hyperlink{CDataModel_8h_structdm__version__s}{dm\_version\_s}}\ version\ =\ \mbox{\hyperlink{CDataModel_8h_a72683652f2a7178046fc25617aed299d}{DM\_VERSION\_INITIALIZER\_cm}};}
+\DoxyCodeLine{00168\ \ \ \ \ \textcolor{keywordflow}{return}\ \&version;}
+\DoxyCodeLine{00169\ \}}
+
+\end{DoxyCode}
+\Hypertarget{CDataModel_8h_a792499ad66f9a942d46b437ce4d1cba2}\label{CDataModel_8h_a792499ad66f9a942d46b437ce4d1cba2} 
+\index{CDataModel.h@{CDataModel.h}!dm\_getVersionStr\_f@{dm\_getVersionStr\_f}}
+\index{dm\_getVersionStr\_f@{dm\_getVersionStr\_f}!CDataModel.h@{CDataModel.h}}
+\doxysubsubsection{\texorpdfstring{dm\_getVersionStr\_f()}{dm\_getVersionStr\_f()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} dm\+\_\+get\+Version\+Str\+\_\+f (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+returns pointer to version null-\/terminated version string 
+
+\begin{DoxyReturn}{Returns}
+const char\texorpdfstring{$\ast$}{*} pointer to version string; pointer is always non-\/null 
+\end{DoxyReturn}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00172\ \{}
+\DoxyCodeLine{00173\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ version\ =\ \mbox{\hyperlink{CDataModel_8h_a299ca883981c81b913caa609604f5d2b}{DM\_VERSION\_STRING\_cm}};}
+\DoxyCodeLine{00174\ \ \ \ \ \textcolor{keywordflow}{return}\ version;}
+\DoxyCodeLine{00175\ \}}
+
+\end{DoxyCode}
